@@ -41,13 +41,13 @@
   <section class="section">
     <h2>If a copy of their answers is enough</h2>
     <p>Google Forms™ can send respondents a copy of their response. In <b>Settings</b>, collect email addresses, then set <b>Send responders a copy of their response</b> to <b>When requested</b>. Respondents then choose whether to get the copy. See <a href="https://support.google.com/docs/answer/139706?hl=en">Google's help page</a> for the steps.</p>
-    <p>That copy contains their answers and nothing else. To send something else, such as a link or instructions, use one of the options below.</p>
+    <p>The copy contains their response. You can't add your own message to it. To send something else, such as a link or instructions, use one of the options below.</p>
   </section>
 
   <section class="section">
     <h2>1. Ask in the form</h2>
     <p>Add a <a href="https://support.google.com/docs/answer/7322334?hl=en">Multiple choice</a> question such as “Would you like the slides by email?” with two options: “Yes, email me the slides” and “No, thanks”. People who skip the question don't get the email.</p>
-    <p>You also need their address. Turn on email collection in the form's settings, or add a Short answer question for the address with email validation. Collected addresses are more reliable. People can type any address into a text question, including someone else's.</p>
+    <p>You also need their address. Turn on email collection in the form's settings, or add a Short answer question for the address with email validation. With <b>Verified</b>, the address comes from the respondent's Google account. With <b>Responder input</b> or your own email question, it's whatever the respondent types, which could be someone else's address.</p>
   </section>
 
   <section class="section">
@@ -63,9 +63,9 @@
     <h2>3. Set up the rule in Answerfinch</h2>
     <ol>
       <li>Open Answerfinch from the form's add-on menu. If prompted, choose <b>Start in this form</b>. Choose <b>Route emails by answer</b>, or <b>New rule</b> if you already have rules here. If you see <b>Create rule on Free</b>, choose it to open the editor.</li>
-      <li>Enter “Send the slides” in <b>Rule name</b>. Under <b>Condition</b>, pick your question, choose <b>Is equal to</b> and select “Yes, email me the slides”.</li>
+      <li>Enter “Send the slides” in <b>Rule name</b>. Under <b>Condition</b>, pick “Would you like the slides by email?”, choose <b>Is equal to</b> and select “Yes, email me the slides”.</li>
       <li>Under <b>Recipient</b>, choose <b>Respondent</b>. Choose <b>Google Forms email</b>, or your email question if you don't collect addresses.</li>
-      <li>Write a subject. In <b>Message</b>, choose <b>Insert answer</b> to add their name, and paste the link to what you promised.</li>
+      <li>Write a subject. In <b>Message</b>, choose <b>Insert answer</b> to add their name from a “Name” question, and paste the link to what you promised.</li>
       <li>Check the email in <b>Preview</b>, then choose <b>Save</b> and <b>Save rule</b>.</li>
     </ol>
     <figure>

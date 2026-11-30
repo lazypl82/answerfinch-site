@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Send a Google Forms follow-up email only to people who ask | Answerfinch</title>
+<!-- meta:start -->
+<meta name="description" content="Email slides, a link or next steps only to the Google Forms respondents who ask for them. Check Google&#x27;s response receipts first, then filter on a yes answer.">
+<link rel="canonical" href="https://answerfinch.com/help/follow-up-email-when-requested.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Answerfinch by Lazy Labs">
+<meta property="og:title" content="Send a Google Forms follow-up email only to people who ask | Answerfinch">
+<meta property="og:description" content="Email slides, a link or next steps only to the Google Forms respondents who ask for them. Check Google&#x27;s response receipts first, then filter on a yes answer.">
+<meta property="og:url" content="https://answerfinch.com/help/follow-up-email-when-requested.html">
+<meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="icon" type="image/svg+xml" href="/assets/answerfinch-mark.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#FFFFFF">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
+<!-- meta:end -->
+<link rel="preload" href="../assets/fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="../index.html"><img src="../assets/answerfinch-mark.svg" alt="">Answerfinch</a>
+  <nav><a href="index.html" aria-current="page">Guides</a><a href="../index.html#pricing">Pricing</a><a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=follow-up-email-when-requested">Install</a></nav>
+</header>
+<main>
+  <h1>Send a follow-up email only to the people who ask for it</h1>
+  <p class="dek">Sometimes only some respondents want something from you, such as the slides, a price list or a link. Ask in the form, then email only the people who say yes. If they only want a copy of their own answers, Google Forms can already do that.</p>
+  <p class="soft">By Lazy Labs. <time datetime="2026-11-30">November 30, 2026</time>. Steps checked against Answerfinch v10. Lazy Labs makes Answerfinch, one of the options below.</p>
+
+  <section class="section">
+    <h2>If a copy of their answers is enough</h2>
+    <p>Google Forms™ can send respondents a copy of their response. In <b>Settings</b>, collect email addresses, then set <b>Send responders a copy of their response</b> to <b>When requested</b>. Respondents then choose whether to get the copy. See <a href="https://support.google.com/docs/answer/139706?hl=en">Google's help page</a> for the steps.</p>
+    <p>The copy contains their response. You can't add your own message to it. To send something else, such as a link or instructions, use one of the options below.</p>
+  </section>
+
+  <section class="section">
+    <h2>1. Ask in the form</h2>
+    <p>Add a <a href="https://support.google.com/docs/answer/7322334?hl=en">Multiple choice</a> question such as “Would you like the slides by email?” with two options: “Yes, email me the slides” and “No, thanks”. People who skip the question don't get the email.</p>
+    <p>You also need their address. Turn on email collection in the form's settings, or add a Short answer question for the address with email validation. With <b>Verified</b>, the address comes from the respondent's Google account. With <b>Responder input</b> or your own email question, it's whatever the respondent types, which could be someone else's address.</p>
+  </section>
+
+  <section class="section">
+    <h2>2. Choose how to send it</h2>
+    <ul>
+      <li><b>Apps Script.</b> A form submit trigger can check the answer and email the respondent. You maintain the code. See the <a href="apps-script-email-by-form-answer.html">Apps Script example</a>.</li>
+      <li><b>A workflow tool.</b> Zapier or Make can filter on the answer before an email step. See <a href="free-conditional-email-options.html">free ways to send conditional email</a>.</li>
+      <li><b>An add-on.</b> Answerfinch is one. We make it, and the steps below use it. One rule like this fits on Free.</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>3. Set up the rule in Answerfinch</h2>
+    <ol>
+      <li>Open Answerfinch from the form's add-on menu. If prompted, choose <b>Start in this form</b>. Choose <b>Route emails by answer</b>, or <b>New rule</b> if you already have rules here. If you see <b>Create rule on Free</b>, choose it to open the editor.</li>
+      <li>Enter “Send the slides” in <b>Rule name</b>. Under <b>Condition</b>, pick “Would you like the slides by email?”, choose <b>Is equal to</b> and select “Yes, email me the slides”.</li>
+      <li>Under <b>Recipient</b>, choose <b>Respondent</b>. Choose <b>Google Forms email</b>, or your email question if you don't collect addresses.</li>
+      <li>Write a subject. In <b>Message</b>, choose <b>Insert answer</b> to add their name from a “Name” question, and paste the link to what you promised.</li>
+      <li>Check the email in <b>Preview</b>, then choose <b>Save</b> and <b>Save rule</b>.</li>
+    </ol>
+    <figure>
+      <img src="assets/screenshots/optin-rule@2x.png" width="760" height="620" alt="An Answerfinch rule that emails the respondent at their Google Forms email when they choose Yes, email me the slides, with a preview of the email">
+      <figcaption>The rule and its preview, with example data.</figcaption>
+    </figure>
+    <p>A rule can't attach files. Share a link instead, and check that people outside your organization can open it.</p>
+  </section>
+
+  <section class="section">
+    <h2>4. Test it with your own address</h2>
+    <p>Saving a rule doesn't turn on alerts for the form. If you see <b>Preview and test</b> in <b>Rule actions</b> (⋮), choose it, check the email and choose <b>Turn on alerts and send test</b>. Otherwise, turn on the switch beside the rule. On Free, if Answerfinch asks to run this rule instead of another one, choose <b>Switch rule</b>. Then open <b>Rule actions</b> (⋮), choose <b>Send me a test</b> and choose <b>Send test to myself</b>. A test always goes to you, not to the rule's recipient.</p>
+    <p>Then fill in the form yourself and choose “Yes, email me the slides”. Check that the email arrives at the address you used. Submit a “No, thanks” response too: it shouldn't send anything.</p>
+  </section>
+
+  <section class="section">
+    <h2>Before you share the form</h2>
+    <ul>
+      <li>If you leave Google's response receipts on as well, people who ask for both get two emails.</li>
+      <li>The email comes from your Google account, and recipients can see your address. Google's daily sending limit applies.</li>
+      <li>This sends one email for each response. It doesn't add anyone to a mailing list.</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Related guides</h2>
+    <ul>
+    <li><a href="personalized-confirmation-email.html">Send a personalized confirmation to everyone</a></li>
+    <li><a href="different-confirmation-emails-by-answer.html">Send a different confirmation for each answer</a></li>
+    <li><a href="conditional-email-notifications.html">Set up and test your first rule</a></li>
+    <li><a href="index.html">All guides</a></li>
+    </ul>
+  </section>
+
+  <div class="cta"><a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=follow-up-email-when-requested">Install Answerfinch</a><span>Free plan included</span></div>
+</main>
+<footer>
+  Answerfinch is made by Lazy Labs, Republic of Korea. Support: <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a><br>
+  We reply within 2 business days.<br>
+  Google Forms is a trademark of Google LLC.
+</footer>
+</body>
+</html>

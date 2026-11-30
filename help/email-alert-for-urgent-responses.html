@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get an email only for urgent Google Forms responses | Answerfinch</title>
+<!-- meta:start -->
+<meta name="description" content="Google Forms can email you about every response. To get an email only when someone marks a request urgent, ask with fixed choices and filter on that answer.">
+<link rel="canonical" href="https://answerfinch.com/help/email-alert-for-urgent-responses.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Answerfinch by Lazy Labs">
+<meta property="og:title" content="Get an email only for urgent Google Forms responses | Answerfinch">
+<meta property="og:description" content="Google Forms can email you about every response. To get an email only when someone marks a request urgent, ask with fixed choices and filter on that answer.">
+<meta property="og:url" content="https://answerfinch.com/help/email-alert-for-urgent-responses.html">
+<meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="icon" type="image/svg+xml" href="/assets/answerfinch-mark.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#FFFFFF">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
+<!-- meta:end -->
+<link rel="preload" href="../assets/fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="../index.html"><img src="../assets/answerfinch-mark.svg" alt="">Answerfinch</a>
+  <nav><a href="index.html" aria-current="page">Guides</a><a href="../index.html#pricing">Pricing</a><a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=email-alert-for-urgent-responses">Install</a></nav>
+</header>
+<main>
+  <h1>Get an email only for urgent Google Forms responses</h1>
+  <p class="dek">Google Forms™ can email you every time someone responds, but it can't tell you which responses are urgent. Ask about urgency with fixed choices, then send an email only when someone picks the urgent one.</p>
+  <p class="soft">By Lazy Labs. <time datetime="2026-11-30">November 30, 2026</time>. Steps checked against Answerfinch v10. Lazy Labs makes Answerfinch, one of the options below.</p>
+
+  <section class="section">
+    <h2>Why the built-in alert isn't enough</h2>
+    <p>In Google Forms, you can turn on <b>Get email notifications for new responses</b> under <b>Responses</b> → <b>More</b>. You get an email for every response, and Google's setting has no way to send only some of them. See <a href="https://support.google.com/docs/answer/139706?hl=en">Google's help page</a>. To send an email for urgent requests only, you need something that reads the answer first.</p>
+    <p>You can keep Google's alert on for everything and add a separate email for urgent requests. Google's alert doesn't count as an Answerfinch rule.</p>
+  </section>
+
+  <section class="section">
+    <h2>1. Ask about urgency with fixed choices</h2>
+    <p>Add a required <a href="https://support.google.com/docs/answer/7322334?hl=en">Multiple choice</a> question, for example “How urgent is this?”, with three options:</p>
+    <ul class="ruled">
+      <li><span class="k">Can wait</span><span class="v">no email</span></li>
+      <li><span class="k">This week</span><span class="v">no email</span></li>
+      <li><span class="k">Urgent: work is blocked</span><span class="v">email the on-call address</span></li>
+    </ul>
+    <p>Fixed choices are easier to match than free text. People write “ASAP”, “urgent!!” or “not urgent”, and a text filter can catch the wrong ones. Describe what counts as urgent in the option itself, so people don't pick it for everything.</p>
+    <p>Use Multiple choice or Dropdown, so each response has exactly one urgency. Answerfinch can't use Linear scale or Rating questions in a condition.</p>
+    <p>The example also has a “Room” short answer and a “Describe the problem” paragraph question, so the email can say where and what. Use your own questions if they're different.</p>
+  </section>
+
+  <section class="section">
+    <h2>2. Choose how to send the email</h2>
+    <ul>
+      <li><b>Apps Script.</b> A form submit trigger can read the answer and send an email. You don't pay for an add-on, but you write and maintain the code. See the <a href="apps-script-email-by-form-answer.html">Apps Script example</a>.</li>
+      <li><b>A workflow tool.</b> Workspace Studio, Zapier or Make can add a filter before an email step. Check what your plan allows. See <a href="free-conditional-email-options.html">free ways to send conditional email</a>.</li>
+      <li><b>An add-on.</b> You set the rule inside the form. Answerfinch is one of them. We make it, and the steps below use it. You can run one rule at a time on Free.</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>3. Set up the rule in Answerfinch</h2>
+    <ol>
+      <li>Open Answerfinch from the form's add-on menu. If prompted, choose <b>Start in this form</b>. Choose <b>Route emails by answer</b>, or <b>New rule</b> if you already have rules here. If you see <b>Create rule on Free</b>, choose it to open the editor.</li>
+      <li>Enter “Urgent facilities requests” in <b>Rule name</b>. Under <b>Condition</b>, pick “How urgent is this?”, choose <b>Is equal to</b> and select “Urgent: work is blocked”.</li>
+      <li>Under <b>Recipient</b>, choose <b>This address</b> and enter the address that should hear about urgent requests. Use your own address while you test. You'll change it after the test.</li>
+      <li>In <b>Subject</b>, type “Urgent request: ”, then choose <b>Insert answer</b> and pick the room question. In <b>Message</b>, insert the room and the problem description the same way.</li>
+      <li>Check the email in <b>Preview</b>. <b>Latest match</b> uses the most recent urgent response. Choose <b>Save</b>, then <b>Save rule</b>.</li>
+    </ol>
+    <figure>
+      <img src="assets/screenshots/urgent-rule@2x.png" width="760" height="620" alt="An Answerfinch rule that emails oncall@example.test when How urgent is this? is equal to Urgent: work is blocked, with a preview of the email">
+      <figcaption>The rule and its preview, with example data.</figcaption>
+    </figure>
+    <p>To also send for a second level, such as “This week”, choose <b>Is one of</b> instead and tick both options.</p>
+    <p>If urgency is a Checkboxes question, choose <b>Is one of</b> and tick only the urgent option. On Checkboxes, <b>Is equal to</b> matches only when the ticked options are exactly the ones you chose, so a response that ticks two options wouldn't send.</p>
+  </section>
+
+  <section class="section">
+    <h2>4. Test it before you rely on it</h2>
+    <p>Saving a rule doesn't turn on alerts for the form. If you see <b>Preview and test</b> in <b>Rule actions</b> (⋮), choose it, check the email and choose <b>Turn on alerts and send test</b>. Otherwise, turn on the switch beside the rule. On Free, if Answerfinch asks to run this rule instead of another one, choose <b>Switch rule</b>. Then open <b>Rule actions</b> (⋮), choose <b>Send me a test</b> and choose <b>Send test to myself</b>. A test always goes to you, not to the rule's recipient.</p>
+    <p>Then submit two responses on a test form: one urgent and one “Can wait”. In <b>Send log</b>, you should see an entry only for the urgent one. <b>Sent</b> means Google accepted the email for sending, so also check the inbox, including spam.</p>
+    <p>When it works, open <b>Rule actions</b> (⋮), choose <b>Edit rule</b>, replace your address with the real on-call address and choose <b>Save</b>, then <b>Save rule</b>.</p>
+  </section>
+
+  <section class="section">
+    <h2>Before you rely on email for urgent requests</h2>
+    <ul>
+      <li>The email comes from your Google account, and Google's daily sending limit applies. Recipients can see your address.</li>
+      <li>Email isn't a pager. If someone needs help within minutes, put a phone number in the form description as well.</li>
+      <li>On Free, one rule runs at a time across your Google account. Sending everything else to a second address would be a second rule, which needs Pro. If that email can come to you, Google's own alert already covers it.</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Related guides</h2>
+    <ul>
+    <li><a href="conditional-email-notifications.html">Set up and test your first rule</a></li>
+    <li><a href="email-notifications-multiple-people.html">Notify several people about one response</a></li>
+    <li><a href="email-notifications-not-working.html">What to check when an email doesn't arrive</a></li>
+    <li><a href="index.html">All guides</a></li>
+    </ul>
+  </section>
+
+  <div class="cta"><a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=email-alert-for-urgent-responses">Install Answerfinch</a><span>Free plan included</span></div>
+</main>
+<footer>
+  Answerfinch is made by Lazy Labs, Republic of Korea. Support: <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a><br>
+  We reply within 2 business days.<br>
+  Google Forms is a trademark of Google LLC.
+</footer>
+</body>
+</html>

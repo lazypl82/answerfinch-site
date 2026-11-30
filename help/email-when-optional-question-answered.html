@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get an email when someone answers an optional Google Forms question | Answerfinch</title>
+<!-- meta:start -->
+<meta name="description" content="Most people skip optional questions. Get an email only when someone writes in one, such as a comment or a callback request, instead of reading every response.">
+<link rel="canonical" href="https://answerfinch.com/help/email-when-optional-question-answered.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Answerfinch by Lazy Labs">
+<meta property="og:title" content="Get an email when someone answers an optional Google Forms question | Answerfinch">
+<meta property="og:description" content="Most people skip optional questions. Get an email only when someone writes in one, such as a comment or a callback request, instead of reading every response.">
+<meta property="og:url" content="https://answerfinch.com/help/email-when-optional-question-answered.html">
+<meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="icon" type="image/svg+xml" href="/assets/answerfinch-mark.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#FFFFFF">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
+<!-- meta:end -->
+<link rel="preload" href="../assets/fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="../index.html"><img src="../assets/answerfinch-mark.svg" alt="">Answerfinch</a>
+  <nav><a href="index.html" aria-current="page">Guides</a><a href="../index.html#pricing">Pricing</a><a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=email-when-optional-question-answered">Install</a></nav>
+</header>
+<main>
+  <h1>Get an email when someone answers an optional question</h1>
+  <p class="dek">In a feedback or sign-up form, most people skip optional questions such as “Anything we should follow up on?”. The few who answer often need a reply. Instead of reading every response, get an email only when that question has an answer.</p>
+  <p class="soft">By Lazy Labs. <time datetime="2026-11-30">November 30, 2026</time>. Steps checked against Answerfinch v10. Lazy Labs makes Answerfinch, one of the options below.</p>
+
+  <section class="section">
+    <h2>What Google Forms does on its own</h2>
+    <p>Google Forms™ can email you about every new response from <b>Responses</b> → <b>More</b> → <b>Get email notifications for new responses</b> (see <a href="https://support.google.com/docs/answer/139706?hl=en">Google's help page</a>). It doesn't let you choose which responses. The <b>Responses</b> tab groups answers by question, but you still have to go and look.</p>
+  </section>
+
+  <section class="section">
+    <h2>1. Keep the question optional and specific</h2>
+    <p>Ask one clear thing, such as “Anything we should follow up on? (optional)” or “Leave your phone number if you'd like a call back.” Leave it optional. If it's required and every respondent sees it, every response has an answer and sends an email. A required question in a section that some people skip has no answer in their responses.</p>
+    <p>Use a Short answer or Paragraph question. If you plan to use Answerfinch, it also works with Multiple choice, Dropdown and Checkboxes, but not with Linear scale, Rating, grid, date, time or file upload questions.</p>
+  </section>
+
+  <section class="section">
+    <h2>2. Choose how to send the email</h2>
+    <ul>
+      <li><b>Apps Script.</b> Check in a form submit trigger whether the answer is empty. See the <a href="apps-script-email-by-form-answer.html">Apps Script example</a>.</li>
+      <li><b>A workflow tool.</b> Add a filter for a non-empty answer before the email step. See <a href="free-conditional-email-options.html">free ways to send conditional email</a>.</li>
+      <li><b>An add-on.</b> Answerfinch is one. We make it, and the steps below use it. One rule like this fits on Free.</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>3. Set up the rule in Answerfinch</h2>
+    <ol>
+      <li>Open Answerfinch from the form's add-on menu. If prompted, choose <b>Start in this form</b>. Choose <b>Route emails by answer</b>, or <b>New rule</b> if you already have rules here. If you see <b>Create rule on Free</b>, choose it to open the editor.</li>
+      <li>Enter “Follow-up comments” in <b>Rule name</b>. Under <b>Condition</b>, pick the optional question and choose <b>Has an answer</b>. You don't need a value.</li>
+      <li>Under <b>Recipient</b>, choose <b>This address</b> and enter the address that handles follow-ups.</li>
+      <li>In <b>Subject</b>, type “Follow-up from ”, then choose <b>Insert answer</b> and pick your “Name” question. If the form doesn't ask for a name, leave the subject as plain text. In <b>Message</b>, insert the optional answer so you can read it without opening the form.</li>
+      <li>Check the email in <b>Preview</b>, then choose <b>Save</b> and <b>Save rule</b>.</li>
+    </ol>
+    <figure>
+      <img src="assets/screenshots/followup-rule@2x.png" width="760" height="620" alt="An Answerfinch rule that emails team@example.test when the optional follow-up question has an answer, with a preview of the email">
+      <figcaption>The rule and its preview, with example data.</figcaption>
+    </figure>
+  </section>
+
+  <section class="section">
+    <h2>4. Test it</h2>
+    <p>Saving a rule doesn't turn on alerts for the form. If you see <b>Preview and test</b> in <b>Rule actions</b> (⋮), choose it, check the email and choose <b>Turn on alerts and send test</b>. Otherwise, turn on the switch beside the rule. On Free, if Answerfinch asks to run this rule instead of another one, choose <b>Switch rule</b>. Then open <b>Rule actions</b> (⋮), choose <b>Send me a test</b> and choose <b>Send test to myself</b>. A test always goes to you, not to the rule's recipient.</p>
+    <p>Then submit two responses on a test form: one with the optional question filled in and one without. In <b>Send log</b>, you should see an entry only for the first. <b>Sent</b> means Google accepted the email for sending.</p>
+  </section>
+
+  <section class="section">
+    <h2>Good to know</h2>
+    <ul>
+      <li>Any answer counts, even “no” or “n/a”. If many people write something like that, say in the question that they can leave it blank.</li>
+      <li>On a Checkboxes question, <b>Has an answer</b> matches when at least one option is ticked.</li>
+      <li>On Free, one rule runs at a time across your Google account. Pro runs several rules at once.</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Related guides</h2>
+    <ul>
+    <li><a href="email-notifications-with-responses.html">Get the answers in your notification</a></li>
+    <li><a href="email-alert-for-urgent-responses.html">Get an email only for urgent responses</a></li>
+    <li><a href="conditional-email-notifications.html">Set up and test your first rule</a></li>
+    <li><a href="index.html">All guides</a></li>
+    </ul>
+  </section>
+
+  <div class="cta"><a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=email-when-optional-question-answered">Install Answerfinch</a><span>Free plan included</span></div>
+</main>
+<footer>
+  Answerfinch is made by Lazy Labs, Republic of Korea. Support: <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a><br>
+  We reply within 2 business days.<br>
+  Google Forms is a trademark of Google LLC.
+</footer>
+</body>
+</html>

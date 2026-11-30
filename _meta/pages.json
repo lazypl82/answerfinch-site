@@ -188,6 +188,33 @@
       "type": "website",
       "priority": "0.3",
       "description": "Terms of Service for Answerfinch, the Google Forms add-on by Lazy Labs, including Pro subscriptions, cancellation and refunds."
+    },
+    {
+      "file": "help/email-alert-for-urgent-responses.html",
+      "path": "/help/email-alert-for-urgent-responses.html",
+      "type": "article",
+      "priority": "0.8",
+      "title": "Get an email only for urgent Google Forms responses | Answerfinch",
+      "description": "Google Forms can email you about every response. To get an email only when someone marks a request urgent, ask with fixed choices and filter on that answer.",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "file": "help/follow-up-email-when-requested.html",
+      "path": "/help/follow-up-email-when-requested.html",
+      "type": "article",
+      "priority": "0.8",
+      "title": "Send a Google Forms follow-up email only to people who ask | Answerfinch",
+      "description": "Email slides, a link or next steps only to the Google Forms respondents who ask for them. Check Google's response receipts first, then filter on a yes answer.",
+      "lastmod": "2026-11-30"
+    },
+    {
+      "file": "help/email-when-optional-question-answered.html",
+      "path": "/help/email-when-optional-question-answered.html",
+      "type": "article",
+      "priority": "0.8",
+      "title": "Get an email when someone answers an optional Google Forms question | Answerfinch",
+      "description": "Most people skip optional questions. Get an email only when someone writes in one, such as a comment or a callback request, instead of reading every response.",
+      "lastmod": "2026-11-30"
     }
   ],
   "noindex": []

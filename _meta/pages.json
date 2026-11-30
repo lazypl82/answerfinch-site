@@ -102,7 +102,7 @@
       "priority": "0.8",
       "title": "Send email based on a Google Forms answer with Apps Script | Answerfinch",
       "description": "Write a form-bound Apps Script that sends an email when a Google Forms answer matches. Test a form submit trigger and decide when to use an add-on.",
-      "lastmod": "2026-11-19"
+      "lastmod": "2026-11-30"
     },
     {
       "file": "help/email-notifications-multiple-people.html",

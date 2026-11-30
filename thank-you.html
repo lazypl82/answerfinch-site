@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-R6nlKvStvWzfQ8Ie45XrdL2oxnom54qyNfIRztF8AYg='; style-src 'sha256-NRb01lGRA2yfQUn5oLxcF6DG4q/94qebIftniZklsqY='; img-src data:; font-src 'self'; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-yMGHTsY/tGYL8YEm7+MgTB4mDIwDw3yXdqdCuuTSUi8='; style-src 'sha256-NRb01lGRA2yfQUn5oLxcF6DG4q/94qebIftniZklsqY='; img-src data:; font-src 'self'; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
 <script>(()=>{
   'use strict';
   let query=location.search,clean=false;
@@ -26,23 +26,20 @@
     if(status)status.textContent='';
   }
   function keysFromQuery(raw){
-    if(!raw||new TextEncoder().encode(raw).length>8192||/%(?![0-9a-f]{2})/i.test(raw))return null;
-    const params=new URLSearchParams(raw),seen=new Set();
-    for(const [name,value]of params){
-      if(seen.has(name)||/[\u0000-\u001f\u007f\ufffd]/u.test(name+value))return null;
-      seen.add(name);
+    const params=new URLSearchParams(raw);
+    const status=params.get('status');
+    if(status!=='active'&&status!=='succeeded')return null;
+    if(!params.get('subscription_id')?.trim()&&!params.get('payment_id')?.trim())return null;
+    const keys=new Set();
+    for(const supplied of params.getAll('license_key')){
+      for(const part of supplied.split(',')){
+        const value=part.replace(/^ +| +$/g,'');
+        if(!/^[A-Za-z0-9_-]{16,200}$/.test(value))continue;
+        keys.add(value);
+        if(keys.size===20)return [...keys];
+      }
     }
-    const status=params.get('status'),payment=params.get('payment_id'),subscription=params.get('subscription_id');
-    if(status==='active'){
-      if(!subscription||!subscription.trim()||params.has('payment_id'))return null;
-    }else if(status==='succeeded'){
-      if(!payment||!payment.trim()||params.has('subscription_id'))return null;
-    }else return null;
-    const supplied=params.get('license_key');
-    if(!supplied)return null;
-    const keys=supplied.split(',').map(key=>key.trim());
-    if(keys.length>20||new Set(keys).size!==keys.length||keys.some(key=>!/^[A-Za-z0-9_-]{16,200}$/.test(key)))return null;
-    return keys;
+    return keys.size?[...keys]:null;
   }
   function loadFonts(){
     if(!clean||!document.fonts||typeof FontFace!=='function')return;

@@ -22,39 +22,43 @@
       "path": "/help/faq.html",
       "priority": "0.8",
       "jsonld": "faq",
-      "lastmod": "2026-11-23"
+      "lastmod": "2026-11-30"
     },
     {
       "file": "help/email-notifications-not-working.html",
       "path": "/help/email-notifications-not-working.html",
       "type": "article",
       "priority": "0.8",
-      "description": "Google Forms email notifications not arriving? Check Google's own notification settings first, then the Answerfinch send log, rules and daily sending limit."
+      "description": "Google Forms email notifications not arriving? Check Google's own notification settings first, then the Answerfinch send log, rules and daily sending limit.",
+      "lastmod": "2026-11-30"
     },
     {
       "file": "help/conditional-email-notifications.html",
       "path": "/help/conditional-email-notifications.html",
       "type": "article",
       "priority": "0.8",
-      "lastmod": "2026-11-23"
+      "lastmod": "2026-11-30"
     },
     {
       "file": "help/personalized-confirmation-email.html",
       "path": "/help/personalized-confirmation-email.html",
       "type": "article",
-      "priority": "0.8"
+      "priority": "0.8",
+      "lastmod": "2026-11-30"
     },
     {
       "file": "help/conditional-email-recipes.html",
       "path": "/help/conditional-email-recipes.html",
       "type": "article",
-      "priority": "0.8"
+      "priority": "0.8",
+      "lastmod": "2026-11-30"
     },
     {
       "file": "help/conference-signup-confirmation.html",
       "path": "/help/conference-signup-confirmation.html",
       "type": "article",
-      "priority": "0.8"
+      "priority": "0.8",
+      "lastmod": "2026-11-30"
     },
     {
       "file": "help/choose-google-forms-email-add-on.html",
@@ -71,7 +75,7 @@
       "priority": "0.8",
       "title": "Email different people based on Google Forms checkbox answers | Answerfinch",
       "description": "Send Google Forms checkbox answers to different people. See how to group choices for one inbox and test two routes from one response.",
-      "lastmod": "2026-11-19"
+      "lastmod": "2026-11-30"
     },
     {
       "file": "help/different-confirmation-emails-by-answer.html",
@@ -80,7 +84,7 @@
       "priority": "0.8",
       "title": "Send different Google Forms confirmation emails based on an answer | Answerfinch",
       "description": "Send different confirmation emails to Google Forms respondents. Write one message for each answer and check both messages before you share the form.",
-      "lastmod": "2026-11-19"
+      "lastmod": "2026-11-30"
     },
     {
       "file": "help/free-conditional-email-options.html",
@@ -107,7 +111,7 @@
       "priority": "0.8",
       "title": "Send Google Forms email notifications to multiple people | Answerfinch",
       "description": "Send the same Google Forms response notification to multiple people. See when to use personal alerts, a Google Group address or one rule per address.",
-      "lastmod": "2026-11-20"
+      "lastmod": "2026-11-30"
     },
     {
       "file": "help/email-notifications-with-responses.html",
@@ -117,7 +121,7 @@
       "type": "article",
       "priority": "0.8",
       "title": "Get Google Forms email notifications with responses included | Answerfinch",
-      "description": "Get Google Forms answers by email. Use Email me every response for your first rule or choose which answers to include.",
+      "description": "Get Google Forms answers by email. Use Send to my email for your first rule or choose which answers to include.",
       "lastmod": "2026-11-23"
     },
     {

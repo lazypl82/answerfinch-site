@@ -36,7 +36,7 @@
 <main>
   <h1>Email different people based on Google Forms checkbox answers</h1>
   <p class="dek">When respondents can select several answers, use a separate rule for each address you want to email. If several options should go to one address, group them in one rule. On Free you can run one rule at a time across your Google account. To run several routes at once, use Pro.</p>
-  <p class="soft">By Lazy Labs. <time datetime="2026-11-19">November 19, 2026</time>. Steps checked against Answerfinch v8.</p>
+  <p class="soft">By Lazy Labs. <time datetime="2026-11-30">November 30, 2026</time>. Steps checked against Answerfinch v10.</p>
 
   <section class="section">
     <h2>Decide who needs to know</h2>
@@ -50,13 +50,13 @@
 
   <section class="section">
     <h2>Set up the routes</h2>
-    <p>If you see <b>Run this rule on Free instead</b> when you open a new rule, choose it to open the editor. You can choose which rule runs after you save.</p>
+    <p>If you see <b>Create rule on Free</b> when you open a new rule, choose it to open the editor. You can choose which rule runs after you save.</p>
     <ol>
-      <li>Open Answerfinch from the add-on menu in the form. If prompted, choose <b>Start in this form</b>. Choose <b>Create a rule</b>, or <b>New rule</b> if you already saved a rule in this form.</li>
-      <li>Enter “Facilities requests” in <b>Rule name</b>. Under <b>When</b>, pick “What do you need?” Choose <b>contains</b> and select Room setup. Under <b>Send to</b>, choose <b>This address</b> and enter the facilities address. Write the subject and message. Choose <b>Save</b>, then <b>Save rule</b>.</li>
-      <li>Choose <b>New rule</b> and enter “AV requests” in <b>Rule name</b>. Pick the same question. Choose <b>is any of</b> and select Microphone and Projector. Hold Ctrl on Windows or Command on Mac to select both in the list. Set <b>This address</b> to the AV address. Write the subject and message. Choose <b>Save</b>, then <b>Save rule</b>.</li>
+      <li>Open Answerfinch from the add-on menu in the form. If prompted, choose <b>Start in this form</b>. Choose <b>Route emails by answer</b>, or <b>New rule</b> if you already saved a rule in this form.</li>
+      <li>Enter “Facilities requests” in <b>Rule name</b>. Under <b>Condition</b>, pick “What do you need?” Choose <b>Is one of</b>, open the value list and tick Room setup. Under <b>Recipient</b>, choose <b>This address</b> and enter the facilities address. Write the subject and message. Choose <b>Save</b>, then <b>Save rule</b>.</li>
+      <li>Choose <b>New rule</b> and enter “AV requests” in <b>Rule name</b>. Pick the same question. Choose <b>Is one of</b> and tick Microphone and Projector. Set <b>This address</b> to the AV address. Write the subject and message. Choose <b>Save</b>, then <b>Save rule</b>.</li>
     </ol>
-    <p>On a checkbox question, <b>contains</b> checks for a selected option. Use <b>is any of</b> when several options should match the same rule. Picking Microphone and Projector in a single response matches the AV rule once.</p>
+    <p>On a checkbox question, <b>Is one of</b> matches when the respondent selected at least one of the options you ticked. Tick one option for its own route, or several when they should go to the same address. Picking Microphone and Projector in a single response matches the AV rule once.</p>
   </section>
 
   <section class="section">

@@ -37,7 +37,7 @@
 <p class="kicker">Guide</p>
 <h1>Send Google Forms email notifications based on answers</h1>
 <p class="dek">If your form collects different kinds of inquiries, not everyone needs every response. Here you'll set up one rule so that sales inquiries go to the person who handles sales.</p>
-<p class="soft">Last updated: November 23, 2026</p>
+<p class="soft">Last updated: November 30, 2026</p>
 <p>Try it on a copy of your form or a small test form first, so you don't email a real customer or teammate while you learn.</p>
 
 <h2>Before you start</h2>
@@ -47,12 +47,12 @@
 <p class="soft">If you only want an email every time someone responds, Google Forms can already do that under Responses → More → Get email notifications for new responses. See <a href="https://support.google.com/docs/answer/139706?hl=en">Google's help page</a>. Answerfinch is for when the email should depend on the answer, or include it.</p>
 
 <h2>1. Create the rule</h2>
-<p>Open Answerfinch from your form's add-on menu. If you see Connect this form, choose Start in this form. For the sales rule in this guide, choose Create a rule or New rule. If you see Run this rule on Free instead, choose it to open the editor. If you already have a rule you want to change, choose Edit on that rule.</p>
+<p>Open Answerfinch from your form's add-on menu. If you see Connect this form, choose Start in this form. For the sales rule in this guide, choose Route emails by answer or New rule. If you see Create rule on Free, choose it to open the editor. If you already have a rule you want to change, open Rule actions (⋮) on that rule and choose Edit rule.</p>
 <p>If you're setting up your first rule and want the answers emailed to you, choose <b>Send to my email</b> if you see it. After saving, choose <b>Preview and test</b> and check the email before you choose <b>Turn on alerts and send test</b>. See <a href="email-notifications-with-responses.html#email-me-every-response">how to set up emails with the answers</a>.</p>
 <ul class="ruled">
   <li><span class="k">Rule name</span><span class="v">Sales inquiry alert</span></li>
-  <li><span class="k">When</span><span class="v">Inquiry type is Sales</span></li>
-  <li><span class="k">Send to</span><span class="v">This address: your own email while you test</span></li>
+  <li><span class="k">Condition</span><span class="v">Inquiry type, Is equal to, Sales</span></li>
+  <li><span class="k">Recipient</span><span class="v">This address: your own email while you test</span></li>
   <li><span class="k">Rule active</span><span class="v">checked</span></li>
 </ul>
 <p>For a multiple-choice question, you pick the value from the question's own choices. For a text question you type the value, and it has to match exactly, including capital letters and spaces. You don't need a second rule to ignore Support responses.</p>
@@ -67,8 +67,8 @@
 <p>Name: Sam</p>
 <p>Message: I would like a quote</p>
 </blockquote>
-<p>You start with plain text. Under Format, choose HTML if you want basic formatting.</p>
-<p>On the right, the preview shows the email built from a recent matching response. Choose Refresh after you change anything. If no recent response matches, the picker says Latest response (no recent match). If it asks you to Select a response, pick one from the list. The preview never sends anything.</p>
+<p>You start with Plain text. For basic formatting, change the menu beside Insert answer from Plain text to HTML.</p>
+<p>On the right, the preview shows the email built from a recent matching response. Choose Refresh after you change anything. If recent responses don't match, the picker says Latest (no match) and shows one that doesn't. If the form has no responses yet, it says Examples and uses example answers. If it asks you to Select a response, pick one from the list. The preview never sends anything.</p>
 <p>When it looks right, choose Save, check the summary, and choose Save rule. Saving a rule doesn't turn on alerts for the form. That's the next step.</p>
 
 <h2>3. Turn on alerts and send yourself a test</h2>
@@ -80,9 +80,9 @@
 <p>In the send log, Sent means Google accepted the email for sending. It doesn't tell you whether it reached the inbox, so check your inbox too. Tests count toward Google's daily sending limit.</p>
 
 <h2>4. Check it with a real response</h2>
-<p>Keep your own address on the rule for now. Submit a new response with Inquiry type set to Sales, then open Send log, choose Refresh and look for an Automatic entry.</p>
+<p>Keep your own address on the rule for now. Submit a new response with Inquiry type set to Sales, then open Send log, choose Refresh and look for a new entry for that response. Tests are marked Test send, or Test · example answers if the form had no responses yet.</p>
 <p>A Support response doesn't match this rule, so Answerfinch doesn't send anything and may not add a log entry. That's expected.</p>
-<p>When you're happy with it, choose Edit on the rule, change the address to your sales teammate's, and save again.</p>
+<p>When you're happy with it, open Rule actions (⋮) on the rule, choose Edit rule, change the address to your sales teammate's, and save again.</p>
 <p><img class="sidebar-example" alt="The Answerfinch send log with Sent, Failed and Unknown entries" src="assets/screenshots/891daf2-send-log.png" width="270" height="800"></p>
 <p><em>The send log, with example entries.</em></p>
 

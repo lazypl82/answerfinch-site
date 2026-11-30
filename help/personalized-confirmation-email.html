@@ -37,7 +37,7 @@
 <p class="kicker">Guide</p>
 <h1>Send a personalized confirmation email from Google Forms</h1>
 <p class="dek">If people only need a copy of their answers, Google Forms can send that for you. Use Answerfinch when you want your own message, with their answers in it, or only for certain answers.</p>
-<p class="soft">Last updated: November 16, 2026</p>
+<p class="soft">Last updated: November 30, 2026</p>
 
 <h2>First, see if Google's receipts are enough</h2>
 <p>In your form, open Settings, then Responses.</p>
@@ -60,12 +60,12 @@
 <p>Submit one sample response yourself, for example Name: Sam and Session: Friday workshop. You'll use it to preview the email.</p>
 
 <h2>1. Choose when it runs</h2>
-<p>Open Answerfinch from the form's add-on menu. The first time, you may see Connect this form; choose Start in this form. Then choose Create a rule and name it Registration confirmation. If this form already has one of your rules, choose Edit on it instead.</p>
-<p>Under When, choose Name, then is not empty. Name is required, so every completed response matches. If only one kind of registration should get the email, use that question with is and pick the value instead. A rule has one condition.</p>
+<p>Open Answerfinch from the form's add-on menu. The first time, you may see Connect this form; choose Start in this form. Then choose Route emails by answer, or New rule if you already have rules here. If you see Create rule on Free, choose it to open the editor. Enter Registration confirmation as the Rule name. To change a rule you already have, open Rule actions (⋮) on it and choose Edit rule instead.</p>
+<p>Under Condition, choose Name, then Has an answer. Name is required, so every completed response matches. If only one kind of registration should get the email, use that question with Is equal to and pick the value instead. A rule has one condition.</p>
 
 <h2>2. Choose who gets it</h2>
-<p>Under Send to, choose The person who filled in the form, then Email collected by Google Forms. If your form asks for an email in its own question, choose that question instead. If email collection is off, or Answerfinch can't check it, you'll need to choose a question before you can save.</p>
-<p><img alt="A confirmation rule: when Name is not empty, email the person who filled in the form" src="assets/screenshots/confirmation-rule@2x.png" width="760" height="620"></p>
+<p>Under Recipient, choose Respondent, then Google Forms email. If your form asks for an email in its own question, choose that question from the same list instead. If email collection is off, or Answerfinch can't check it, you'll need to choose a question before you can save.</p>
+<p><img alt="A confirmation rule: when Name has an answer, email the respondent" src="assets/screenshots/confirmation-rule@2x.png" width="760" height="620"></p>
 <p><em>The confirmation rule in the editor.</em></p>
 <p>Answerfinch sends to one address from the response. Anyone can type someone else's address into a text question, so don't treat it as proof of who they are, and test with your own address first.</p>
 
@@ -79,7 +79,7 @@
 <p>Only say what the form can back up. Don't promise approval, a payment or a seat unless something outside the form has confirmed it.</p>
 <p><img alt="The confirmation message with Name and Session answers, and its preview" src="assets/screenshots/confirmation-template@2x.png" width="760" height="620"></p>
 <p><em>The message and its preview.</em></p>
-<p>The preview on the right shows the email built from a recent matching response. If no recent response matches, the picker says Latest response (no recent match). If it asks you to Select a response, pick one from the list. Choose Refresh after you change anything. The preview never sends anything. When it looks right, choose Save, check the summary, and choose Save rule.</p>
+<p>The preview on the right shows the email built from a recent matching response. If recent responses don't match, the picker says Latest (no match) and shows one that doesn't. If the form has no responses yet, it says Examples and uses example answers. If it asks you to Select a response, pick one from the list. Choose Refresh after you change anything. The preview never sends anything. When it looks right, choose Save, check the summary, and choose Save rule.</p>
 
 <h2>4. Turn on alerts and send yourself a test</h2>
 <p>If you see Preview and test on the rule, choose it to check the test email. Confirm with Turn on alerts and send test.</p>
@@ -94,7 +94,7 @@
 
 <h2>If a confirmation is missing</h2>
 <p>Check that the rule is active, alerts are on, the condition matches, the response has one valid address, and Google's daily sending limit hasn't run out. Tests and resends count toward that limit.</p>
-<p>If Review and resend is offered for a Failed or Unknown entry, choose it, check the preview, then choose Resend with current rule. Unknown can mean the first email did go out, so resending could send it twice. A resend uses the current rule and response, not a saved copy of the original.</p>
+<p>If a Failed or Unknown entry in Send log shows Resend, or Resend anyway for Unknown, choose it, check the preview, then choose Resend with current rule. Unknown can mean the first email did go out, so resending could send it twice. A resend uses the current rule and response, not a saved copy of the original.</p>
 <p>Each form keeps its latest 200 log entries, and you can view or resend entries from the last 30 days, whichever limit comes first. Answerfinch doesn't send responses automatically if it sees them more than 48 hours after they were submitted.</p>
 <p>For help, email <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> with the step, the app version, any error code and the time in UTC. Please don't send responses, addresses, message text or license keys. We reply within 2 business days.</p>
   <section class="section" id="related">

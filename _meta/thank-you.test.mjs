@@ -64,6 +64,8 @@ const cases = [
   ['key only', `?license_key=${key}`, []],
   ['repeated unrelated names', `?subscription_id=sub_example&status=active&email=%ZZ&email=opaque&license_key=${key}`, [key]],
   ['repeated key parameter and encoded comma', `?subscription_id=sub_example&status=active&license_key=${key}%2C${anotherKey}&license_key=${key}`, [key, anotherKey]],
+  ['ASCII space after an encoded comma', `?subscription_id=sub_example&status=active&license_key=${key}%2C%20${anotherKey}`, [key, anotherKey]],
+  ['ASCII spaces at the ends of keys', `?subscription_id=sub_example&status=active&license_key=%20${key}%20%2C%20${anotherKey}%20`, [key, anotherKey]],
   ['invalid key beside a usable key', `?subscription_id=sub_example&status=active&license_key=invalid%21&license_key=${key}`, [key]],
   ['unsupported key characters', '?subscription_id=sub_example&status=active&license_key=SYNTHETIC_TEST%21KEY_01', []],
   ['key with a trailing line break', `?subscription_id=sub_example&status=active&license_key=${key}%0A`, []],

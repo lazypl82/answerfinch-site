@@ -10,9 +10,12 @@ SITE = cfg['site']; IMG = SITE + cfg['default_image']; MP = cfg['marketplace']
 def esc(s): return html.escape(s, quote=True)
 
 translations = {}
+x_defaults = {}
 for page in cfg['pages']:
     if group := page.get('translation_group'):
         translations.setdefault(group, {})[page['lang']] = page['path']
+        if page.get('x_default'):
+            x_defaults[group] = page['path']
 
 LOGO = SITE + "/icon-512.png"
 ORG = {"@type": "Organization", "@id": SITE + "/#lazylabs", "name": "Lazy Labs", "url": SITE + "/",
@@ -89,6 +92,8 @@ for p in cfg['pages']:
         f'<link rel="alternate" hreflang="{esc(lang)}" href="{esc(SITE + path)}">\n'
         for lang, path in translations.get(p.get('translation_group'), {}).items()
     )
+    if xd := x_defaults.get(p.get('translation_group')):
+        alternates += f'<link rel="alternate" hreflang="x-default" href="{esc(SITE + xd)}">\n'
     block = ('<!-- meta:start -->\n'
              f'<meta name="description" content="{esc(desc)}">\n'
              f'<link rel="canonical" href="{url}">\n'

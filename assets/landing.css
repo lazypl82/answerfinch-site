@@ -339,3 +339,5 @@ body:lang(ko) { word-break:keep-all; overflow-wrap:break-word; }
   .top:is(:lang(ja),:lang(es),:lang(pt)) nav .btn { padding:0 8px; }
 }
 .nw { white-space:nowrap; }
+.hx-ex { margin:-16px 0 32px; max-width:520px; color:var(--soft); font-size:16px; line-height:24px; }
+@media (max-width:600px) { .hx-ex { margin:-8px 0 20px; font-size:15px; line-height:22px; } }

@@ -12,7 +12,7 @@
       "type": "website",
       "priority": "1.0",
       "title": "Answerfinch: Form Notifications & Email Routing for Google Forms",
-      "description": "Answerfinch is a Google Forms™ add-on that sends emails based on form answers. On Free you run one rule at a time across your Google account. Pro is $4 a month or $29 a year.",
+      "description": "Answerfinch is a Google Forms™ add-on that automatically emails new responses that match your rules to you, your team or the respondent. On Free you run one rule at a time across your Google account. Pro is $4 a month or $29 a year.",
       "jsonld": "software"
     },
     {
@@ -23,7 +23,7 @@
       "type": "website",
       "priority": "0.9",
       "title": "Answerfinch: notificaciones y correos según la respuesta en Formularios de Google",
-      "description": "Answerfinch es un complemento de Formularios de Google™ que envía correos según las respuestas. Con el plan gratuito ejecutas una regla a la vez en toda tu cuenta de Google. Pro cuesta 4 USD al mes o 29 USD al año.",
+      "description": "Answerfinch es un complemento de Formularios de Google™ que envía correos automáticos cuando alguien responde: según tus reglas, a tu correo, a tu equipo o a quien respondió. Con el plan gratuito ejecutas una regla a la vez en toda tu cuenta de Google. Pro cuesta 4 USD al mes o 29 USD al año.",
       "lastmod": "2026-12-01"
     },
     {
@@ -34,7 +34,7 @@
       "type": "website",
       "priority": "0.9",
       "title": "Answerfinch: notificações e e-mails conforme a resposta nos Formulários Google",
-      "description": "O Answerfinch é um complemento dos Formulários Google™ que envia e-mails conforme as respostas. No plano gratuito, você executa uma regra por vez em toda a sua Conta do Google. O Pro custa US$ 4 por mês ou US$ 29 por ano.",
+      "description": "O Answerfinch é um complemento dos Formulários Google™ que envia e-mails automáticos quando alguém responde: conforme as suas regras, para você, sua equipe ou quem respondeu. No plano gratuito, você executa uma regra por vez em toda a sua Conta do Google. O Pro custa US$ 4 por mês ou US$ 29 por ano.",
       "lastmod": "2026-12-01"
     },
     {
@@ -45,7 +45,7 @@
       "type": "website",
       "priority": "0.9",
       "title": "Answerfinch：Google フォームの回答通知とメール振り分け",
-      "description": "Answerfinch は、フォームの回答内容に応じてメールを送る Google フォーム™ のアドオンです。無料プランでは Google アカウント全体で同時に1件のルールを実行できます。Pro は月額 US$4 または年額 US$29 です。",
+      "description": "Answerfinch は、Google フォーム™ に回答が届くと、ルールに合わせて回答内容を入れたメールを自動で送るアドオンです。宛先は自分、チーム、回答者本人から選べます。無料プランでは Google アカウント全体で同時に1件のルールを実行できます。Pro は月額 US$4 または年額 US$29 です。",
       "lastmod": "2026-12-01"
     },
     {
@@ -55,8 +55,8 @@
       "translation_group": "home",
       "type": "website",
       "priority": "0.9",
-      "title": "Answerfinch: Google 설문지 응답 알림과 조건별 메일 보내기",
-      "description": "Answerfinch는 설문지 응답에 따라 메일을 보내는 Google 설문지™ 부가기능입니다. 무료 플랜에서는 Google 계정 전체에서 규칙을 한 번에 1개 실행할 수 있습니다. Pro는 월 US$4 또는 연 US$29입니다.",
+      "title": "Answerfinch: 구글 폼(Google 설문지) 응답 자동 메일 알림",
+      "description": "Answerfinch는 구글 폼(Google 설문지)에 응답이 들어오면 규칙에 따라 답변 내용을 담은 메일을 자동으로 보내는 부가기능입니다. 받는 사람은 나, 팀원, 응답자 중에서 정할 수 있습니다. 무료 플랜에서는 Google 계정 전체에서 규칙을 한 번에 1개 실행할 수 있고, Pro는 월 US$4 또는 연 US$29입니다.",
       "lastmod": "2026-12-01"
     },
     {

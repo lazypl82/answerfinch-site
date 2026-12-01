@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Answerfinch：Google フォームの回答通知とメール振り分け</title>
 <!-- meta:start -->
-<meta name="description" content="Answerfinch は、フォームの回答内容に応じてメールを送る Google フォーム™ のアドオンです。無料プランでは Google アカウント全体で同時に1件のルールを実行できます。Pro は月額 US$4 または年額 US$29 です。">
+<meta name="description" content="Answerfinch は、Google フォーム™ に回答が届くと、ルールに合わせて回答内容を入れたメールを自動で送るアドオンです。宛先は自分、チーム、回答者本人から選べます。無料プランでは Google アカウント全体で同時に1件のルールを実行できます。Pro は月額 US$4 または年額 US$29 です。">
 <link rel="canonical" href="https://answerfinch.com/ja/">
 <link rel="alternate" hreflang="en" href="https://answerfinch.com/">
 <link rel="alternate" hreflang="es" href="https://answerfinch.com/es/">
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Answerfinch by Lazy Labs">
 <meta property="og:title" content="Answerfinch：Google フォームの回答通知とメール振り分け">
-<meta property="og:description" content="Answerfinch は、フォームの回答内容に応じてメールを送る Google フォーム™ のアドオンです。無料プランでは Google アカウント全体で同時に1件のルールを実行できます。Pro は月額 US$4 または年額 US$29 です。">
+<meta property="og:description" content="Answerfinch は、Google フォーム™ に回答が届くと、ルールに合わせて回答内容を入れたメールを自動で送るアドオンです。宛先は自分、チーム、回答者本人から選べます。無料プランでは Google アカウント全体で同時に1件のルールを実行できます。Pro は月額 US$4 または年額 US$29 です。">
 <meta property="og:url" content="https://answerfinch.com/ja/">
 <meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -53,17 +53,17 @@
     <div class="wrap">
       <div class="hx-copy">
         <p class="kicker">Google フォームのアドオン</p>
-        <h1 id="hero-title">Google&nbsp;フォームの回答を、<span class="nw">必要な人に</span>メールで届ける</h1>
-        <p class="lede">回答を自分、チーム、回答者本人に送れます。すべての回答を送ることも、特定の回答があったときだけ送ることもできます。</p>
+        <h1 id="hero-title">Google&nbsp;フォームに回答が届いたら、<span class="nw">自動で</span>メールを送ります</h1>
+        <p class="lede">フォームが送信されると、Answerfinch が回答内容を入れたメールを自分、チーム、回答者本人に送ります。すべての回答を送るか、条件に合う回答だけを送るかを選べます。</p>
         <div class="cta">
           <a class="btn btn-primary btn-lg" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-ja" hreflang="en">無料でインストール</a>
           <a class="btn btn-secondary btn-lg" href="#how">使い方を見る</a>
         </div>
-        <a class="hx-demo" href="https://youtu.be/nmmAfdP8hsQ?cc_load_policy=1&amp;cc_lang_pref=ja" target="_blank" rel="noopener" hreflang="en" aria-label="YouTube で 30秒のデモを見る（日本語字幕、新しいタブで開きます）">
+        <a class="hx-demo" href="https://youtu.be/nmmAfdP8hsQ?cc_load_policy=1&amp;cc_lang_pref=ja" target="_blank" rel="noopener" hreflang="en" aria-label="YouTube で30秒のデモを見る（日本語字幕、新しいタブで開きます）">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>
           <span>30秒のデモを見る（日本語字幕）</span>
         </a>
-        <p class="cta-note">無料プラン：同時に実行できるルールは 1件。Pro：月額 US$4 または年額 US$29。</p>
+        <p class="cta-note">無料プラン：同時に実行できるルールは1件。Pro：月額 US$4 または年額 US$29。</p>
         <ul class="hx-trust">
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Z"/></svg>ご利用の Google アカウント内で動作</li>
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 10h18"/></svg>カード登録なしで開始</li>
@@ -122,7 +122,7 @@
           <tbody>
             <tr><th scope="row">メールに回答内容</th><td class="them"><span class="m-label">Google フォーム：</span>新しい回答があったという通知</td><td class="us"><span class="m-label">Answerfinch：</span>選んだ質問への回答</td></tr>
             <tr><th scope="row">メールの受信者</th><td class="them"><span class="m-label">Google フォーム：</span>通知をオンにしたフォームの編集者</td><td class="us"><span class="m-label">Answerfinch：</span>指定したアドレス、または回答者</td></tr>
-            <tr><th scope="row">回答ごとに別の宛先</th><td class="them"><span class="m-label">Google フォーム：</span>非対応</td><td class="us"><span class="m-label">Answerfinch：</span>宛先ごとに 1件のルール</td></tr>
+            <tr><th scope="row">回答ごとに別の宛先</th><td class="them"><span class="m-label">Google フォーム：</span>非対応</td><td class="us"><span class="m-label">Answerfinch：</span>宛先ごとに1件のルール</td></tr>
             <tr><th scope="row">独自の件名と本文</th><td class="them"><span class="m-label">Google フォーム：</span>非対応</td><td class="us"><span class="m-label">Answerfinch：</span>対応</td></tr>
             <tr><th scope="row">回答者への確認メール</th><td class="them"><span class="m-label">Google フォーム：</span>メールアドレスを収集している場合は、回答のコピー</td><td class="us"><span class="m-label">Answerfinch：</span>自分で書いたメッセージと回答内容</td></tr>
             <tr><th scope="row">送信履歴と再送信</th><td class="them"><span class="m-label">Google フォーム：</span>非対応</td><td class="us"><span class="m-label">Answerfinch：</span>対応</td></tr>
@@ -153,7 +153,7 @@
           <p class="price">US$0</p>
           <p class="price-note">カード登録不要</p>
           <ul>
-            <li>同時に実行できるルールは 1件</li>
+            <li>同時に実行できるルールは1件</li>
             <li>メールに回答内容、宛先は自由に指定</li>
             <li>プレビュー、テストメール、送信履歴</li>
           </ul>
@@ -181,7 +181,7 @@
       <div class="cases">
         <div class="card"><h3>ご利用のアカウント内で動作</h3><p class="grow">Answerfinch は、ご利用の Google アカウントの Google Apps Script で動作します。アドオンがフォームの回答を Lazy Labs のサーバーに送ることはありません。</p></div>
         <div class="card"><h3>選んだ相手にだけ送信</h3><p class="grow">メールはルールで指定した宛先に送られます。テストメールは自分にだけ届きます。Pro の場合は、ライセンス確認のためにライセンスキーとアクティベーション情報が Dodo Payments に送られます。</p></div>
-        <div class="card"><h3>Google の上限が適用されます</h3><p class="grow">Google は、スクリプトが 1日にメールを送れる宛先の数に上限を設けています。Answerfinch 独自の 1日・1か月の上限はありません。</p><a class="more" href="/privacy.html" hreflang="en">プライバシーポリシー（英語）→</a></div>
+        <div class="card"><h3>Google の上限が適用されます</h3><p class="grow">Google は、スクリプトが1日にメールを送れる宛先の数に上限を設けています。Answerfinch 独自の1日・1か月の上限はありません。</p><a class="more" href="/privacy.html" hreflang="en">プライバシーポリシー（英語）→</a></div>
       </div>
     </div>
   </section>

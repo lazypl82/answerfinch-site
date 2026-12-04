@@ -139,3 +139,13 @@ footer { border-top:0; }
   .scope-table th, .scope-table td { padding-right:8px; }
   .scope-table tbody th code { font-size:12px; }
 }
+
+
+/* Business details remain visible in the document without JavaScript or expansion. */
+footer .business-info { margin-top:24px; padding-top:16px; border-top:1px solid var(--rule, var(--line)); color:var(--ink); overflow-wrap:anywhere; }
+footer .business-info h2 { margin:0 0 8px; color:inherit; font:inherit; font-weight:700; }
+footer .business-info dl { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap:4px 16px; margin:0; }
+footer .business-info dt, footer .business-info dd { display:inline; margin:0; }
+footer .business-info dt { margin-inline-end:0.45em; font-weight:600; }
+footer .business-info p { margin:8px 0 0; }
+footer .business-info a, .business-info-link a { text-decoration:underline; text-underline-offset:3px; }

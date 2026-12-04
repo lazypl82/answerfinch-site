@@ -4,6 +4,7 @@ It rewrites the block between <!-- meta:start --> and <!-- meta:end --> in each 
 sets <title> and the description, and writes robots.txt and sitemap.xml.
 sitemap lastmod is written only when a page sets "lastmod" in pages.json (update it when the content changes)."""
 import json, re, html, datetime, subprocess, sys
+from legal_footer import update_legal_footer
 cfg = json.load(open('_meta/pages.json'))
 SITE = cfg['site']; IMG = SITE + cfg['default_image']; MP = cfg['marketplace']
 
@@ -105,8 +106,14 @@ for p in cfg['pages']:
              + (jsonld(p.get('jsonld'), {**p, 'description': desc}) if p.get('jsonld') else '') +
              '<!-- meta:end -->')
     s = re.sub(r'(</title>)', r'\1\n' + block.replace('\\', '\\\\'), s, count=1)
-    open(f, 'w', encoding='utf-8').write(s)
+    open(f, 'w', encoding='utf-8').write(update_legal_footer(s, p.get('lang', 'en')))
     urls.append((url, p.get('lastmod'), p.get('priority', '0.5')))
+
+# Apply the same static disclosure to the standalone noindex error page.
+with open('404.html', encoding='utf-8') as page:
+    error_page = update_legal_footer(page.read(), 'en')
+with open('404.html', 'w', encoding='utf-8') as page:
+    page.write(error_page)
 
 with open('robots.txt', 'w') as r:
     body = ''.join(f'Disallow: /{n}\n' for n in cfg['noindex']) or 'Allow: /\n'

@@ -341,3 +341,16 @@ body:lang(ko) { word-break:keep-all; overflow-wrap:break-word; }
 .nw { white-space:nowrap; }
 .hx-ex { margin:-16px 0 32px; max-width:520px; color:var(--soft); font-size:16px; line-height:24px; }
 @media (max-width:600px) { .hx-ex { margin:-8px 0 20px; font-size:15px; line-height:22px; } }
+
+
+/* Business details remain visible in the document without JavaScript or expansion. */
+footer .business-info { margin-top:24px; padding-top:16px; border-top:1px solid var(--rule, var(--line)); color:var(--ink); overflow-wrap:anywhere; }
+footer .business-info h2 { margin:0 0 8px; color:inherit; font:inherit; font-weight:700; }
+footer .business-info dl { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap:4px 16px; margin:0; }
+footer .business-info dt, footer .business-info dd { display:inline; margin:0; }
+footer .business-info dt { margin-inline-end:0.45em; font-weight:600; }
+footer .business-info p { margin:8px 0 0; }
+footer .business-info a, .business-info-link a { text-decoration:underline; text-underline-offset:3px; }
+
+.withdrawal-notice { margin:16px auto 0; padding:12px 16px; max-width:62ch; border:1px solid var(--line); border-radius:8px; color:var(--ink); text-align:start; overflow-wrap:anywhere; }
+.business-info-link { margin:8px 0 0; font-size:14px; }

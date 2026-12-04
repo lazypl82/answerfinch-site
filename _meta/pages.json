@@ -244,10 +244,23 @@
     {
       "file": "terms.html",
       "path": "/terms.html",
+      "lang": "en",
       "type": "website",
       "priority": "0.3",
       "description": "Answerfinch terms for Pro billing, cancellation, refunds, and the notice and data export instructions we provide before ending the service.",
-      "lastmod": "2026-12-04"
+      "lastmod": "2026-12-04",
+      "translation_group": "terms",
+      "x_default": true
+    },
+    {
+      "file": "ko/terms.html",
+      "path": "/ko/terms.html",
+      "lang": "ko",
+      "translation_group": "terms",
+      "priority": "0.3",
+      "lastmod": "2026-12-04",
+      "title": "Answerfinch 이용약관 및 청약철회 안내",
+      "description": "Answerfinch Pro 결제, 해지, 청약철회, 환불과 서비스 종료 전 공지 및 데이터 내보내기 안내입니다."
     },
     {
       "file": "help/email-alert-for-urgent-responses.html",

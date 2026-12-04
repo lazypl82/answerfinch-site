@@ -31,8 +31,9 @@
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
 <!-- meta:end -->
 
-<link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/inter-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/figtree.css">
 <link rel="stylesheet" href="/assets/landing.css">
 </head>
 <body>
@@ -43,7 +44,7 @@
       <a class="hide-sm" href="#how">사용 방법</a>
       <a class="hide-sm" href="/help/" hreflang="en">가이드</a>
       <a href="#pricing">요금</a>
-      <a class="btn btn-primary" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-ko" hreflang="en">설치</a>
+      <a href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-ko" hreflang="en">설치</a>
     </nav>
   </div>
 </header>
@@ -57,8 +58,8 @@
         <p class="lede">답변 내용을 담아 내게, 팀원에게 또는 응답자에게 보내요. 모든 응답을 보내거나, 특정 답이 담긴 응답만 골라 보낼 수 있어요.</p>
         <p class="hx-ex">예: 환불 문의는 회계팀에 보내거나, 신청자에게 접수 확인 메일을 보낼 수 있어요.</p>
         <div class="cta">
-          <a class="btn btn-primary btn-lg" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-ko" hreflang="en">무료로 설치</a>
-          <a class="btn btn-secondary btn-lg" href="#how">사용 방법 보기</a>
+          <a class="btn-primary" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-ko" hreflang="en">무료로 설치</a>
+          <a class="text-action" href="#how">사용 방법 보기</a>
         </div>
         <a class="hx-demo" href="https://youtu.be/nmmAfdP8hsQ?cc_load_policy=1&amp;cc_lang_pref=ko" target="_blank" rel="noopener" hreflang="en" aria-label="YouTube에서 30초 데모 보기(한국어 자막, 새 탭에서 열림)">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>
@@ -100,12 +101,12 @@
 
   <section id="how" class="tint" aria-labelledby="how-title">
     <div class="wrap">
-      <h2 id="how-title">1분이면 규칙을 만들 수 있어요</h2>
-      <p class="sub">구글 폼 편집 화면의 부가기능 메뉴에서 Answerfinch를 여세요. 스프레드시트도 코드도 필요 없어요.</p>
-      <ol class="steps">
-        <li class="card"><h3>보낼 조건 고르기</h3><p>질문과 답을 고르세요. 예를 들어 ‘문의 유형이 환불’처럼요. 모든 응답을 보낼 수도 있어요.</p></li>
-        <li class="card"><h3>받는 사람 고르기</h3><p>정해 둔 주소나 내 메일, 또는 설문지에 응답한 사람에게 보낼 수 있어요.</p></li>
-        <li class="card"><h3>저장하고 켠 뒤 테스트</h3><p>메일을 미리 보고 규칙을 저장하세요. 규칙을 켠 다음 ‘규칙 메뉴’(⋮)에서 ‘테스트 메일 받기’를 눌러 확인해요.</p></li>
+      <div class="section-head"><h2 id="how-title">1분이면 규칙을 만들 수 있어요</h2>
+      <p class="sub">구글 폼 편집 화면의 부가기능 메뉴에서 Answerfinch를 여세요. 스프레드시트도 코드도 필요 없어요.</p></div>
+      <ol class="steps" role="list">
+        <li><h3>보낼 조건 고르기</h3><p>질문과 답을 고르세요. 예를 들어 ‘문의 유형이 환불’처럼요. 모든 응답을 보낼 수도 있어요.</p></li>
+        <li><h3>받는 사람 고르기</h3><p>정해 둔 주소나 내 메일, 또는 설문지에 응답한 사람에게 보낼 수 있어요.</p></li>
+        <li><h3>저장하고 켠 뒤 테스트</h3><p>메일을 미리 보고 규칙을 저장하세요. 규칙을 켠 다음 ‘규칙 메뉴’(⋮)에서 ‘테스트 메일 받기’를 눌러 확인해요.</p></li>
       </ol>
       <figure class="editor narrow">
         <div class="shot"><img src="/assets/v10/editor-ko.png" width="1520" height="1240" loading="lazy" alt="Answerfinch 규칙 편집 화면. 조건: 문의 유형이 환불과 같음. 받는 사람: 이 주소, billing@example.test. 아래에 제목과 본문이 있고, 오른쪽 미리보기에 이 응답으로 보낼 메일이 보여요."></div>
@@ -116,8 +117,8 @@
 
   <section aria-labelledby="compare-title">
     <div class="wrap narrow">
-      <h2 id="compare-title">구글 폼은 응답이 왔다고 알려 주고, Answerfinch는 응답 내용을 알려 줘요.</h2>
-      <p class="sub">그리고 필요한 사람에게 보내 줘요.</p>
+      <div class="section-head"><h2 id="compare-title">구글 폼은 응답이 왔다고 알려 주고, Answerfinch는 응답 내용을 알려 줘요.</h2>
+      <p class="sub">그리고 필요한 사람에게 보내 줘요.</p></div>
       <div class="table-wrap">
         <table class="compare">
           <thead><tr><th scope="col"><span class="visually-hidden">기능</span></th><th scope="col">구글 폼 기본 알림</th><th scope="col" class="us">Answerfinch</th></tr></thead>
@@ -136,19 +137,19 @@
 
   <section aria-labelledby="cases-title">
     <div class="wrap">
-      <h2 id="cases-title">쇼핑몰, 학교, 행사에서</h2>
-      <p class="sub">질문과 답을 고르고, 알릴 사람을 고르세요.</p>
-      <div class="cases">
-        <div class="card"><p class="case-tag">쇼핑몰</p><h3>요청을 담당 팀에 보내기</h3><p class="grow">환불은 회계팀으로, 도매 문의는 영업팀으로, 지원 문의는 고객센터로 보내요.</p><a class="more" href="/help/conditional-email-notifications.html" hreflang="en">영어 가이드 읽기 →</a></div>
-        <div class="card"><p class="case-tag">학교</p><h3>상담 신청 확인 메일 보내기</h3><p class="grow">학부모마다 자신이 고른 시간대가 담긴 확인 메일을 받아요.</p><a class="more" href="/help/conference-signup-confirmation.html" hreflang="en">영어 가이드 읽기 →</a></div>
-        <div class="card"><p class="case-tag">행사</p><h3>모든 신청을 받은편지함에서 받기</h3><p class="grow">신청이 들어올 때마다 응답 내용과 함께 확인해요.</p><a class="more" href="/help/ko/email-notifications-with-responses.html">가이드 읽기 →</a></div>
-      </div>
+      <div class="section-head"><h2 id="cases-title">쇼핑몰, 학교, 행사에서</h2>
+      <p class="sub">질문과 답을 고르고, 알릴 사람을 고르세요.</p></div>
+      <ul class="case-list">
+        <li><p class="case-tag">쇼핑몰</p><h3>요청을 담당 팀에 보내기</h3><p>환불은 회계팀으로, 도매 문의는 영업팀으로, 지원 문의는 고객센터로 보내요.</p><a class="more" href="/help/conditional-email-notifications.html" hreflang="en">영어 가이드 읽기 →</a></li>
+        <li><p class="case-tag">학교</p><h3>상담 신청 확인 메일 보내기</h3><p>학부모마다 자신이 고른 시간대가 담긴 확인 메일을 받아요.</p><a class="more" href="/help/conference-signup-confirmation.html" hreflang="en">영어 가이드 읽기 →</a></li>
+        <li><p class="case-tag">행사</p><h3>모든 신청을 받은편지함에서 받기</h3><p>신청이 들어올 때마다 응답 내용과 함께 확인해요.</p><a class="more" href="/help/ko/email-notifications-with-responses.html">가이드 읽기 →</a></li>
+      </ul>
     </div>
   </section>
 
   <section id="pricing" class="tint" aria-labelledby="pricing-title">
     <div class="wrap narrow">
-      <div class="center"><h2 id="pricing-title">요금</h2><p class="sub">규칙 1개로 무료로 시작하고, 더 필요할 때 Pro로 업그레이드하세요.</p></div>
+      <div class="section-head"><h2 id="pricing-title">요금</h2><p class="sub">규칙 1개로 무료로 시작하고, 더 필요할 때 Pro로 업그레이드하세요.</p></div>
       <div class="plans">
         <div class="card plan">
           <h3>무료 플랜</h3>
@@ -159,7 +160,7 @@
             <li>응답 내용을 담은 메일, 받는 사람 자유 지정</li>
             <li>미리보기, 테스트 메일, 보낸 메일 기록</li>
           </ul>
-          <a class="btn btn-primary" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-ko" hreflang="en">무료로 설치</a>
+          <a class="text-action" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-ko" hreflang="en">무료로 설치</a>
         </div>
         <div class="card plan">
           <h3>Pro</h3>
@@ -170,7 +171,7 @@
             <li>내 Google 계정의 모든 설문지에서</li>
             <li>무료 플랜 기능 모두 포함</li>
           </ul>
-          <a class="btn btn-secondary" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-ko" hreflang="en">무료로 시작하고 나중에 업그레이드</a>
+          <a class="text-action" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-ko" hreflang="en">무료로 시작하고 나중에 업그레이드</a>
         </div>
       </div>
       <p class="fine">서비스 제공자는 레이지 랩스이며 Pro 판매 및 결제는 Dodo Payments가 담당합니다. 자동 갱신을 중단하려면 부가기능에서 <strong>요금제 → 고객 포털 열기</strong>를 선택하세요. 결제 문의는 <a href="mailto:support@answerfinch.com">support@answerfinch.com</a>으로 보내 주세요. 해지 적용일은 확인 안내에서 확인하세요.</p>
@@ -180,21 +181,21 @@
 
   <section aria-labelledby="data-title">
     <div class="wrap">
-      <h2 id="data-title">Answerfinch는 응답을 내 Google 계정 안에서 처리해요</h2>
-      <div class="cases">
-        <div class="card"><h3>내 계정에서 실행</h3><p class="grow">Answerfinch는 내 Google 계정의 Google Apps Script에서 실행돼요. 부가기능은 설문지 응답을 Lazy Labs 서버로 보내지 않아요.</p></div>
-        <div class="card"><h3>내가 고른 사람에게만</h3><p class="grow">메일은 규칙에 지정한 받는 사람에게 가요. 테스트 메일은 나에게만 와요. Pro에서는 라이선스 확인을 위해 라이선스 키와 활성화 정보가 Dodo Payments로 전송돼요.</p></div>
-        <div class="card"><h3>Google 한도가 적용돼요</h3><p class="grow">Google은 스크립트가 하루에 메일을 보낼 수 있는 받는 사람 수를 제한해요. Answerfinch는 일일·월간 한도를 따로 두지 않아요.</p><a class="more" href="/ko/privacy.html" hreflang="ko">개인정보처리방침 →</a></div>
+      <div class="section-head"><h2 id="data-title">Answerfinch는 응답을 내 Google 계정 안에서 처리해요</h2></div>
+      <div class="data-list">
+        <div class="data-row"><h3>내 계정에서 실행</h3><p>Answerfinch는 내 Google 계정의 Google Apps Script에서 실행돼요. 부가기능은 설문지 응답을 Lazy Labs 서버로 보내지 않아요.</p></div>
+        <div class="data-row"><h3>내가 고른 사람에게만</h3><p>메일은 규칙에 지정한 받는 사람에게 가요. 테스트 메일은 나에게만 와요. Pro에서는 라이선스 확인을 위해 라이선스 키와 활성화 정보가 Dodo Payments로 전송돼요.</p></div>
+        <div class="data-row"><h3>Google 한도가 적용돼요</h3><p>Google은 스크립트가 하루에 메일을 보낼 수 있는 받는 사람 수를 제한해요. Answerfinch는 일일·월간 한도를 따로 두지 않아요.</p><a class="more" href="/ko/privacy.html" hreflang="ko">개인정보처리방침 →</a></div>
       </div>
       <p class="fine"><a href="/changelog/" hreflang="en">변경 이력(영어)</a> · <a href="/ko/privacy.html#data-permissions" hreflang="ko">데이터와 권한</a></p>
     </div>
   </section>
 
   <section class="closing" aria-labelledby="closing-title">
-    <div class="wrap center">
-      <h2 id="closing-title">다음 응답부터 필요한 사람에게 보내세요</h2>
-      <p class="sub">Google Workspace Marketplace에서 설치하세요. 첫 규칙을 만들다 막히면 support@answerfinch.com으로 메일 주세요. 설정을 도와드릴게요.</p>
-      <div class="cta"><a class="btn btn-primary btn-lg" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-ko" hreflang="en">무료로 설치</a></div>
+    <div class="wrap">
+      <div class="section-head"><h2 id="closing-title">다음 응답부터 필요한 사람에게 보내세요</h2>
+      <p class="sub">Google Workspace Marketplace에서 설치하세요. 첫 규칙을 만들다 막히면 support@answerfinch.com으로 메일 주세요. 설정을 도와드릴게요.</p></div>
+      <div class="cta"><a class="text-action" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-ko" hreflang="en">무료로 설치</a></div>
     </div>
   </section>
 </main>

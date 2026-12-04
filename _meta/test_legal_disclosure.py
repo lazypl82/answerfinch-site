@@ -52,5 +52,16 @@ class LegalDisclosure(unittest.TestCase):
                     self.assertIn(value, source)
 
 
+    def test_eu_uk_proportionate_cost_is_not_a_waiver_or_automatic_deduction(self):
+        for filename, required in (
+            ("terms.html", ("contract date, not from license connection", "does not by itself end", "expressly request", "until you notify the seller", "no such cost is deducted")),
+            ("ko/terms.html", ("계약을 체결한 날부터", "철회권이 사라지지 않습니다", "명시적으로 요청", "판매자에게 철회를 통지할 때까지", "차감하지 않습니다")),
+        ):
+            with self.subTest(file=filename):
+                source = Path(filename).read_text()
+                for value in (*required, 'id="early-start-withdrawal"', 'legislation.gov.uk/uksi/2013/3134/regulation/36', '02011L0083-20220528'):
+                    self.assertIn(value, source)
+
+
 if __name__ == "__main__":
     unittest.main()

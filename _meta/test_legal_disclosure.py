@@ -59,7 +59,7 @@ class LegalDisclosure(unittest.TestCase):
         ):
             with self.subTest(file=filename):
                 source = Path(filename).read_text()
-                for value in (*required, 'id="early-start-withdrawal"', 'legislation.gov.uk/uksi/2013/3134/regulation/36', '02011L0083-20220528'):
+                for value in (*required, 'id="early-start-withdrawal"', 'legislation.gov.uk/uksi/2013/3134/regulation/36', '02011L0083-20260927'):
                     self.assertIn(value, source)
 
 

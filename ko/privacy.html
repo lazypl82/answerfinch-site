@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Answerfinch 개인정보처리방침</title>
+<!-- meta:start -->
+<meta name="description" content="Answerfinch의 설문 응답 처리, Google 권한, 개인정보 보유와 파기, 국외 이전 및 정보주체 권리 안내입니다.">
+<link rel="canonical" href="https://answerfinch.com/ko/privacy.html">
+<link rel="alternate" hreflang="en" href="https://answerfinch.com/privacy.html">
+<link rel="alternate" hreflang="ko" href="https://answerfinch.com/ko/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://answerfinch.com/privacy.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Answerfinch by Lazy Labs">
+<meta property="og:title" content="Answerfinch 개인정보처리방침">
+<meta property="og:description" content="Answerfinch의 설문 응답 처리, Google 권한, 개인정보 보유와 파기, 국외 이전 및 정보주체 권리 안내입니다.">
+<meta property="og:url" content="https://answerfinch.com/ko/privacy.html">
+<meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="icon" type="image/svg+xml" href="/assets/answerfinch-mark.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#FFFFFF">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
+<!-- meta:end -->
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="trust-page">
+<header class="top">
+  <a class="mark" href="/ko/"><img src="/assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a>
+  <nav><a href="/ko/#pricing">요금</a><a href="/support.html" hreflang="en">지원(영어)</a><a href="/install" hreflang="en">설치(영어)</a></nav>
+</header>
+<main>
+  <h1>Answerfinch 개인정보처리방침</h1>
+  <p class="muted">최종 개정일: 2026년 12월 4일 · <a href="/privacy.html" lang="en" hreflang="en">English privacy policy</a></p>
+  <p>레이지 랩스는 Google 설문지 부가기능 Answerfinch를 제공합니다. 설문 응답은 사용자의 Google 계정 안에서 Google Apps Script로 처리합니다. 규칙에 지정한 수신자에게 메일을 보내며 테스트 메일은 사용자 본인에게만 보냅니다. Pro 라이선스는 Dodo Payments로 확인하며, 서비스 운영 진단 일부는 Google 로그에서 당사가 볼 수 있습니다.</p>
+
+  <h2 id="data-permissions">1. 처리하는 정보와 Google 권한</h2>
+  <p><strong>설문 응답을 레이지 랩스 서버로 보내지 않습니다.</strong> 다만 메일에 답변을 포함하면 Google이 사용자가 지정한 수신자에게 해당 내용을 전송합니다. 수신자에는 사용자의 Google 계정 밖에 있는 사람도 포함될 수 있습니다.</p>
+  <p>부가기능이 요청하는 Google Apps Script OAuth 권한은 다음 6개입니다.</p>
+  <table class="scope-table" aria-labelledby="data-permissions">
+    <thead><tr><th scope="col">Google 권한</th><th scope="col">사용 목적</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">현재 설문지 액세스 <code>forms.currentonly</code></th><td>현재 설문지의 질문·응답을 읽어 규칙을 평가하고 미리보기와 메일을 만듭니다.</td></tr>
+      <tr><th scope="row">이메일 발송 <code>script.send_mail</code></th><td>규칙 수신자에게 알림, 사용자 본인에게 테스트와 선택한 실패 알림을 보냅니다. 받은편지함을 읽지 않습니다.</td></tr>
+      <tr><th scope="row">트리거 관리 <code>script.scriptapp</code></th><td>설문 제출 시 동작하는 트리거를 등록하거나 제거합니다. 사용자가 화면을 열어 두지 않아도 동작할 수 있습니다.</td></tr>
+      <tr><th scope="row">외부 서비스 연결 <code>script.external_request</code></th><td>Dodo Payments에서 Pro 라이선스를 활성화·확인·연결 해제합니다. 응답, 수신 주소, 메일 내용은 이 요청에 포함하지 않습니다.</td></tr>
+      <tr><th scope="row">부가기능 UI 표시 <code>script.container.ui</code></th><td>Google 설문지에서 규칙·미리보기·확인 대화상자와 사이드바를 엽니다.</td></tr>
+      <tr><th scope="row">이메일 주소 확인 <code>userinfo.email</code></th><td>테스트 발송과 선택한 본인 알림에 필요한 Google 계정 이메일을 확인합니다.</td></tr>
+    </tbody>
+  </table>
+  <p>Google Drive 전체에 대한 접근이나 Gmail 읽기 권한을 요청하지 않습니다. Marketplace 설치에 별도로 표시되는 기본 프로필 권한(<code>userinfo.profile</code>)은 위 6개 부가기능 권한에 포함되지 않습니다. Answerfinch는 그 기본 프로필을 읽거나 저장하지 않습니다.</p>
+
+  <h2>2. 저장 위치와 보유기간</h2>
+  <ul>
+    <li>규칙, 이메일 템플릿, 발송 기록은 Google 내 설문지 또는 계정의 Apps Script 속성에 저장합니다. 원본 응답을 받는 레이지 랩스 서버는 없습니다.</li>
+    <li>편집 중 초안은 복구할 수 있도록 해당 Google 계정의 사용자 속성에 임시 저장합니다. 직접 입력한 이메일 주소가 들어갈 수 있지만 이미 제출된 응답은 들어가지 않습니다. 마지막 갱신 후 24시간이 지나면 만료됩니다. 저장·폐기 때 초안 삭제를 시도하며 다음 확인 시 만료 항목을 지웁니다.</li>
+    <li>발송 기록은 한 설문지의 모든 규칙이 최근 최대 200건을 공유합니다. 최근 30일 내 기록만 볼 수 있고 적격 항목만 재전송할 수 있습니다. 만료 기록은 다음 실행 때 삭제됩니다.</li>
+  </ul>
+
+  <h2>3. Google 계정 밖으로 전달되거나 열람될 수 있는 정보</h2>
+  <ul>
+    <li><strong>규칙 알림.</strong> Google이 사용자가 지정한 주소로 메일을 보냅니다. 사용자가 답변을 본문에 넣은 경우 해당 답변도 메일에 포함됩니다.</li>
+    <li><strong>라이선스 확인.</strong> Pro 활성화·확인·연결 해제를 위해 라이선스 키와 활성화 라벨 또는 인스턴스 식별자 등 필요한 값만 Dodo Payments로 보냅니다. 설문 응답, 규칙 수신 주소, 메일 본문은 보내지 않습니다.</li>
+    <li><strong>운영 로그.</strong> 버전, 고정 오류 코드, 건수, 처리 시간 같은 진단값을 Apps Script 또는 Google Cloud 로그에 기록할 수 있고 당사가 볼 수 있습니다. 응답, 수신 주소, 메일 내용, 키, 권한 승인 링크, 설문지·응답·소유자 식별자는 당사 기록에 넣지 않습니다. Google이 임시 활성 사용자 키 같은 자체 실행 메타데이터를 붙일 수 있습니다.</li>
+    <li><strong>지원 진단.</strong> 사용자가 부가기능에서 진단 요약을 복사해 직접 보낼 수 있습니다. 버전, 규칙 수, 발송 상태별 건수, 오류 코드와 시각만 들어가며, 응답이나 주소·메일 본문은 포함하지 않습니다.</li>
+    <li><strong>Google Fonts.</strong> 사이드바와 편집기가 글꼴을 불러올 때 브라우저 연결 정보가 Google에 전송됩니다. 설문 응답, 수신 주소 또는 라이선스 키는 포함하지 않습니다.</li>
+  </ul>
+
+  <h2>4. 결제</h2>
+  <p>Pro 판매자 Dodo Payments가 <a href="https://dodopayments.com/legal/privacy-policy" hreflang="en">Dodo 개인정보처리방침(영어)</a>에 따라 결제 정보를 처리합니다. 당사는 고객 지원 및 라이선스 관리에 필요한 구매 이메일, 요금제, 결제 상태 같은 주문·구독 기록을 받습니다.</p>
+  <p>결제 후 당사 페이지로 돌아오는 첫 URL에는 라이선스 키, 결제 이메일 및 주문 식별자가 들어갈 수 있습니다. 페이지는 주소창에서 이를 지우려 시도하며, 제거가 성공하고 형식 검사도 통과할 때만 복사용 키를 표시합니다. 스크립트가 그 값을 추가 네트워크 요청으로 보내지 않습니다. 첫 요청은 주소창이 정리되기 전에 호스팅 업체 GitHub Pages에 도달하며, GitHub가 자체 정책에 따라 요청을 기록할 수 있습니다.</p>
+
+  <h2>5. 웹사이트 방문</h2>
+  <p>Cloudflare Web Analytics로 방문과 웹페이지 성능을 측정합니다. 이 분석 기능은 쿠키·로컬 저장소로 사용자를 추적하지 않으며 사이트 간 추적을 하지 않습니다. Cloudflare가 페이지·유입 주소, 브라우저 종류와 로딩 시간 정보를 받고 연결 정보에서 접속 국가를 파악할 수 있습니다. 당사는 집계된 보고서를 봅니다. 부가기능이나 결제 복귀 페이지에는 이 분석 스크립트를 넣지 않습니다. 자세한 내용과 문의 방법은 <a href="https://www.cloudflare.com/privacypolicy/" hreflang="en">Cloudflare 방침(영어)</a>에 있습니다.</p>
+
+  <h2>6. Google 사용자 데이터 이용</h2>
+  <p>Google API에서 받은 정보의 이용 및 전송은 Limited Use 요건을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy" hreflang="en">Google API 서비스 사용자 데이터 정책(영어)</a>을 따릅니다. 데이터를 판매하거나 광고 또는 AI 모델 학습에 쓰지 않습니다. 지원을 위해 사용자가 직접 공유하지 않는 한 레이지 랩스 담당자가 설문 데이터를 열람하지 않습니다.</p>
+
+  <h2 id="data-retention">7. 보유 및 파기 방법</h2>
+  <ul>
+    <li><strong>부가기능 데이터.</strong> 제거하거나 권한을 철회하기 전에 요금제 → 세부정보 및 데이터에서 설문지 데이터 또는 계정 데이터 삭제를 선택할 수 있습니다. 권한과 삭제 범위를 확인한 뒤 해당 Apps Script 속성의 기록을 삭제합니다. 계정 데이터 삭제 시 본인의 트리거도 제거하며, 다른 설문지의 공유 기록은 해당 설문지에서 별도로 삭제해야 합니다. 삭제하거나 권한을 철회해도 원본 설문 응답, 이미 발송한 메일, 유료 구독은 삭제되거나 취소되지 않습니다. 권한 철회만으로 이미 저장된 부가기능 데이터가 삭제되지는 않습니다.</li>
+    <li><strong>문의·거래 기록.</strong> 지원 메일은 문의 처리에 필요한 기간 또는 법정 보존 기간만 유지합니다. 한국 전자상거래법이 당사 보유 기록에 적용되는 경우 계약·청약철회 및 대금 결제·공급 기록은 5년, 소비자 불만·분쟁처리 기록은 3년 보관합니다. 세무·회계 기록은 관계 법령의 기간 동안 보관합니다. 판매자 Dodo의 기록은 Dodo 방침에 따릅니다.</li>
+    <li><strong>파기 절차와 방법.</strong> 처리 목적과 법정 보유기간이 끝난 기록을 확인해 접근 가능한 전자 사본을 서비스 삭제 기능으로 복구하기 어렵게 삭제합니다. 종이 사본이 있다면 파쇄합니다. 법에 따라 계속 보관해야 하는 정보는 그 용도로만 접근을 제한합니다. 제공업체의 백업·로그는 해당 업체 삭제 일정에 따르며, 독립 수신자가 관리하는 기록은 당사가 삭제할 수 없습니다.</li>
+  </ul>
+
+  <h2>8. 보호 조치</h2>
+  <ul>
+    <li>외부 라이선스 요청은 인증서가 검증되는 HTTPS로만 전송하며 리디렉션을 따르지 않습니다.</li>
+    <li>부가기능의 응답, 규칙, 템플릿, 라이선스 정보와 발송 기록은 Google 시스템 내 사용자 계정에서 처리·저장합니다. Google은 자체 <a href="https://docs.cloud.google.com/docs/security/encryption/default-encryption" hreflang="en">저장 암호화 정책(영어)</a>을 공개합니다.</li>
+    <li>동의 화면에서 권한을 부여한 뒤에 작동하고 사용 중인 설문지에 대한 범위만 요청합니다. Google 계정의 보안 설정에서 권한을 철회할 수 있습니다.</li>
+    <li>운영 진단과 라이선스 확인에 응답·수신 주소·메일 내용을 넣지 않습니다. 발송 기록 보유량을 제한합니다.</li>
+  </ul>
+
+  <h2>9. 방침 변경</h2>
+  <p>방침을 변경하면 이 페이지와 영문판에 개정 방침과 최종 개정일을 게시합니다.</p>
+
+  <h2 id="privacy-contact">10. 개인정보처리자와 개인정보 보호책임자</h2>
+  <p>레이지 랩스는 웹사이트·지원 및 당사가 맡는 구독·라이선스 업무의 개인정보처리자입니다. 개인정보 보호책임자는 대표 임승혁입니다. <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> 또는 <a href="tel:+8250219452027">0502-1945-2027</a>로 연락해 주세요. <a href="#business-info">사업장 및 불만 접수 주소</a>도 확인할 수 있습니다. 지원 이메일은 Cloudflare Email Routing을 거쳐 당사의 Google Gmail 지원 편지함에 도착합니다.</p>
+  <p>원본 Google 설문지 응답 및 알림 수신자는 설문지 소유자가 관리합니다. 원본 응답에 관한 요청은 해당 소유자에게 문의해 주세요. Dodo Payments는 판매자로서 자체 결제 기록을 관리합니다.</p>
+
+  <h2 id="lawful-bases">11. 처리 근거, 정보주체의 권리 및 행사 방법</h2>
+  <p>EU GDPR 또는 영국 GDPR이 적용되는 경우, 당사의 처리 근거는 GDPR 제6조에 따라 구분합니다.</p>
+  <ul>
+    <li><strong>계약 이행 또는 요청에 따른 계약 전 조치.</strong> 부가기능과 요청한 지원을 제공하고 구독과 라이선스를 관리합니다.</li>
+    <li><strong>법적 의무.</strong> 적용 법령에 따른 거래·세무 기록 보존이나 법이 요구하는 고지에 쓰며 해당 법이 처리 근거로 인정되는 경우에 적용합니다.</li>
+    <li><strong>정당한 이익.</strong> 서비스 가용성 유지, 오류 진단, 오용 방지, 기본적인 집계 성능 분석에 쓰며 정보주체의 권리가 우선하면 적용하지 않습니다.</li>
+    <li><strong>동의가 필요한 처리.</strong> 동의에 근거한 처리는 언제든 동의를 철회할 수 있습니다. 철회 전에 이루어진 적법한 처리에는 영향이 없습니다. Google 권한 화면만으로 모든 처리에 동의한 것으로 보지 않습니다.</li>
+  </ul>
+  <p>법이 허용하는 범위에서 본인 또는 법정·위임 대리인은 열람, 정정, 삭제, 처리정지·제한, 이동, 이의제기 또는 동의 철회를 요청할 수 있습니다. 행사할 권리, 해당 계정이나 주문, 연락 방법을 위 보호책임자 이메일로 보내거나 전화로 접수하세요. 본인 또는 대리권 확인에 필요한 최소한의 정보만 추가로 요청할 수 있습니다. 확인을 위해 비밀번호, 카드번호, 라이선스 키, 설문 응답을 보내지 마세요.</p>
+  <p>관할 감독기관에 신고하거나 분쟁조정을 신청할 수 있습니다. 국내는 <a href="https://pipc.go.kr/np/default/page.do?mCode=D030050000">개인정보보호위원회 신고 안내</a>, 개인정보침해신고센터(118), <a href="https://www.kopico.go.kr/">개인정보분쟁조정위원회</a>를 이용할 수 있습니다. EEA에서는 <a href="https://www.edpb.europa.eu/about-edpb/our-members_en" hreflang="en">관할 감독기관 목록(영어)</a>, 영국에서는 <a href="https://ico.org.uk/make-a-complaint/" hreflang="en">ICO(영어)</a>를 이용할 수 있습니다.</p>
+
+  <h2 id="international-transfers">12. 처리위탁·국외 이전</h2>
+  <p>아래 기능을 사용하면 정보가 네트워크를 통해 국외 업체에서 처리될 수 있습니다. 국가 표기는 한 국가에만 보관한다는 약속이 아닙니다. 제공업체의 네트워크 경로, 판매 법인 또는 계정 설정에 따라 달라지는 지역과 보존은 연결된 업체 방침에서 확인할 수 있습니다.</p>
+  <div class="privacy-transfer" role="region" tabindex="0" aria-labelledby="international-transfers">
+    <table aria-labelledby="international-transfers">
+      <thead><tr><th scope="col">이전받는 자·국가·연락처</th><th scope="col">항목·시기·방법</th><th scope="col">목적·보유기간</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Cloudflare, Inc. · 미국 및 글로벌 네트워크. <a href="https://www.cloudflare.com/privacypolicy/" hreflang="en">개인정보 문의(영어)</a> · <a href="mailto:dpo@cloudflare.com">dpo@cloudflare.com</a></th><td>사이트 방문 시 브라우저가 페이지·유입 주소, 기기 및 성능 정보를 전송하며 네트워크 정보로 접속 국가를 파악할 수 있습니다. 지원 메일을 보내면 발신 주소, 헤더 및 메시지가 Email Routing으로 전달됩니다.</td><td>웹 성능 측정과 지원 메일 전달. 당사는 집계 보고서를 보고, 업체의 분석·메일 전달 중 보존은 Cloudflare 방침에 따릅니다. 당사에 도착한 지원 메일은 제7절을 따릅니다.</td></tr>
+        <tr><th scope="row">Google LLC · 미국 및 Google 처리 시설 소재 국가. <a href="https://policies.google.com/privacy?hl=ko">방침 및 문의</a> · <a href="https://support.google.com/policies?p=privpol_privts&amp;hl=ko">Google 개인정보 보호 도움말</a></th><td>부가기능 사용·설문 제출 시 Google 안에서 응답, 규칙·설정, 계정 이메일 및 발송 기록을 처리합니다. 해당하는 경우 운영 로그, Google 자체 실행 메타데이터, 글꼴 요청 정보 및 지원 메일도 처리합니다.</td><td>사용자 계정에서 부가기능 실행·메일 발송, 지원 메일 보관과 오류 진단. 부가기능 데이터 보유한도는 제2·7절을 따르고 플랫폼 로그는 Google 방침을 따릅니다.</td></tr>
+        <tr><th scope="row">GitHub, Inc. · 미국 및 GitHub 방침에 따른 지역. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement#contact-us" hreflang="en">개인정보 문의(영어)</a> · <a href="mailto:dpo@github.com">dpo@github.com</a></th><td>브라우저의 사이트 요청 시 IP 주소와 요청 URL이 전달될 수 있습니다. 결제 복귀 페이지로 돌아오는 첫 요청의 URL에는 페이지가 이를 지우기 전에 라이선스 키, 결제 이메일과 주문 식별자가 들어갈 수 있습니다.</td><td>웹 호스팅, 안정성 및 보안. 호스팅 기록은 GitHub 방침에 따르며, 복귀 페이지는 해당 값을 추가 요청으로 전송하지 않습니다.</td></tr>
+        <tr><th scope="row">Dodo Payments · 미국 및 해당 판매 법인·서비스 제공업체가 사용하는 지역. <a href="https://dodopayments.com/legal/privacy-policy" hreflang="en">방침 및 문의(영어)</a> · <a href="mailto:privacy@dodopayments.com">privacy@dodopayments.com</a></th><td>결제·갱신 시 판매자가 주문·결제 정보를 수집합니다. 라이선스 활성화·확인·연결 해제 시 HTTPS로 키와 활성화 식별자를 보냅니다. 설문 응답·규칙 수신 주소·메일 내용은 Dodo로 보내지 않습니다.</td><td>Pro 판매·구독·결제 및 라이선스 확인. 판매자 기록은 Dodo 방침, 당사가 받는 제한된 거래 기록은 제7절을 따릅니다.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>서비스 제공에 필요한 국외 호스팅·보관·지원 위탁은 법이 허용하는 근거가 있을 때 이용합니다. 그 밖의 이전에 별도 근거가 필요한 경우 이를 갖추며 이 방침 자체를 동의로 보지 않습니다. 이전 근거, 보호조치와 해당 문서 사본에 관한 문의는 보호책임자에게 할 수 있습니다. 선택적 이전을 원하지 않으면 분석 스크립트를 차단하거나 웹사이트·지원 이메일·Pro 결제를 이용하지 않을 수 있습니다. 부가기능 데이터를 삭제한 뒤 Google 권한을 철회할 수도 있습니다. 거부하면 해당 사이트·지원·부가기능 또는 유료 기능 이용이 제한될 수 있습니다. 이용 중단은 이미 이루어진 이전과 법정 보존 의무에 영향을 주지 않습니다.</p>
+</main>
+<footer>
+  <a href="/support.html" hreflang="en">지원(영어)</a> · <a href="/changelog/" hreflang="en">변경 이력(영어)</a> · <a href="/ko/privacy.html#data-permissions" hreflang="ko">데이터와 권한</a> · <a href="/ko/terms.html" hreflang="ko">이용약관</a>
+  <!-- business-info:start -->
+  <section class="business-info" id="business-info" aria-labelledby="business-info-title">
+    <h2 id="business-info-title">사업자 정보</h2>
+    <dl>
+      <div><dt>상호</dt><dd><span lang="ko">레이지 랩스(Lazy Labs)</span></dd></div>
+      <div><dt>대표</dt><dd><span lang="ko">임승혁</span></dd></div>
+      <div><dt>사업장·소비자 불만 처리 주소</dt><dd><span lang="ko">경기도 부천시 소사구 소삼로10번길 6</span></dd></div>
+      <div><dt>전화</dt><dd><a href="tel:+8250219452027">0502-1945-2027</a></dd></div>
+      <div><dt>이메일</dt><dd><a href="mailto:support@answerfinch.com">support@answerfinch.com</a></dd></div>
+      <div><dt>사업자등록번호</dt><dd>289-24-02816</dd></div>
+      <div><dt>호스팅 서비스 제공자</dt><dd>GitHub, Inc. (GitHub Pages)</dd></div>
+      <div><dt>통신판매업 신고</dt><dd>현재 면제</dd></div>
+    </dl>
+    <p><a href="/ko/terms.html" hreflang="ko">이용약관</a></p>
+  </section>
+  <!-- business-info:end -->
+</footer>
+</body>
+</html>

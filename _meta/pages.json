@@ -239,7 +239,20 @@
       "type": "website",
       "priority": "0.3",
       "description": "Where Answerfinch processes Google Forms responses, why the add-on requests six Google permissions, and how it handles billing and diagnostics.",
-      "lastmod": "2026-12-04"
+      "lastmod": "2026-12-04",
+      "lang": "en",
+      "translation_group": "privacy",
+      "x_default": true
+    },
+    {
+      "file": "ko/privacy.html",
+      "path": "/ko/privacy.html",
+      "lang": "ko",
+      "translation_group": "privacy",
+      "priority": "0.3",
+      "lastmod": "2026-12-04",
+      "title": "Answerfinch 개인정보처리방침",
+      "description": "Answerfinch의 설문 응답 처리, Google 권한, 개인정보 보유와 파기, 국외 이전 및 정보주체 권리 안내입니다."
     },
     {
       "file": "terms.html",

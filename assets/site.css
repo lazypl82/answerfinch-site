@@ -149,3 +149,10 @@ footer .business-info dt, footer .business-info dd { display:inline; margin:0; }
 footer .business-info dt { margin-inline-end:0.45em; font-weight:600; }
 footer .business-info p { margin:8px 0 0; }
 footer .business-info a, .business-info-link a { text-decoration:underline; text-underline-offset:3px; }
+
+/* The transfer table stays legible without making the whole document scroll. */
+.trust-page .privacy-transfer { max-width:100%; overflow-x:auto; }
+.trust-page .privacy-transfer table { min-width:570px; font:400 14px/1.5 var(--sans); }
+.trust-page .privacy-transfer :is(th, td) { overflow-wrap:anywhere; padding-inline-end:12px; }
+.trust-page .privacy-transfer th[scope="row"] { width:26%; }
+.trust-page .privacy-transfer:focus-visible { outline:2px solid currentColor; outline-offset:-2px; }

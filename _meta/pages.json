@@ -246,7 +246,8 @@
       "path": "/terms.html",
       "type": "website",
       "priority": "0.3",
-      "description": "Terms of Service for Answerfinch, the Google Forms add-on by Lazy Labs, including Pro subscriptions, cancellation and refunds."
+      "description": "Answerfinch terms for Pro billing, cancellation, refunds, and the notice and data export instructions we provide before ending the service.",
+      "lastmod": "2026-12-04"
     },
     {
       "file": "help/email-alert-for-urgent-responses.html",

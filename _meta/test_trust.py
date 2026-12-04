@@ -42,6 +42,15 @@ class SiteTrust(unittest.TestCase):
         self.assertIn(f'({SITE}/changelog/)', (ROOT / 'llms.txt').read_text())
         self.assertIn(f'({SITE}/privacy.html#data-permissions)', (ROOT / 'llms.txt').read_text())
 
+    def test_sitemap_preserves_both_legal_updates(self):
+        ns = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
+        routes = {item.findtext('s:loc', namespaces=ns): item
+                  for item in ET.parse(ROOT / 'sitemap.xml').findall('s:url', ns)}
+        for path in ('/privacy.html', '/terms.html'):
+            with self.subTest(path=path):
+                self.assertEqual(PAGES[path]['lastmod'], '2026-12-04')
+                self.assertEqual(routes[SITE + path].findtext('s:lastmod', namespaces=ns), PAGES[path]['lastmod'])
+
     def test_home_links_and_pr23_metadata(self):
         for path in HOMES:
             with self.subTest(path=path):
@@ -81,7 +90,7 @@ class SiteTrust(unittest.TestCase):
         for _, version, build in VERSION_ROWS:
             self.assertIn(version, releases)
             self.assertIn(f'<code>{build}</code>', releases)
-        self.assertIn('Help → Support diagnostics', releases)
+        self.assertIn('Plan → Details and data → Support diagnostics', releases)
 
 
 if __name__ == '__main__':

@@ -255,6 +255,15 @@
       "description": "Answerfinch의 설문 응답 처리, Google 권한, 개인정보 보유와 파기, 국외 이전 및 정보주체 권리 안내입니다."
     },
     {
+      "file": "ja/tokushoho.html",
+      "path": "/ja/tokushoho.html",
+      "lang": "ja",
+      "priority": "0.5",
+      "lastmod": "2026-12-04",
+      "title": "特定商取引法に基づく表記 | Answerfinch",
+      "description": "Answerfinchの提供事業者、Proの料金と支払時期、利用開始、解約・返金条件、動作環境をご案内します。"
+    },
+    {
       "file": "terms.html",
       "path": "/terms.html",
       "lang": "en",

@@ -35,10 +35,11 @@ class LegalDisclosure(unittest.TestCase):
         for p in homes:
             with self.subTest(file=p["file"]):
                 source = Path(p["file"]).read_text()
-                self.assertIn('href="#business-info"', source.split('id="pricing"')[0])
+                self.assertIn('href="/ja/tokushoho.html"' if p["lang"] == "ja" else 'href="#business-info"', source.split('id="pricing"')[0])
                 price = source.split('id="pricing"', 1)[1].split("</section>", 1)[0]
                 self.assertIn('id="withdrawal-notice"', price)
-                self.assertIn('href="/ko/terms.html#withdrawal"' if p["lang"] == "ko" else 'href="/terms.html#withdrawal"', price)
+                target = {'ko': '/ko/terms.html#withdrawal', 'ja': '/ja/tokushoho.html'}.get(p["lang"], '/terms.html#withdrawal')
+                self.assertIn(f'href="{target}"', price)
 
     def test_both_terms_keep_activation_boundary_and_existing_subscribers(self):
         for filename, required in (

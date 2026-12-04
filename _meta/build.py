@@ -17,9 +17,7 @@ for page in cfg['pages']:
         if page.get('x_default'):
             x_defaults[group] = page['path']
 
-LOGO = SITE + "/icon-512.png"
-ORG = {"@type": "Organization", "@id": SITE + "/#lazylabs", "name": "Lazy Labs", "url": SITE + "/",
-       "email": "support@answerfinch.com", "logo": {"@type": "ImageObject", "url": LOGO, "width": 512, "height": 512}}
+ORG = {"@id": "https://lazylabshq.com/#org"}
 ICONS = ('<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">\n'
          '<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">\n'
          '<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">\n'
@@ -35,7 +33,7 @@ def jsonld(kind, page):
         graph = [
             {"@type": "WebSite", "@id": SITE + "/#website", "name": "Answerfinch",
              "alternateName": ["Answerfinch for Google Forms", "answerfinch.com"], "url": SITE + "/",
-             "publisher": {"@id": SITE + "/#lazylabs"}},
+             "publisher": dict(ORG)},
             dict(ORG),
             {"@type": "SoftwareApplication", "@id": SITE + "/#app", "name": "Answerfinch",
              "applicationCategory": "BusinessApplication", "applicationSubCategory": "Google Forms add-on",
@@ -45,7 +43,7 @@ def jsonld(kind, page):
              "offers": [{"@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD"},
                         {"@type": "Offer", "name": "Pro, monthly", "price": "4", "priceCurrency": "USD"},
                         {"@type": "Offer", "name": "Pro, yearly", "price": "29", "priceCurrency": "USD"}],
-             "publisher": {"@id": SITE + "/#lazylabs"}}]
+             "publisher": dict(ORG)}]
         d = {"@context": "https://schema.org", "@graph": graph}
         return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + '</script>\n'
     if kind == 'faq':
@@ -61,9 +59,7 @@ def jsonld(kind, page):
         d = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": qa}
         return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + '</script>\n'
     if kind == 'organization':
-        d = {"@context": "https://schema.org", "@type": "Organization", "name": "Lazy Labs",
-             "url": SITE + "/", "email": "support@answerfinch.com",
-             "brand": [{"@type": "Brand", "name": "Answerfinch"}, {"@type": "Brand", "name": "Pollfold"}]}
+        d = {"@context": "https://schema.org", **ORG}
     else:
         return ''
     return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + '</script>\n'

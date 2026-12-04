@@ -7,6 +7,9 @@
 <!-- meta:start -->
 <meta name="description" content="Where Answerfinch processes Google Forms responses, why the add-on requests six Google permissions, and how it handles billing and diagnostics.">
 <link rel="canonical" href="https://answerfinch.com/privacy.html">
+<link rel="alternate" hreflang="en" href="https://answerfinch.com/privacy.html">
+<link rel="alternate" hreflang="ko" href="https://answerfinch.com/ko/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://answerfinch.com/privacy.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Answerfinch by Lazy Labs">
 <meta property="og:title" content="Answerfinch Privacy Policy">
@@ -35,7 +38,7 @@
 </header>
 <main>
   <h1>Privacy Policy</h1>
-<p class="muted">Last updated: December 4, 2026</p>
+<p class="muted">Last updated: December 4, 2026 · <a href="/ko/privacy.html" lang="ko" hreflang="ko">한국어 개인정보처리방침</a></p>
 
   <p>This policy explains how Answerfinch, a Google Forms add-on made by Lazy Labs ("we"), handles data. Answerfinch processes your form responses in Google Apps Script under your account. Rule emails go to the recipients you choose, test emails go only to your own address, license checks use Dodo Payments, and operational diagnostics in Google logs may be accessible to Lazy Labs, as described below.</p>
 
@@ -84,11 +87,11 @@
   <h2>6. Use of Google user data</h2>
   <p>Answerfinch's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. We do not sell data, use it for advertising, or use it to train AI models. Humans at Lazy Labs do not read your form data, except when you share it with us for support.</p>
 
-  <h2 id="data-retention">7. Data retention and deletion</h2>
+  <h2 id="data-retention">7. Retention and deletion</h2>
   <ul>
-    <li>Use the add-on's form-data and account-data deletion controls before uninstalling or revoking access if you want to remove Answerfinch data. Uninstalling or revoking access alone does not establish that stored data has been deleted. Expired log entries are deleted on the next run, as described above.</li>
-    <li>We retain subscription records as required for tax and accounting. Dodo Payments describes its retention practices in its privacy policy.</li>
-    <li>You can revoke Answerfinch's access at any time in your Google Account under Security, Third-party apps with account access.</li>
+    <li><strong>Add-on data.</strong> Before uninstalling or revoking access, open Plan → Details and data and choose form-data or account-data deletion. The add-on checks identity and permissions, removes the selected records from Apps Script properties and clears the relevant triggers as described in section 2. Drafts expire after 24 hours. Send log entries are available for at most 30 days and are removed in the next eligible run. Revoking access alone does not delete stored data. Deleting Answerfinch data does not delete original Google Forms responses, recall emails or cancel a subscription.</li>
+    <li><strong>Support and billing records.</strong> We keep support messages only as long as needed to resolve the inquiry or meet a legal obligation. When Korean e-commerce retention rules apply to records we hold, we retain contract or withdrawal records and payment or supply records for five years, and consumer complaint or dispute records for three years. We keep tax and accounting records for the period the applicable law requires. Dodo Payments applies its own retention policy to its seller records.</li>
+    <li><strong>Deletion process.</strong> We identify records whose purpose and applicable retention period have ended, remove their accessible electronic copies using provider deletion controls, and restrict the use of copies we must retain by law until the retention period ends. Provider backup and log copies age out under their own deletion schedules. Any paper copies we hold are securely shredded. We cannot erase records that independent recipients control.</li>
   </ul>
 
   <h2>8. How we protect your data</h2>
@@ -105,9 +108,35 @@
   <h2>9. Changes</h2>
   <p>If we change this policy, we will publish the updated policy on this page and update the date above.</p>
 
-  <h2>10. Contact</h2>
-  <p>Lazy Labs, Republic of Korea. Email: <a href="mailto:support@answerfinch.com">support@answerfinch.com</a></p>
-  <p>When you email support@answerfinch.com, we receive your message in our support Gmail inbox through Cloudflare Email Routing. We use your message to handle your request. We keep it only as long as needed for that.</p>
+  <h2 id="privacy-contact">10. Controller and privacy contact</h2>
+  <p>Lazy Labs is the controller for the data it handles to operate the website, support and its part of billing and licensing. See the <a href="#business-info">business and complaints address</a>. The privacy officer is <span lang="ko">임승혁</span> (representative). Email <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> or call <a href="tel:+8250219452027">0502-1945-2027</a> in Korea. Support emails are routed through Cloudflare Email Routing to our Google Gmail inbox.</p>
+  <p>The form owner controls questions, responses and notification recipients. Please contact that owner for requests about an original Google Forms response. Dodo Payments is the seller and handles its own payment records under its own privacy policy.</p>
+
+  <h2 id="lawful-bases">11. Lawful bases and your rights</h2>
+  <p>Where the EU GDPR or UK GDPR applies, we use the following bases for our own processing under Article 6:</p>
+  <ul>
+    <li><strong>Contract or requested pre-contract steps.</strong> To provide the add-on and requested support, administer a subscription, and activate or validate a license.</li>
+    <li><strong>Legal obligations.</strong> For records and disclosures we are required to keep or make under applicable law, where that obligation is a valid legal basis.</li>
+    <li><strong>Legitimate interests.</strong> To maintain availability, diagnose errors, prevent misuse, and measure basic aggregate website performance, where those interests are not overridden by your rights.</li>
+    <li><strong>Consent where required.</strong> Where processing relies on consent, you can withdraw it at any time without changing the lawfulness of earlier processing. A Google permission prompt alone does not make all processing consent-based.</li>
+  </ul>
+  <p>Depending on the law that applies, you or an authorized representative may request access, correction, deletion, restriction or suspension of processing, portability, or object to processing. Email the privacy officer with the right you want to exercise, the relevant account or order, and a way to reply. You can also start a request by phone. We may ask for the minimum information needed to verify your identity or authority. Do not send passwords, payment-card details, license keys or form responses to identify yourself.</p>
+  <p>You have the right to complain to a competent data protection authority. In Korea, see the <a href="https://pipc.go.kr/np/default/page.do?mCode=D030050000">Personal Information Protection Commission’s reporting guidance</a> and the KISA privacy complaint line (118). In the EEA, see the <a href="https://www.edpb.europa.eu/about-edpb/our-members_en">national supervisory authorities</a>. In the UK, contact the <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner’s Office</a>.</p>
+
+  <h2 id="international-transfers">12. Providers and international transfers</h2>
+  <p>The following providers may receive or process personal data outside Korea over network connections when you use the listed feature. Provider countries are not a promise that all data is stored in one location. Details that depend on provider routing, the merchant entity or account settings are described in the linked provider policies.</p>
+  <div class="privacy-transfer" role="region" tabindex="0" aria-labelledby="international-transfers">
+    <table aria-labelledby="international-transfers">
+      <thead><tr><th scope="col">Recipient, location and contact</th><th scope="col">Data, timing and method</th><th scope="col">Purpose and retention</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Cloudflare, Inc. · United States and its global network. <a href="https://www.cloudflare.com/privacypolicy/">Privacy contact</a> · <a href="mailto:dpo@cloudflare.com">dpo@cloudflare.com</a></th><td>On a website visit, the browser sends page/referrer, device and performance information. A network address may be processed to determine country. When you email support, the email address, headers and message are forwarded through Email Routing.</td><td>Website performance measurement and support mail delivery. We see aggregate analytics. Vendor analytics and transient mail handling follow Cloudflare’s policy. Our support copy is retained as described in section 7.</td></tr>
+        <tr><th scope="row">Google LLC · United States and other countries where Google processes data. <a href="https://policies.google.com/privacy">Privacy policy and contact</a> · <a href="https://support.google.com/policies?p=privpol_privts">Privacy Help Center</a></th><td>When you run the add-on or submit to a configured form, Forms and Apps Script process responses, settings, OAuth account email and send records inside Google. Google may receive operational diagnostics and its own execution metadata, font requests and support messages when applicable.</td><td>Run the add-on under your Google account, send configured mail, deliver support mail and diagnose problems. Add-on store limits are described in sections 2 and 7. Google controls retention of its own platform logs and records.</td></tr>
+        <tr><th scope="row">GitHub, Inc. · United States and other locations disclosed by GitHub. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement#contact-us">Privacy contact</a> · <a href="mailto:dpo@github.com">dpo@github.com</a></th><td>When a browser opens the site, the host may receive the IP address and requested URL. On the first checkout-return request, that URL may include a license key, billing email and order IDs before the page removes them.</td><td>Website hosting, reliability and security. GitHub applies its retention rules to any host logs. The return page does not send those fields in another network request.</td></tr>
+        <tr><th scope="row">Dodo Payments · United States and other locations used by the applicable Dodo entity and its providers. <a href="https://dodopayments.com/legal/privacy-policy">Privacy policy and contact</a> · <a href="mailto:privacy@dodopayments.com">privacy@dodopayments.com</a></th><td>At checkout or renewal, the seller collects purchase and payment details. On license activation, verification or disconnection, the add-on sends the license key and activation identifiers over HTTPS. No form answers, rule recipient addresses or email text are sent to Dodo.</td><td>Sell and administer Pro, process payment and verify licensing. Dodo’s own retention policy applies to its records. We retain the limited billing records we receive as described in section 7.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>When applicable law permits, we use overseas hosting, storage and support providers as needed to provide the service. Other transfers require a separate lawful ground where required. This notice is not itself consent. To ask about the transfer ground, safeguards or a copy of applicable safeguards, contact the privacy officer. To avoid an optional transfer, you can block the analytics script, avoid the site or email route, decline Pro checkout, or revoke the Google authorization after deleting add-on data. Some website, support, add-on or paid features may then be unavailable. Ending use does not undo previous transfers or legal retention.</p>
 </main>
 <footer>
   Answerfinch is made by Lazy Labs, Republic of Korea. Support: <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> · <a href="support.html">Support</a> · <a href="/changelog/">Changelog</a> · <a href="/privacy.html#data-permissions">Data &amp; permissions</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a><br>

@@ -37,8 +37,9 @@ class SiteTrust(unittest.TestCase):
         self.assertEqual({route.text for route in routes}, {SITE + path for path in PAGES})
         self.assertEqual(len(routes), len(PAGES))
         batch = (META / 'indexnow-urls.txt').read_text().splitlines()
-        self.assertEqual(len(batch), 7)
-        self.assertEqual(set(batch), {SITE + path for path in HOMES | {'/changelog/', '/privacy.html'}})
+        updated = HOMES | {'/changelog/', '/privacy.html', '/ko/privacy.html', '/terms.html', '/ko/terms.html'}
+        self.assertEqual(len(batch), len(updated))
+        self.assertEqual(set(batch), {SITE + path for path in updated})
         self.assertIn(f'({SITE}/changelog/)', (ROOT / 'llms.txt').read_text())
         self.assertIn(f'({SITE}/privacy.html#data-permissions)', (ROOT / 'llms.txt').read_text())
 
@@ -60,6 +61,8 @@ class SiteTrust(unittest.TestCase):
                 self.assertLessEqual(len(description), 160)
                 for href in TRUST_LINKS:
                     suffix = '' if path == '/' else ' hreflang="en"'
+                    if path == '/ko/' and href == TRUST_LINKS[1]:
+                        href, suffix = '/ko' + href, ' hreflang="ko"'
                     self.assertIn(f'href="{href}"{suffix}', body.split('<main', 1)[1].split('</main>', 1)[0])
                 self.assertIn('alt="Answerfinch logo" aria-hidden="true"', body)
 
@@ -68,8 +71,8 @@ class SiteTrust(unittest.TestCase):
             with self.subTest(path=path):
                 body = page(path)
                 footer = body.split('<footer>', 1)[1].split('</footer>', 1)[0]
-                for href in TRUST_LINKS:
-                    self.assertIn(f'href="{href}"', footer)
+                self.assertIn('href="/changelog/"', footer)
+                self.assertTrue(any(f'href="{href}"' in footer for href in (TRUST_LINKS[1], '/ko' + TRUST_LINKS[1])))
 
     def test_privacy_table_lists_only_the_actual_addon_scopes(self):
         policy = page('/privacy.html')

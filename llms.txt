@@ -37,5 +37,7 @@ Answerfinch is made by Lazy Labs. It is not related to other products named Finc
 ## Policies
 
 - [Privacy policy](https://answerfinch.com/privacy.html)
+- [개인정보처리방침](https://answerfinch.com/ko/privacy.html)
 - [Terms](https://answerfinch.com/terms.html)
+- [이용약관](https://answerfinch.com/ko/terms.html)
 - [Support](https://answerfinch.com/support.html): support@answerfinch.com

@@ -5,3 +5,6 @@ https://answerfinch.com/pt/
 https://answerfinch.com/ja/
 https://answerfinch.com/ko/
 https://answerfinch.com/privacy.html
+https://answerfinch.com/terms.html
+https://answerfinch.com/ko/terms.html
+https://answerfinch.com/ko/privacy.html

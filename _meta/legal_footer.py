@@ -38,6 +38,7 @@ def update_legal_footer(source, locale):
     )
     terms_path = '/ko/terms.html' if lang == 'ko' else '/terms.html'
     terms_lang = 'ko' if lang == 'ko' else 'en'
+    ja_disclosure = ['  <p><a href="/ja/tokushoho.html" hreflang="ja">特定商取引法に基づく表記</a></p>'] if lang == "ja" and '<h1>特定商取引法に基づく表記</h1>' not in source else []
     lines = [
         START,
         f'<section class="business-info" id="business-info" aria-labelledby="business-info-title">',
@@ -46,6 +47,7 @@ def update_legal_footer(source, locale):
         *(f'    <div><dt>{escape(label)}</dt><dd>{value}</dd></div>' for label, value in rows),
         '  </dl>',
         f'  <p><a href="{terms_path}" hreflang="{terms_lang}">{escape(terms)}</a></p>',
+        *ja_disclosure,
         '</section>',
         END,
     ]

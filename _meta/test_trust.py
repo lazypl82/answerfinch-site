@@ -37,7 +37,7 @@ class SiteTrust(unittest.TestCase):
         self.assertEqual({route.text for route in routes}, {SITE + path for path in PAGES})
         self.assertEqual(len(routes), len(PAGES))
         batch = (META / 'indexnow-urls.txt').read_text().splitlines()
-        updated = HOMES | {'/changelog/', '/privacy.html', '/ko/privacy.html', '/terms.html', '/ko/terms.html'}
+        updated = HOMES | {'/changelog/', '/privacy.html', '/ko/privacy.html', '/terms.html', '/ko/terms.html', '/ja/tokushoho.html'}
         self.assertEqual(len(batch), len(updated))
         self.assertEqual(set(batch), {SITE + path for path in updated})
         self.assertIn(f'({SITE}/changelog/)', (ROOT / 'llms.txt').read_text())

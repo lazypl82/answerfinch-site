@@ -8,6 +8,8 @@ Answerfinch is made by Lazy Labs. It is not related to other products named Finc
 
 - [Home](https://answerfinch.com/): what Answerfinch does, pricing and limits
 - [Install from Google Workspace Marketplace](https://workspace.google.com/marketplace/app/answerfinch_form_notifications_email_rou/602427031339?utm_source=answerfinch.com&utm_medium=help&utm_campaign=llms)
+- [Changelog](https://answerfinch.com/changelog/): release dates, features, user impact and build IDs you can check in the add-on
+- [Data and Google permissions](https://answerfinch.com/privacy.html#data-permissions): where form responses are processed, the six add-on permissions and what leaves your Google account
 
 ## Guides
 

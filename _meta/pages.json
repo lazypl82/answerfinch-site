@@ -13,7 +13,8 @@
       "priority": "1.0",
       "title": "Answerfinch: Form Notifications & Email Routing for Google Forms",
       "description": "Answerfinch emails Google Forms™ responses based on answers to you, your team or the respondent. Free runs one rule at a time; Pro is $4 a month or $29 a year.",
-      "jsonld": "software"
+      "jsonld": "software",
+      "lastmod": "2026-12-04"
     },
     {
       "file": "es/index.html",
@@ -24,7 +25,7 @@
       "priority": "0.9",
       "title": "Answerfinch: notificaciones y correos según la respuesta en Formularios de Google",
       "description": "Answerfinch manda correos de Formularios de Google™ según las respuestas: a ti, a tu equipo o a quien respondió. Una regla gratis a la vez; Pro, 4 USD al mes.",
-      "lastmod": "2026-12-01"
+      "lastmod": "2026-12-04"
     },
     {
       "file": "pt/index.html",
@@ -35,7 +36,7 @@
       "priority": "0.9",
       "title": "Answerfinch: notificações e e-mails conforme a resposta nos Formulários Google",
       "description": "O Answerfinch envia e-mails dos Formulários Google™ conforme as respostas: para você, sua equipe ou quem respondeu. Uma regra grátis por vez; Pro, US$ 4/mês.",
-      "lastmod": "2026-12-01"
+      "lastmod": "2026-12-04"
     },
     {
       "file": "ja/index.html",
@@ -46,7 +47,7 @@
       "priority": "0.9",
       "title": "Answerfinch：Google フォームの回答通知とメール振り分け",
       "description": "Answerfinch は、Google フォーム™ の回答内容に応じて、ご自身、チーム、回答者本人へ自動でメールを送るアドオンです。無料プランは同時に1件のルール、Pro は月額 US$4 または年額 US$29 です。",
-      "lastmod": "2026-12-01"
+      "lastmod": "2026-12-04"
     },
     {
       "file": "ko/index.html",
@@ -57,7 +58,17 @@
       "priority": "0.9",
       "title": "Answerfinch: 구글 폼(Google 설문지) 응답 자동 메일 알림",
       "description": "Answerfinch는 구글 폼(Google 설문지) 답변에 따라 나, 팀원, 응답자에게 메일을 자동으로 보내는 부가기능입니다. 무료 플랜은 규칙을 한 번에 1개, Pro는 월 US$4 또는 연 US$29입니다.",
-      "lastmod": "2026-12-01"
+      "lastmod": "2026-12-04"
+    },
+    {
+      "file": "changelog/index.html",
+      "path": "/changelog/",
+      "lang": "en",
+      "type": "website",
+      "priority": "0.7",
+      "title": "Answerfinch Changelog",
+      "description": "See dated Answerfinch releases, including Pro delivery options, editor changes and how to check the build running in Google Forms.",
+      "lastmod": "2026-12-04"
     },
     {
       "file": "help/index.html",
@@ -227,7 +238,8 @@
       "path": "/privacy.html",
       "type": "website",
       "priority": "0.3",
-      "description": "How Answerfinch, the Google Forms add-on by Lazy Labs, handles form responses, license checks and payment information."
+      "description": "Where Answerfinch processes Google Forms responses, why the add-on requests six Google permissions, and how it handles billing and diagnostics.",
+      "lastmod": "2026-12-04"
     },
     {
       "file": "terms.html",

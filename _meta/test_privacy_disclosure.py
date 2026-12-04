@@ -36,6 +36,18 @@ class PrivacyDisclosure(unittest.TestCase):
                     self.assertRegex(row, r'href="https://')
                 self.assertIn("does not send" if file == "privacy.html" else "추가 요청으로 전송하지 않습니다", trs[2])
 
+    def test_verified_vendor_data_does_not_claim_a_korean_transfer_ground(self):
+        phrases = {
+            "privacy.html": ("raw analytics data for seven days", "query window", "400 days", "Mumbai, India", "30-business-day", "logs IP addresses", "directly from buyers", "do not establish a Korean transfer ground"),
+            "ko/privacy.html": ("웹 분석 원시 데이터를 7일", "6개월은 조회 가능 기간", "400일", "인도 뭄바이", "30영업일", "IP 주소를 기록", "구매자에게서 주문·결제 정보를 직접 수집", "한국법상 국외 이전 근거를 대신하지 않습니다"),
+        }
+        for file, expected in phrases.items():
+            section = Path(file).read_text().split('id="international-transfers"', 1)[1].split('</main>', 1)[0]
+            with self.subTest(file=file):
+                for phrase in expected:
+                    self.assertIn(phrase.lower(), section.lower())
+                self.assertIn("1029334743", section)
+
     def test_korean_policy_is_discoverable_and_linked(self):
         for file in ('ko/index.html','ko/terms.html','privacy.html','sitemap.xml','_meta/indexnow-urls.txt'):
             with self.subTest(file=file):

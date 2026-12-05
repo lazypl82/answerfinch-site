@@ -4,7 +4,7 @@ import subprocess
 import unittest
 from pathlib import Path
 
-from test_visual_rhythm import HOMES, restore_billing_paragraph
+from test_visual_rhythm import HOMES
 
 
 BASE = "9cbd721fd225dd69f11c6d44f9b02a732851397f"
@@ -34,15 +34,14 @@ class Experience(unittest.TestCase):
                 old_label = re.search(r'<figure class="hx-card" role="img" (aria-label="[^"]+")>', before(path))[1]
                 self.assertIn(old_label, sample)
 
-    def test_billing_presentation_keeps_facts_links_and_payments(self):
+    def test_billing_keeps_existing_pricing_without_an_unconfirmed_change(self):
         for path in HOMES:
             with self.subTest(path=path):
                 zone = r'<section id="pricing".*?</section>'
                 current = re.search(zone, path.read_text(), re.S)[0]
                 old = re.search(zone, before(path), re.S)[0]
-                self.assertEqual(restore_billing_paragraph(current, "" if path.parent.name == "ja" else " "), old)
-                self.assertEqual(len(re.findall(r'<dt>[^<]+</dt>', current)), 3)
-                self.assertNotIn('<time', current)  # No customer's effective date is known to the public site.
+                self.assertEqual(current, old)
+                self.assertNotIn('change-notice', current)  # No customer's effective date is known to the public site.
         for name in ('install/index.html', 'thank-you.html', 'terms.html', 'ko/terms.html',
                      'privacy.html', 'ko/privacy.html', 'ja/tokushoho.html', 'sitemap.xml', 'robots.txt'):
             self.assertEqual(Path(name).read_text(), before(name), name)

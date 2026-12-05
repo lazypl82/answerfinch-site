@@ -35,6 +35,7 @@
 <link rel="preload" href="/assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/figtree.css">
 <link rel="stylesheet" href="/assets/landing.css">
+<link rel="stylesheet" href="/assets/experience.css">
 </head>
 <body>
 <header class="top">
@@ -73,27 +74,30 @@
         </ul>
       </div>
 
-      <figure class="hx-card" role="img" aria-label="Ejemplo: una respuesta del formulario Contacto con tipo de consulta Reembolso cumple la regla «Tipo de consulta es Reembolso», así que un correo con las respuestas llega a billing@example.test. Más reglas con Pro: presupuestos a sales@ y consultas de soporte a help@.">
-        <div class="hx-resp" aria-hidden="true">
-          <div class="hx-head"><span class="hx-form-ico"></span><b>Contacto</b><span class="hx-time">Nueva respuesta · ahora mismo</span></div>
-          <dl class="hx-rows">
-            <div class="hit"><dt>Tipo de consulta</dt><dd><span class="hx-val">Reembolso</span></dd></div>
-            <div><dt>Número de pedido</dt><dd>ORD&#8209;1042</dd></div>
-            <div><dt>Nombre del cliente</dt><dd>Lucía Rivera</dd></div>
-          </dl>
-        </div>
-        <div class="hx-rule" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M12 4v13m0 0-5-5m5 5 5-5"/></svg>
-          <span class="hx-chip">Si <b>Tipo de consulta</b> es <b>Reembolso</b>, enviar a&nbsp;<b>billing@</b></span>
-        </div>
-        <div class="hx-mail" aria-hidden="true">
-          <div class="hx-subj"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg><div><p>Reembolso de ORD&#8209;1042</p><p class="hx-to">para billing@example.test</p></div></div>
-          <div class="hx-text">
-            <p>Lucía Rivera solicita el reembolso del pedido ORD&#8209;1042.</p>
-            <p>Tipo de consulta: <b>Reembolso</b><br>Número de pedido: ORD&#8209;1042</p>
+      <figure class="hx-card experience-sample" aria-labelledby="sample-preview-caption">
+        <figcaption class="experience-sample-caption" id="sample-preview-caption">Ejemplo · no se envía ningún correo</figcaption>
+        <div role="img" aria-label="Ejemplo: una respuesta del formulario Contacto con tipo de consulta Reembolso cumple la regla «Tipo de consulta es Reembolso», así que un correo con las respuestas llega a billing@example.test. Más reglas con Pro: presupuestos a sales@ y consultas de soporte a help@.">
+          <div class="hx-resp" aria-hidden="true">
+            <div class="hx-head"><span class="hx-form-ico"></span><b>Contacto</b><span class="hx-time">Nueva respuesta · ahora mismo</span></div>
+            <dl class="hx-rows">
+              <div class="hit"><dt>Tipo de consulta</dt><dd><span class="hx-val">Reembolso</span></dd></div>
+              <div><dt>Número de pedido</dt><dd>ORD&#8209;1042</dd></div>
+              <div><dt>Nombre del cliente</dt><dd>Lucía Rivera</dd></div>
+            </dl>
           </div>
+          <div class="hx-rule" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 4v13m0 0-5-5m5 5 5-5"/></svg>
+            <span class="hx-chip">Si <b>Tipo de consulta</b> es <b>Reembolso</b>, enviar a&nbsp;<b>billing@</b></span>
+          </div>
+          <div class="hx-mail" aria-hidden="true">
+            <div class="hx-subj"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg><div><p>Reembolso de ORD&#8209;1042</p><p class="hx-to">para billing@example.test</p></div></div>
+            <div class="hx-text">
+              <p>Lucía Rivera solicita el reembolso del pedido ORD&#8209;1042.</p>
+              <p>Tipo de consulta: <b>Reembolso</b><br>Número de pedido: ORD&#8209;1042</p>
+            </div>
+          </div>
+          <div class="hx-more" aria-hidden="true"><span class="hx-more-l">Más reglas con <span class="hx-pro">Pro</span></span><span class="hx-pill">Presupuesto → sales@</span><span class="hx-pill">Soporte → help@</span></div>
         </div>
-        <div class="hx-more" aria-hidden="true"><span class="hx-more-l">Más reglas con <span class="hx-pro">Pro</span></span><span class="hx-pill">Presupuesto → sales@</span><span class="hx-pill">Soporte → help@</span></div>
       </figure>
     </div>
   </section>
@@ -173,7 +177,14 @@
           <a class="text-action" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-es" hreflang="en">Empieza gratis y cambia a Pro después</a>
         </div>
       </div>
-      <p class="fine">Lazy Labs presta el servicio y Dodo Payments vende y cobra la suscripción Pro. Para detener la renovación, selecciona <strong>Plan → Abrir el portal de clientes</strong> en el complemento. Si tienes dudas sobre un cobro, escribe a <a href="mailto:support@answerfinch.com">support@answerfinch.com</a>. Comprueba la fecha efectiva en la confirmación de la cancelación.</p>
+      <div class="fine change-notice">
+        <dl>
+          <div><dt>Ahora</dt><dd>Lazy Labs presta el servicio y Dodo Payments vende y cobra la suscripción Pro.</dd></div>
+          <div><dt>Después</dt><dd>Para detener la renovación, selecciona <strong>Plan → Abrir el portal de clientes</strong> en el complemento.</dd></div>
+          <div><dt>Fecha efectiva</dt><dd>Comprueba la fecha efectiva en la confirmación de la cancelación.</dd></div>
+        </dl>
+        <p class="change-notice-help">Si tienes dudas sobre un cobro, escribe a <a href="mailto:support@answerfinch.com">support@answerfinch.com</a>.</p>
+      </div>
       <div class="withdrawal-notice" id="withdrawal-notice"><strong>Antes de comprar Pro</strong><br>El plan gratuito te permite probar Answerfinch antes de pagar y nunca pasa automáticamente a Pro. En Corea del Sur puedes desistir dentro del plazo legal antes de conectar tu licencia. Una vez conectada y cuando empiece realmente el acceso a Pro, el desistimiento puede limitarse a la parte ya prestada, solo en la medida permitida por la ley. Conservas tus derechos sobre las partes divisibles que aún no se hayan prestado y los demás derechos legales. <a href="/terms.html#withdrawal" hreflang="en">Desistimiento y reembolsos (en inglés)</a></div>
     </div>
   </section>

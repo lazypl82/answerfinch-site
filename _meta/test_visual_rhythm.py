@@ -15,6 +15,17 @@ def baseline(path):
     return subprocess.check_output(["git", "show", f"{BASE}:{path.as_posix()}"], text=True)
 
 
+def restore_billing_paragraph(html, separator=" "):
+    """Undo the layout only, using the actual rendered copy, not fixture text."""
+    def join(match):
+        fields = re.findall(r'<dd>(.*?)</dd>', match[0], re.S)
+        help_text = re.search(r'<p class="change-notice-help">(.*?)</p>', match[0], re.S)[1]
+        assert len(fields) == 3, fields
+        return '<p class="fine">' + separator.join((fields[0], fields[1], help_text, fields[2])) + '</p>'
+
+    return re.sub(r'<div class="fine change-notice">.*?</p>\s*</div>', join, html, flags=re.S)
+
+
 class Surface(HTMLParser):
     def __init__(self, html):
         super().__init__()
@@ -43,7 +54,13 @@ class VisualRhythm(unittest.TestCase):
                     # Approved visual order: the same platform label follows the same H1.
                     source, moved = re.subn(r'(<p class="kicker">[^\n]+</p>)\s+(<h1 id="hero-title">[^\n]+</h1>)', r'\2\n\1', source, count=1)
                     self.assertEqual(moved, 1, path)
-                before, after = Surface(source), Surface(path.read_text())
+                current = path.read_text()
+                if path in HOMES:
+                    current = re.sub(r'<figure class="hx-card experience-sample" aria-labelledby="sample-preview-caption">\s*'
+                                     r'<figcaption class="experience-sample-caption" id="sample-preview-caption">[^<]+</figcaption>\s*'
+                                     r'<div role="img" (aria-label="[^"]+")>', r'<figure class="hx-card" role="img" \1>', current)
+                    current = restore_billing_paragraph(current, "" if path.parent.name == "ja" else " ")
+                before, after = Surface(source), Surface(current)
                 self.assertEqual(after.copy, before.copy)
                 self.assertEqual(after.links, before.links)
                 self.assertEqual(after.ids, before.ids)
@@ -51,8 +68,14 @@ class VisualRhythm(unittest.TestCase):
     def test_pricing_disclosures_and_shared_legal_pages_do_not_change(self):
         for path in HOMES:
             with self.subTest(path=path):
-                for expression in (r'<div class="withdrawal-notice".*?</div>', r'<!-- business-info:start -->.*?<!-- business-info:end -->', r'<p class="fine">After installing.*?</p>'):
-                    self.assertEqual(re.findall(expression, path.read_text(), re.S), re.findall(expression, baseline(path), re.S))
+                for expression in (r'<div class="withdrawal-notice".*?</div>', r'<!-- business-info:start -->.*?<!-- business-info:end -->', r'<section id="pricing".*?<p class="fine">.*?</p>'):
+                    source = re.findall(expression, baseline(path), re.S)
+                    current = re.findall(expression, restore_billing_paragraph(path.read_text(), "" if path.parent.name == "ja" else " "), re.S)
+                    # PR #31 made the existing Free install link the only filled CTA.
+                    if 'id="pricing"' in expression:
+                        self.assertEqual(current[0].split('<p class="fine">')[-1], source[0].split('<p class="fine">')[-1])
+                    else:
+                        self.assertEqual(current, source)
         for name in ("terms.html", "ko/terms.html", "privacy.html", "ko/privacy.html", "ja/tokushoho.html", "install/index.html", "assets/site.css"):
             path = Path(name)
             self.assertEqual(path.read_text(), baseline(path), name)

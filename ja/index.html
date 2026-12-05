@@ -35,6 +35,7 @@
 <link rel="preload" href="/assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/figtree.css">
 <link rel="stylesheet" href="/assets/landing.css">
+<link rel="stylesheet" href="/assets/experience.css">
 </head>
 <body>
 <header class="top">
@@ -73,27 +74,30 @@
         </ul>
       </div>
 
-      <figure class="hx-card" role="img" aria-label="例：「お問い合わせ」フォームに、お問い合わせの種類が「返金」の回答が届くと、「お問い合わせの種類が返金」というルールに一致し、回答内容を入れたメールが billing@example.test に届きます。Pro ならルールを追加して、見積もりの依頼を sales@ に、サポートの質問を help@ に送れます。">
-        <div class="hx-resp" aria-hidden="true">
-          <div class="hx-head"><span class="hx-form-ico"></span><b>お問い合わせ</b><span class="hx-time">新しい回答 · たった今</span></div>
-          <dl class="hx-rows">
-            <div class="hit"><dt>お問い合わせの種類</dt><dd><span class="hx-val">返金</span></dd></div>
-            <div><dt>注文番号</dt><dd>ORD&#8209;1042</dd></div>
-            <div><dt>お名前</dt><dd>佐藤はな</dd></div>
-          </dl>
-        </div>
-        <div class="hx-rule" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M12 4v13m0 0-5-5m5 5 5-5"/></svg>
-          <span class="hx-chip"><b>お問い合わせの種類</b>が<b>返金</b>なら <b>billing@</b> にメール</span>
-        </div>
-        <div class="hx-mail" aria-hidden="true">
-          <div class="hx-subj"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg><div><p>返金のご依頼 ORD&#8209;1042</p><p class="hx-to">宛先：billing@example.test</p></div></div>
-          <div class="hx-text">
-            <p>佐藤はなさんが注文 ORD&#8209;1042 の返金を希望しています。</p>
-            <p>お問い合わせの種類：<b>返金</b><br>注文番号：ORD&#8209;1042</p>
+      <figure class="hx-card experience-sample" aria-labelledby="sample-preview-caption">
+        <figcaption class="experience-sample-caption" id="sample-preview-caption">サンプル · メールは送信されません</figcaption>
+        <div role="img" aria-label="例：「お問い合わせ」フォームに、お問い合わせの種類が「返金」の回答が届くと、「お問い合わせの種類が返金」というルールに一致し、回答内容を入れたメールが billing@example.test に届きます。Pro ならルールを追加して、見積もりの依頼を sales@ に、サポートの質問を help@ に送れます。">
+          <div class="hx-resp" aria-hidden="true">
+            <div class="hx-head"><span class="hx-form-ico"></span><b>お問い合わせ</b><span class="hx-time">新しい回答 · たった今</span></div>
+            <dl class="hx-rows">
+              <div class="hit"><dt>お問い合わせの種類</dt><dd><span class="hx-val">返金</span></dd></div>
+              <div><dt>注文番号</dt><dd>ORD&#8209;1042</dd></div>
+              <div><dt>お名前</dt><dd>佐藤はな</dd></div>
+            </dl>
           </div>
+          <div class="hx-rule" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 4v13m0 0-5-5m5 5 5-5"/></svg>
+            <span class="hx-chip"><b>お問い合わせの種類</b>が<b>返金</b>なら <b>billing@</b> にメール</span>
+          </div>
+          <div class="hx-mail" aria-hidden="true">
+            <div class="hx-subj"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg><div><p>返金のご依頼 ORD&#8209;1042</p><p class="hx-to">宛先：billing@example.test</p></div></div>
+            <div class="hx-text">
+              <p>佐藤はなさんが注文 ORD&#8209;1042 の返金を希望しています。</p>
+              <p>お問い合わせの種類：<b>返金</b><br>注文番号：ORD&#8209;1042</p>
+            </div>
+          </div>
+          <div class="hx-more" aria-hidden="true"><span class="hx-more-l"><span class="hx-pro">Pro</span> ならルールを追加</span><span class="hx-pill">見積もり → sales@</span><span class="hx-pill">サポート → help@</span></div>
         </div>
-        <div class="hx-more" aria-hidden="true"><span class="hx-more-l"><span class="hx-pro">Pro</span> ならルールを追加</span><span class="hx-pill">見積もり → sales@</span><span class="hx-pill">サポート → help@</span></div>
       </figure>
     </div>
   </section>
@@ -173,7 +177,14 @@
           <a class="text-action" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-ja" hreflang="en">無料で始めて、あとから Pro に変更</a>
         </div>
       </div>
-      <p class="fine">サービスは Lazy Labs が提供し、Pro の販売・決済は販売事業者の Dodo Payments が担当します。自動更新を停止するには、アドオンの<strong>「プラン」→「カスタマーポータルを開く」</strong>を選んでください。請求のお問い合わせは <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> へ。解約の適用日は確認通知でご確認ください。</p>
+      <div class="fine change-notice">
+        <dl>
+          <div><dt>現在</dt><dd>サービスは Lazy Labs が提供し、Pro の販売・決済は販売事業者の Dodo Payments が担当します。</dd></div>
+          <div><dt>次の手順</dt><dd>自動更新を停止するには、アドオンの<strong>「プラン」→「カスタマーポータルを開く」</strong>を選んでください。</dd></div>
+          <div><dt>適用日</dt><dd>解約の適用日は確認通知でご確認ください。</dd></div>
+        </dl>
+        <p class="change-notice-help">請求のお問い合わせは <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> へ。</p>
+      </div>
       <div class="withdrawal-notice" id="withdrawal-notice"><strong>Pro を購入する前に</strong><br>無料プランで購入前にお試しいただけます。自動で Pro に切り替わったり、課金されたりすることはありません。購入後、アドオンでライセンスを接続すると、Pro の機能が有効になります。料金、お支払い、解約・返金の条件は <a href="/ja/tokushoho.html">特定商取引法に基づく表記</a>をご確認ください。適用される法令上の権利は制限しません。</div>
     </div>
   </section>

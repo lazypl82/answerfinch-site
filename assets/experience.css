@@ -1,0 +1,169 @@
+/* Answerfinch mapping of the Lazy Labs experience system. Scoped to the
+   five landing pages, guide index and changelog that load this stylesheet. */
+:root {
+  --experience-display: clamp(36px, 4.2vw, 54px);
+  --experience-hero: clamp(36px, 3.6vw, 48px);
+  --experience-heading: clamp(28px, 2.8vw, 36px);
+  --experience-value: clamp(19px, 1.55vw, 22px);
+  --experience-body: 17px;
+  --experience-secondary: 15px;
+  --experience-caption: 13px;
+  --experience-n2: #f3f2ed;
+  --experience-subdued: #5f6368;
+  --experience-fold-open: 200ms;
+  --experience-fold-close: 140ms;
+  --experience-fold-ease: cubic-bezier(.2,.7,.2,1);
+  --experience-hover: 120ms;
+  --experience-anchor-offset: 96px;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --experience-n2: #252528; --experience-subdued: #b8b7b1; }
+}
+body { font-size: var(--experience-body); }
+h1 { font-size: var(--experience-display); }
+.hx-copy h1 { font-size: var(--experience-hero); }
+h2 { font-size: var(--experience-heading); }
+.hx-copy .lede, .dek { font-size: var(--experience-value); }
+.top nav { font-size: var(--experience-secondary); }
+
+:is(a, button, summary):focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px var(--marigold);
+  border-radius: 3px;
+}
+:is(a, button, summary) { scroll-margin-block-start: var(--experience-anchor-offset); }
+@media (forced-colors: active) {
+  :is(a, button, summary):focus-visible { outline-color: Highlight; box-shadow: none; }
+}
+.btn-primary:active, .cta a:active { transform: translateY(1px); }
+
+.experience-sample-caption {
+  display: block;
+  padding: var(--s1) var(--s3);
+  border-bottom: 1px solid var(--rule);
+  color: var(--experience-subdued);
+  font-size: var(--experience-caption);
+  font-weight: 600;
+}
+.experience-sample .hx-time { font-variant-numeric: tabular-nums; }
+
+.change-notice {
+  border-block: 1px solid var(--rule);
+  padding-block: var(--s2);
+  font-size: var(--experience-secondary);
+}
+.wrap.narrow > .change-notice { grid-column: 1 / 9; }
+.change-notice dl { display: grid; gap: var(--s1); }
+.change-notice dl > div { display: grid; grid-template-columns: minmax(7em, 10em) minmax(0, 1fr); gap: 0 var(--s2); }
+.change-notice dt { color: var(--ink); font-weight: 600; }
+.change-notice dd { margin: 0; }
+.change-notice-help { margin-block-start: var(--s1); }
+
+.experience-changelog main { max-width: min(100%, 960px); }
+.experience-changelog main > :is(.dek,p) { max-width: 68ch; }
+.dated-records { margin: var(--s4) 0 0; padding: 0; list-style: none; }
+.dated-records li { border-block-start: 1px solid var(--rule); }
+.dated-records li:last-child { border-block-end: 1px solid var(--rule); }
+.dated-record {
+  display: grid;
+  grid-template-columns: 12ch 7ch minmax(0, 1fr) 1.25em;
+  gap: var(--s2);
+  align-items: baseline;
+  padding: var(--s2) var(--s1);
+  text-decoration: none;
+  transition: background-color var(--experience-hover);
+}
+.dated-record time {
+  color: var(--experience-subdued);
+  font-size: var(--experience-caption);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.record-subject { font-weight: 600; font-variant-numeric: tabular-nums; }
+.record-change { color: var(--soft); }
+.record-arrow { justify-self: end; }
+.dated-record:is(:hover,:focus-visible) { background: var(--experience-n2); text-decoration: none; }
+.dated-record:is(:hover,:focus-visible) .record-change {
+  text-decoration: underline;
+  text-decoration-color: var(--marigold);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+.record-detail { scroll-margin-block-start: var(--s3); }
+.record-detail :is(p,li) { max-width: 68ch; }
+
+.experience-fold.section { margin-block-start: var(--s3); padding-block-start: 0; }
+.experience-fold:first-of-type { margin-block-start: var(--s4); }
+.experience-fold > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s2);
+  padding: var(--s2) var(--s1);
+  border-radius: 3px;
+  cursor: pointer;
+  list-style: none;
+  transition: background-color var(--experience-hover);
+}
+.experience-fold > summary::-webkit-details-marker { display: none; }
+.experience-fold > summary:is(:hover,:focus-visible) { background: var(--experience-n2); }
+.experience-fold > summary h2 { margin: 0; }
+.experience-fold > summary::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  flex: 0 0 auto;
+  margin-inline-end: 6px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  rotate: -45deg;
+  transition: rotate var(--experience-fold-open) var(--experience-fold-ease);
+}
+.experience-fold[open] > summary::after { rotate: 45deg; }
+.experience-fold:not([open]) > summary::after { transition-duration: var(--experience-fold-close); transition-timing-function: ease-in; }
+.experience-fold-body { padding: var(--s1) var(--s1) 0; }
+@supports (interpolate-size: allow-keywords) and (interactivity: inert) and selector(details::details-content) {
+  .experience-fold { interpolate-size: allow-keywords; }
+  /* A closing panel can still paint for 140ms, but its links must leave the tab order immediately. */
+  .experience-fold:not([open]) > .experience-fold-body { interactivity: inert; }
+  .experience-fold::details-content {
+    block-size: 0;
+    overflow: clip;
+    opacity: 0;
+    transition:
+      block-size var(--experience-fold-close) ease-in,
+      opacity var(--experience-fold-close) ease-in,
+      content-visibility var(--experience-fold-close) allow-discrete;
+  }
+  .experience-fold[open]::details-content {
+    block-size: auto;
+    opacity: 1;
+    transition-duration: var(--experience-fold-open);
+    transition-timing-function: var(--experience-fold-ease);
+  }
+}
+@media (max-width: 960px) {
+  .wrap.narrow > .change-notice { grid-column: 1 / -1; }
+}
+@media (max-width: 480px) {
+  .top nav { font-size: 14px; }
+  .experience-sample-caption { padding-inline: var(--s2); }
+  .change-notice dl > div { grid-template-columns: 1fr; gap: 2px; }
+  .dated-record { grid-template-columns: 12ch minmax(0, 1fr) 1.25em; gap: 4px var(--s1); }
+  .record-change { grid-area: 2 / 1 / auto / 3; }
+  .record-arrow { grid-area: 1 / 3 / 3; align-self: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dated-record, .experience-fold > summary, .experience-fold > summary::after,
+  .experience-fold:not([open]) > summary::after { transition: none; }
+  .experience-fold[open] > summary::after, .experience-fold:not([open]) > summary::after {
+    rotate: none; border: 0; width: auto; height: auto; font: 600 20px/1 var(--sans);
+  }
+  .experience-fold[open] > summary::after { content: "−"; content: "−" / ""; }
+  .experience-fold:not([open]) > summary::after { content: "+"; content: "+" / ""; }
+  .btn-primary:active, .cta a:active { transform: none; }
+  @supports selector(details::details-content) {
+    .experience-fold::details-content, .experience-fold[open]::details-content { transition: none; }
+  }
+}

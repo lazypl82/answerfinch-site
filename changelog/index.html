@@ -24,11 +24,13 @@
 <meta name="theme-color" content="#FFFFFF">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
 <!-- meta:end -->
-<link rel="preload" href="/assets/fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/figtree.css">
+<link rel="stylesheet" href="/assets/guides.css">
+<link rel="stylesheet" href="/assets/experience.css">
 </head>
-<body class="trust-page">
+<body class="trust-page experience-changelog">
 <header class="top">
   <a class="mark" href="/"><img src="/assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a>
   <nav aria-label="Main"><a href="/help/">Guides</a><a href="/privacy.html#data-permissions">Data &amp; permissions</a></nav>
@@ -39,9 +41,15 @@
   <p class="dek">What changed in each Answerfinch release and what it means for your forms.</p>
   <p>To check which build is running on your form, open Answerfinch and go to <strong>Plan → Details and data → Support diagnostics</strong>. Find the <code>version</code> field and compare it with the build below.</p>
 
-  <section class="section" id="v10-10" aria-labelledby="v10-10-title">
-    <p class="kicker"><time datetime="2026-12-04">December 4, 2026</time> · Marketplace script version 19 · <code>997b95055e67</code></p>
+  <ol class="dated-records" role="list">
+    <li><a class="dated-record" href="#v10-10"><time datetime="2026-12-04">4 Dec 2026</time><span class="record-subject">v10.10</span><span class="record-change">A clearer editor and an optional review invitation</span><span class="record-arrow" aria-hidden="true">→</span></a></li>
+    <li><a class="dated-record" href="#v10-9"><time datetime="2026-12-03">3 Dec 2026</time><span class="record-subject">v10.9</span><span class="record-change">Advanced delivery options for Pro</span><span class="record-arrow" aria-hidden="true">→</span></a></li>
+    <li><a class="dated-record" href="#v10-8"><time datetime="2026-12-01">1 Dec 2026</time><span class="record-subject">v10.8</span><span class="record-change">Clearer guidance when a question is removed</span><span class="record-arrow" aria-hidden="true">→</span></a></li>
+  </ol>
+
+  <section class="section record-detail" id="v10-10" aria-labelledby="v10-10-title" tabindex="-1">
     <h2 id="v10-10-title">v10.10 — A clearer editor and an optional review invitation</h2>
+    <p class="kicker">Marketplace script version 19 · <code>997b95055e67</code></p>
     <ul>
       <li>The editor gives the BCC field, Reply-To warning and answer-mapping rows less unused space. The Korean label for replies to the sending account is clearer.</li>
       <li>After Google accepts three real sends, the Rules screen may show a one-time invitation to leave an honest review. Closing it is immediate and does not change access to any feature.</li>
@@ -49,9 +57,9 @@
     </ul>
   </section>
 
-  <section class="section" id="v10-9" aria-labelledby="v10-9-title">
-    <p class="kicker"><time datetime="2026-12-03">December 3, 2026</time> · Marketplace script version 18 · <code>3fa04b61f5fe</code></p>
+  <section class="section record-detail" id="v10-9" aria-labelledby="v10-9-title" tabindex="-1">
     <h2 id="v10-9-title">v10.9 — Advanced delivery options for Pro</h2>
+    <p class="kicker">Marketplace script version 18 · <code>3fa04b61f5fe</code></p>
     <ul>
       <li>A Pro rule can send one email to up to 10 recipients across To, CC and BCC. You no longer need a separate rule for everyone who should receive that same email.</li>
       <li>Choose To recipients based on form answers within one rule. You can also set a sender display name, use a form answer as that name, or choose a Reply-To address.</li>
@@ -59,9 +67,9 @@
     </ul>
   </section>
 
-  <section class="section" id="v10-8" aria-labelledby="v10-8-title">
-    <p class="kicker"><time datetime="2026-12-01">December 1, 2026</time> · Marketplace script version 17 · <code>6c2bda9c3f74</code></p>
+  <section class="section record-detail" id="v10-8" aria-labelledby="v10-8-title" tabindex="-1">
     <h2 id="v10-8-title">v10.8 — Clearer guidance when a question is removed</h2>
+    <p class="kicker">Marketplace script version 17 · <code>6c2bda9c3f74</code></p>
     <ul>
       <li>If a recipient question is deleted from a form, the editor shows the full warning, even in a narrow window. Instructions use the current Recipient and Condition labels.</li>
       <li>Spanish and Brazilian Portuguese use consistent names for the Free plan. The review invitation points to the Reviews tab on the Marketplace listing.</li>

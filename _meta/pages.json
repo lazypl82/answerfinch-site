@@ -14,7 +14,7 @@
       "title": "Answerfinch: Form Notifications & Email Routing for Google Forms",
       "description": "Answerfinch emails Google Forms™ responses based on answers to you, your team or the respondent. Free runs one rule at a time; Pro is $4 a month or $29 a year.",
       "jsonld": "software",
-      "lastmod": "2026-12-04"
+      "lastmod": "2026-12-05"
     },
     {
       "file": "es/index.html",
@@ -25,7 +25,7 @@
       "priority": "0.9",
       "title": "Answerfinch: notificaciones y correos según la respuesta en Formularios de Google",
       "description": "Answerfinch manda correos de Formularios de Google™ según las respuestas: a ti, a tu equipo o a quien respondió. Una regla gratis a la vez; Pro, 4 USD al mes.",
-      "lastmod": "2026-12-04"
+      "lastmod": "2026-12-05"
     },
     {
       "file": "pt/index.html",
@@ -36,7 +36,7 @@
       "priority": "0.9",
       "title": "Answerfinch: notificações e e-mails conforme a resposta nos Formulários Google",
       "description": "O Answerfinch envia e-mails dos Formulários Google™ conforme as respostas: para você, sua equipe ou quem respondeu. Uma regra grátis por vez; Pro, US$ 4/mês.",
-      "lastmod": "2026-12-04"
+      "lastmod": "2026-12-05"
     },
     {
       "file": "ja/index.html",
@@ -47,7 +47,7 @@
       "priority": "0.9",
       "title": "Answerfinch：Google フォームの回答通知とメール振り分け",
       "description": "Answerfinch は、Google フォーム™ の回答内容に応じて、ご自身、チーム、回答者本人へ自動でメールを送るアドオンです。無料プランは同時に1件のルール、Pro は月額 US$4 または年額 US$29 です。",
-      "lastmod": "2026-12-04"
+      "lastmod": "2026-12-05"
     },
     {
       "file": "ko/index.html",
@@ -58,7 +58,7 @@
       "priority": "0.9",
       "title": "Answerfinch: 구글 폼(Google 설문지) 응답 자동 메일 알림",
       "description": "Answerfinch는 구글 폼(Google 설문지) 답변에 따라 나, 팀원, 응답자에게 메일을 자동으로 보내는 부가기능입니다. 무료 플랜은 규칙을 한 번에 1개, Pro는 월 US$4 또는 연 US$29입니다.",
-      "lastmod": "2026-12-04"
+      "lastmod": "2026-12-05"
     },
     {
       "file": "changelog/index.html",
@@ -80,7 +80,7 @@
       "path": "/help/faq.html",
       "priority": "0.8",
       "jsonld": "faq",
-      "lastmod": "2026-11-30"
+      "lastmod": "2026-12-05"
     },
     {
       "file": "help/email-notifications-not-working.html",
@@ -109,7 +109,7 @@
       "path": "/help/conditional-email-recipes.html",
       "type": "article",
       "priority": "0.8",
-      "lastmod": "2026-11-30"
+      "lastmod": "2026-12-05"
     },
     {
       "file": "help/conference-signup-confirmation.html",
@@ -124,7 +124,7 @@
       "type": "article",
       "priority": "0.8",
       "description": "What to check when you pick a Google Forms email add-on. Compare plan limits, conditions and recipients, with dates and product sources.",
-      "lastmod": "2026-11-19"
+      "lastmod": "2026-12-05"
     },
     {
       "file": "help/email-recipients-by-checkbox-answer.html",
@@ -132,8 +132,8 @@
       "type": "article",
       "priority": "0.8",
       "title": "Email different people based on Google Forms checkbox answers | Answerfinch",
-      "description": "Send Google Forms checkbox answers to different people. See how to group choices for one inbox and test two routes from one response.",
-      "lastmod": "2026-11-30"
+      "description": "Route Google Forms checkbox answers with one Pro rule. Combine matching To addresses within the limit of 10 recipients across To, CC and BCC.",
+      "lastmod": "2026-12-05"
     },
     {
       "file": "help/different-confirmation-emails-by-answer.html",
@@ -151,7 +151,7 @@
       "priority": "0.8",
       "title": "Free ways to send conditional emails from Google Forms | Answerfinch",
       "description": "Compare ways to send email when a Google Forms answer matches. Check built-in settings, Apps Script, Workspace Studio, workflow tools and add-ons.",
-      "lastmod": "2026-11-19"
+      "lastmod": "2026-12-05"
     },
     {
       "file": "help/apps-script-email-by-form-answer.html",
@@ -160,7 +160,7 @@
       "priority": "0.8",
       "title": "Send email based on a Google Forms answer with Apps Script | Answerfinch",
       "description": "Write a form-bound Apps Script that sends an email when a Google Forms answer matches. Test a form submit trigger and decide when to use an add-on.",
-      "lastmod": "2026-11-30"
+      "lastmod": "2026-12-05"
     },
     {
       "file": "help/email-notifications-multiple-people.html",
@@ -168,8 +168,8 @@
       "type": "article",
       "priority": "0.8",
       "title": "Send Google Forms email notifications to multiple people | Answerfinch",
-      "description": "Send the same Google Forms response notification to multiple people. See when to use personal alerts, a Google Group address or one rule per address.",
-      "lastmod": "2026-11-30"
+      "description": "Send the same Google Forms response notification to multiple people. Use a Google Group address on Free or send one email to up to 10 people with To, CC and BCC on Pro.",
+      "lastmod": "2026-12-05"
     },
     {
       "file": "help/email-notifications-with-responses.html",

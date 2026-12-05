@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Email different people based on Google Forms checkbox answers | Answerfinch</title>
 <!-- meta:start -->
-<meta name="description" content="Send Google Forms checkbox answers to different people. See how to group choices for one inbox and test two routes from one response.">
+<meta name="description" content="Route Google Forms checkbox answers with one Pro rule. Combine matching To addresses within the limit of 10 recipients across To, CC and BCC.">
 <link rel="canonical" href="https://answerfinch.com/help/email-recipients-by-checkbox-answer.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Answerfinch by Lazy Labs">
 <meta property="og:title" content="Email different people based on Google Forms checkbox answers | Answerfinch">
-<meta property="og:description" content="Send Google Forms checkbox answers to different people. See how to group choices for one inbox and test two routes from one response.">
+<meta property="og:description" content="Route Google Forms checkbox answers with one Pro rule. Combine matching To addresses within the limit of 10 recipients across To, CC and BCC.">
 <meta property="og:url" content="https://answerfinch.com/help/email-recipients-by-checkbox-answer.html">
 <meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -37,7 +37,7 @@
 </header>
 <main>
   <h1>Email different people based on Google Forms checkbox answers</h1>
-  <p class="dek">When respondents can select several answers, use a separate rule for each address you want to email. If several options should go to one address, group them in one rule. On Free you can run one rule at a time across your Google account. To run several routes at once, use Pro.</p>
+  <p class="dek">On Pro, one rule can route a checkbox response to its matching To addresses, within the limit of 10 recipients in total across To, CC and BCC. The example below uses separate rules for teams that need different messages. On Free, each rule sends to one address, and you can run only one rule at a time across your Google account.</p>
   <p class="soft">By Lazy Labs. <time datetime="2026-11-30">November 30, 2026</time>. Steps checked against Answerfinch v10.</p>
 
   <section class="section">
@@ -58,7 +58,7 @@
       <li>Enter “Facilities requests” in <b>Rule name</b>. Under <b>Condition</b>, pick “What do you need?” Choose <b>Is one of</b>, open the value list and tick Room setup. Under <b>Recipient</b>, choose <b>This address</b> and enter the facilities address. Write the subject and message. Choose <b>Save</b>, then <b>Save rule</b>.</li>
       <li>Choose <b>New rule</b> and enter “AV requests” in <b>Rule name</b>. Pick the same question. Choose <b>Is one of</b> and tick Microphone and Projector. Set <b>This address</b> to the AV address. Write the subject and message. Choose <b>Save</b>, then <b>Save rule</b>.</li>
     </ol>
-    <p>On a checkbox question, <b>Is one of</b> matches when the respondent selected at least one of the options you ticked. Tick one option for its own route, or several when they should go to the same address. Picking Microphone and Projector in a single response matches the AV rule once.</p>
+    <p>In this separate-rule example, <b>Is one of</b> matches when the respondent selected at least one option you ticked. Picking both Microphone and Projector matches the AV rule once. If you use answer-based recipient mapping in one Pro rule instead, all matching rows contribute their To addresses, and each To address appears only once.</p>
   </section>
 
   <section class="section">
@@ -76,7 +76,7 @@
 
   <section class="section">
     <h2>When to use a different setup</h2>
-    <p>If a response should go to only one team, make the question multiple choice instead. If you need one email with several recipients, CC or BCC, pick an add-on that supports those fields. An Answerfinch rule has one recipient address.</p>
+    <p>If respondents should pick just one option, use a multiple-choice question. In one Pro rule, answer-based recipient mapping replaces all To addresses, including extra To addresses. CC and BCC stay in place. You can choose default To addresses for responses that don't match any row. If no row matches and you haven't set any default To addresses, no email is sent, even if you added CC or BCC. The total limit is 10 recipients across To, CC and BCC.</p>
   </section>
 
   <section class="section">

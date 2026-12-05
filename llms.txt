@@ -20,11 +20,11 @@ Answerfinch is made by Lazy Labs. It is not related to other products named Finc
 - [Three answer-based recipes](https://answerfinch.com/help/conditional-email-recipes.html)
 - [Conference sign-up confirmations](https://answerfinch.com/help/conference-signup-confirmation.html)
 - [How to choose an email add-on for Google Forms](https://answerfinch.com/help/choose-google-forms-email-add-on.html)
-- [Email different people based on checkbox answers](https://answerfinch.com/help/email-recipients-by-checkbox-answer.html): Group checkbox choices that should go to the same team.
+- [Email different people based on checkbox answers](https://answerfinch.com/help/email-recipients-by-checkbox-answer.html): On Pro, combine matching To addresses in one rule, within the 10-recipient limit across To, CC and BCC.
 - [Send a different confirmation by answer](https://answerfinch.com/help/different-confirmation-emails-by-answer.html): Send different instructions to respondents based on one choice.
 - [Compare free ways to send conditional email](https://answerfinch.com/help/free-conditional-email-options.html): See what you can do with built-in settings, a script, a workflow tool or an add-on.
 - [Send email by answer with Apps Script](https://answerfinch.com/help/apps-script-email-by-form-answer.html): Try a form submit trigger and decide when to keep your own code.
-- [Notify multiple people about one response](https://answerfinch.com/help/email-notifications-multiple-people.html): Send to a Google Group or make a rule for each address.
+- [Notify multiple people about one response](https://answerfinch.com/help/email-notifications-multiple-people.html): Use one Google Group address on Free or send to up to 10 recipients in total across To, CC and BCC in one Pro rule.
 - [Get an email only for urgent responses](https://answerfinch.com/help/email-alert-for-urgent-responses.html): Ask about urgency with fixed choices and send an email only for the urgent one.
 - [Follow up only with people who ask](https://answerfinch.com/help/follow-up-email-when-requested.html): Email slides or a link only to respondents who say yes.
 - [Get an email when an optional question is answered](https://answerfinch.com/help/email-when-optional-question-answered.html): Hear about comments and callback requests without reading every response.

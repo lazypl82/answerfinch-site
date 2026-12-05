@@ -5,6 +5,7 @@ import unittest
 from pathlib import Path
 
 from test_visual_rhythm import HOMES
+from delivery_copy_corrections import CORRECTIONS, DATE
 
 
 BASE = "9cbd721fd225dd69f11c6d44f9b02a732851397f"
@@ -44,7 +45,13 @@ class Experience(unittest.TestCase):
                 self.assertNotIn('change-notice', current)  # No customer's effective date is known to the public site.
         for name in ('install/index.html', 'thank-you.html', 'terms.html', 'ko/terms.html',
                      'privacy.html', 'ko/privacy.html', 'ja/tokushoho.html', 'sitemap.xml', 'robots.txt'):
-            self.assertEqual(Path(name).read_text(), before(name), name)
+            expected = before(name)
+            if name == 'sitemap.xml':
+                # Pages corrected on 2026-12-05 carry that lastmod; nothing else in the sitemap may change.
+                for page in sorted({p for p, _, _ in CORRECTIONS if p.endswith('.html')}):
+                    url = 'https://answerfinch.com/' + page.removesuffix('index.html')
+                    expected = re.sub(r'(<loc>' + re.escape(url) + r'</loc><lastmod>)[^<]+', r'\g<1>' + DATE, expected)
+            self.assertEqual(Path(name).read_text(), expected, name)
 
     def test_changelog_has_one_link_per_record_and_existing_detail(self):
         current = Path('changelog/index.html').read_text()

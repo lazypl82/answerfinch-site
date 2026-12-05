@@ -56,12 +56,16 @@ class Experience(unittest.TestCase):
     def test_changelog_has_one_link_per_record_and_existing_detail(self):
         current = Path('changelog/index.html').read_text()
         rows = re.findall(r'<a class="dated-record" href="#([\w-]+)"><time datetime="([\d-]+)">([^<]+)</time>', current)
-        self.assertEqual(rows, [('v10-10', '2026-12-04', '4 Dec 2026'),
+        self.assertEqual(rows, [('v10-13', '2026-12-05', '5 Dec 2026'),
+                                ('v10-10', '2026-12-04', '4 Dec 2026'),
                                 ('v10-9', '2026-12-03', '3 Dec 2026'),
                                 ('v10-8', '2026-12-01', '1 Dec 2026')])
         old = before('changelog/index.html')
         for target, _, _ in rows:
             self.assertEqual(current.count(f'id="{target}"'), 1)
+            if f'id="{target}"' not in old:
+                self.assertEqual(target, 'v10-13')  # added 2026-12-05; no earlier text to pin
+                continue
             detail = lambda text: re.search(rf'<section[^>]+id="{target}".*?(<ul>.*?</ul>)', text, re.S)[1]
             self.assertEqual(detail(current), detail(old))
 

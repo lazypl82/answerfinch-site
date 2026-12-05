@@ -7,6 +7,16 @@ import subprocess
 import unittest
 
 from delivery_copy_corrections import corrected
+from internal_links import LINK_CHANGES
+
+
+def approved(path, text):
+    """Baseline plus the approved 2026-12-05 copy corrections and internal-link changes."""
+    text = corrected(path, text)
+    for name, old, new in LINK_CHANGES:
+        if name == path:
+            text = text.replace(old, new)
+    return text
 
 BASE = "94562f5aae22bc5880df397358df84c24379475d"
 HOMES = [Path("index.html"), *(Path(loc) / "index.html" for loc in ("es", "ja", "ko", "pt"))]
@@ -40,8 +50,8 @@ class VisualRhythm(unittest.TestCase):
     def test_copy_links_assets_and_anchors_do_not_change(self):
         for path in HOMES + GUIDES:
             with self.subTest(path=path):
-                # The 2026-12-05 delivery-copy corrections are the only approved copy change since the baseline.
-                source = corrected(path.as_posix(), baseline(path))
+                # The 2026-12-05 delivery-copy corrections and internal-link changes are the only approved changes since the baseline.
+                source = approved(path.as_posix(), baseline(path))
                 if path in HOMES:
                     # Approved visual order: the same platform label follows the same H1.
                     source, moved = re.subn(r'(<p class="kicker">[^\n]+</p>)\s+(<h1 id="hero-title">[^\n]+</h1>)', r'\2\n\1', source, count=1)

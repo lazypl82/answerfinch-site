@@ -1,4 +1,5 @@
-"""Approved delivery-copy corrections of 2026-12-05 (current Free and Pro recipient facts).
+"""Approved copy changes of 2026-12-05: delivery-copy corrections (current Free and Pro recipient facts) and the
+founder-approved search answer paragraphs (portfolio/research/2026-12-05-search-index-exclusions-and-copy-draft.md).
 Source: business/answerfinch/marketing/2026-12-05-delivery-copy-corrections.md. The pinned-baseline guards
 allow exactly these replacements and nothing else."""
 DATE = "2026-12-05"
@@ -63,6 +64,14 @@ CORRECTIONS = [
      'Route Google Forms checkbox answers with one Pro rule. Combine matching To addresses within the limit of 10 recipients across To, CC and BCC.'),
     ('_meta/pages.json', 'Send Google Forms checkbox answers to different people. See how to group choices for one inbox and test two routes from one response.',
      'Route Google Forms checkbox answers with one Pro rule. Combine matching To addresses within the limit of 10 recipients across To, CC and BCC.'),
+    ('help/conditional-email-notifications.html', '<p class="soft">Last updated: November 30, 2026</p>\n',
+     '<p class="soft">Last updated: December 5, 2026</p>\n<p>Google Forms can notify form editors about new responses. Use Answerfinch when you want an email only if an answer matches your rule, or when you want to send it to the respondent or another inbox. Preview the message first, then turn on alerts and send yourself a test.</p>\n'),
+    ('help/email-notifications-multiple-people.html', '  <p class="soft">By Lazy Labs. <time datetime="2026-11-30">November 30, 2026</time>. Steps checked against Answerfinch v10.</p>\n',
+     '  <p class="soft">By Lazy Labs. <time datetime="2026-11-30">November 30, 2026</time>. Steps checked against Answerfinch v10.</p>\n  <p>Free sends to one address per rule and can run one rule at a time across your Google account. In Pro, the 10-recipient limit counts To, CC and BCC together. Answer-based routing replaces the To list and keeps CC and BCC. When no route matches, set a default To address if you still want the email sent.</p>\n'),
+    ('ja/index.html', '申し込みがあるたびに、回答内容と一緒に確認できます。',
+     '回答内容をメールで受け取る方法。メールに含める回答を選び、通知を有効にしてから自分にテスト送信できます。'),
+    ('ko/index.html', '신청이 들어올 때마다 응답 내용과 함께 확인해요.',
+     '구글 폼 응답 내용을 메일로 받는 방법. 메일에 넣을 답변을 고르고, 알림을 켠 다음 내게 테스트 메일을 보내 확인할 수 있습니다.'),
 ]
 
 

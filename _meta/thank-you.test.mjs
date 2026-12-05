@@ -49,6 +49,14 @@ test('the page CSP allows the inline script', () => {
   assert.ok(page.includes(`script-src 'sha256-${hash}'`));
 });
 
+test('the CSP allows exactly the local inline presentation', () => {
+  const [, style] = page.match(/<style>([\s\S]*?)<\/style>/);
+  const hash = createHash('sha256').update(style).digest('base64');
+  assert.ok(page.includes(`style-src 'sha256-${hash}'`));
+  assert.ok(page.includes("connect-src 'none'"));
+  assert.ok(!style.includes("url("));
+});
+
 const cases = [
   ['subscription', `?subscription_id=sub_example&status=active&license_key=${key}`, [key]],
   ['one-time payment', `?payment_id=pay_example&status=succeeded&license_key=${key}`, [key]],

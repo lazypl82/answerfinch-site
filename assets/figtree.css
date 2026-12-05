@@ -1,0 +1,13 @@
+/* Source: lazypl82/lazylabs-site e701744, files distributed under OFL-Figtree.txt. */
+@font-face{font-family:"Figtree";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/Figtree-Regular.woff2") format("woff2")}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/Figtree-Medium.woff2") format("woff2")}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/Figtree-SemiBold.woff2") format("woff2")}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/Figtree-Bold.woff2") format("woff2")}
+:root{
+  --family:"Figtree";
+  --sans:var(--family),system-ui,-apple-system,"Segoe UI",var(--local-fallback,sans-serif),sans-serif;
+  --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--s6:64px;--s7:96px;
+  --card-radius:14px;--cta-radius:8px;
+}
+:lang(ja){--local-fallback:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic",Meiryo,"Noto Sans JP"}
+:lang(ko){--local-fallback:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR"}

@@ -132,7 +132,7 @@
       "type": "article",
       "priority": "0.8",
       "title": "Email different people based on Google Forms checkbox answers | Answerfinch",
-      "description": "Send Google Forms checkbox answers to different people. On Pro, combine the To addresses from all matching choices in one rule, within the 10-recipient To, CC and BCC limit.",
+      "description": "Route Google Forms checkbox answers with one Pro rule. Combine matching To addresses within the limit of 10 recipients across To, CC and BCC.",
       "lastmod": "2026-12-05"
     },
     {

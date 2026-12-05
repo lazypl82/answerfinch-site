@@ -16,7 +16,7 @@ CORRECTIONS = [
     ('_meta/pages.json', 'Send the same Google Forms response notification to multiple people. See when to use personal alerts, a Google Group address or one rule per address.',
      'Send the same Google Forms response notification to multiple people. Use a Google Group address on Free or send one email to up to 10 people with To, CC and BCC on Pro.'),
     ('help/email-recipients-by-checkbox-answer.html', 'When respondents can select several answers, use a separate rule for each address you want to email. If several options should go to one address, group them in one rule. On Free you can run one rule at a time across your Google account. To run several routes at once, use Pro.',
-     'On Pro, one rule can route a checkbox response to every To address that matches the choices selected, within the 10-recipient To, CC and BCC limit. The example below uses separate rules for teams that need different messages. On Free, each rule sends to one address, and you can run only one rule at a time across your Google account.'),
+     'On Pro, one rule can route a checkbox response to its matching To addresses, within the limit of 10 recipients in total across To, CC and BCC. The example below uses separate rules for teams that need different messages. On Free, each rule sends to one address, and you can run only one rule at a time across your Google account.'),
     ('help/email-recipients-by-checkbox-answer.html', 'On a checkbox question, <b>Is one of</b> matches when the respondent selected at least one of the options you ticked. Tick one option for its own route, or several when they should go to the same address. Picking Microphone and Projector in a single response matches the AV rule once.',
      'In this separate-rule example, <b>Is one of</b> matches when the respondent selected at least one option you ticked. Picking both Microphone and Projector matches the AV rule once. If you use answer-based recipient mapping in one Pro rule instead, all matching rows contribute their To addresses, and each To address appears only once.'),
     ('help/email-recipients-by-checkbox-answer.html', 'If a response should go to only one team, make the question multiple choice instead. If you need one email with several recipients, CC or BCC, pick an add-on that supports those fields. An Answerfinch rule has one recipient address.',
@@ -58,11 +58,11 @@ CORRECTIONS = [
     ('llms.txt', 'Send to a Google Group or make a rule for each address.',
      'Use one Google Group address on Free or send to up to 10 recipients in total across To, CC and BCC in one Pro rule.'),
     ('llms.txt', 'Group checkbox choices that should go to the same team.',
-     'On Pro, combine the To addresses from all matching checkbox answers in one rule, within the 10-recipient To, CC and BCC limit.'),
+     'On Pro, combine matching To addresses in one rule, within the 10-recipient limit across To, CC and BCC.'),
     ('help/email-recipients-by-checkbox-answer.html', 'Send Google Forms checkbox answers to different people. See how to group choices for one inbox and test two routes from one response.',
-     'Send Google Forms checkbox answers to different people. On Pro, combine the To addresses from all matching choices in one rule, within the 10-recipient To, CC and BCC limit.'),
+     'Route Google Forms checkbox answers with one Pro rule. Combine matching To addresses within the limit of 10 recipients across To, CC and BCC.'),
     ('_meta/pages.json', 'Send Google Forms checkbox answers to different people. See how to group choices for one inbox and test two routes from one response.',
-     'Send Google Forms checkbox answers to different people. On Pro, combine the To addresses from all matching choices in one rule, within the 10-recipient To, CC and BCC limit.'),
+     'Route Google Forms checkbox answers with one Pro rule. Combine matching To addresses within the limit of 10 recipients across To, CC and BCC.'),
 ]
 
 

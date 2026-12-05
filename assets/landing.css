@@ -20,7 +20,9 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px;box-shadow:0 0 0
 .visually-hidden{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .nw{white-space:nowrap}
 .wrap{max-width:1200px;margin-inline:auto;padding-inline:max(var(--s3),4vw)}
-.wrap.narrow{max-width:920px}
+.wrap.narrow{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--s3)}
+.wrap.narrow .section-head{grid-column:1/-1}
+.wrap.narrow>:is(.table-wrap,.plans,.fine,.withdrawal-notice){grid-column:1/9}
 section[id]{scroll-margin-top:84px}
 
 .top{position:sticky;top:0;z-index:10;background:var(--ground);border-bottom:1px solid var(--rule)}
@@ -46,7 +48,9 @@ main .hero{padding-block:var(--s6)}
 h1{font-size:clamp(36px,4.2vw,54px);line-height:1.08;letter-spacing:-.022em;font-weight:600;text-wrap:balance}
 h1:lang(ja),h1:lang(ko){line-height:1.25;letter-spacing:-.02em}
 h2{font-size:clamp(28px,2.8vw,36px);font-weight:600;line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
-.hx-copy .lede{margin:var(--s3) 0 var(--s4);font-size:19px;line-height:1.55;color:var(--soft);max-width:44ch}
+.hx-copy h1{font-size:clamp(36px,3.6vw,48px)}
+.hx-copy .kicker{margin:var(--s1) 0}
+.hx-copy .lede{margin:var(--s1) 0 var(--s4);font-size:19px;line-height:1.55;color:var(--soft);max-width:44ch}
 .hx-ex{margin:calc(-1 * var(--s2)) 0 var(--s3);font-size:16px;color:var(--soft)}
 .hx-demo{display:inline-flex;align-items:center;gap:var(--s1);margin-top:var(--s2);font-size:15px;font-weight:500}
 .hx-demo svg{width:16px;height:16px;flex:none;fill:currentColor}
@@ -93,7 +97,7 @@ h2{font-size:clamp(28px,2.8vw,36px);font-weight:600;line-height:1.15;letter-spac
 .shot{border:1px solid var(--rule);border-radius:var(--card-radius);overflow:hidden;background:var(--paper)}
 .shot img{width:100%}
 .shot-caption{margin-top:var(--s1);color:var(--mute);font-size:14px}
-.case-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--s5)}
+.case-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 var(--s5)}
 .case-list>li,.data-row{border-top:1px solid var(--rule);padding-block:var(--s3)}
 .case-tag,.kicker{font-size:14px;color:var(--label,#706d64);text-transform:none}
 .case-tag{margin-bottom:var(--s1)}
@@ -148,6 +152,7 @@ footer .business-info p{margin-top:var(--s1)}
   .hx-copy,.hx-card,.section-head h2,.section-head .sub{grid-column:1/-1}
   .hx-card{width:100%;max-width:560px}
   #how .wrap,.case-list{grid-template-columns:1fr}
+  .wrap.narrow>:is(.table-wrap,.plans,.fine,.withdrawal-notice){grid-column:1/-1}
   .editor{margin-top:var(--s3)}
   .section-head{gap:var(--s1)}
   .top nav .hide-sm{display:none}

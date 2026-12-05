@@ -38,7 +38,12 @@ class VisualRhythm(unittest.TestCase):
     def test_copy_links_assets_and_anchors_do_not_change(self):
         for path in HOMES + GUIDES:
             with self.subTest(path=path):
-                before, after = Surface(baseline(path)), Surface(path.read_text())
+                source = baseline(path)
+                if path in HOMES:
+                    # Approved visual order: the same platform label follows the same H1.
+                    source, moved = re.subn(r'(<p class="kicker">[^\n]+</p>)\s+(<h1 id="hero-title">[^\n]+</h1>)', r'\2\n\1', source, count=1)
+                    self.assertEqual(moved, 1, path)
+                before, after = Surface(source), Surface(path.read_text())
                 self.assertEqual(after.copy, before.copy)
                 self.assertEqual(after.links, before.links)
                 self.assertEqual(after.ids, before.ids)

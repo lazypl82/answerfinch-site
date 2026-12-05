@@ -35,6 +35,7 @@
 <link rel="preload" href="/assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/figtree.css">
 <link rel="stylesheet" href="/assets/landing.css">
+<link rel="stylesheet" href="/assets/experience.css">
 </head>
 <body>
 <header class="top">
@@ -74,27 +75,30 @@
         </ul>
       </div>
 
-      <figure class="hx-card" role="img" aria-label="예시: ‘문의하기’ 설문지에 문의 유형이 환불인 응답이 오면 ‘문의 유형이 환불’ 규칙에 맞으므로, 응답 내용이 담긴 메일이 billing@example.test로 가요. Pro에서는 규칙을 더 만들어 견적 요청은 sales@로, 지원 문의는 help@로 보낼 수 있어요.">
-        <div class="hx-resp" aria-hidden="true">
-          <div class="hx-head"><span class="hx-form-ico"></span><b>문의하기</b><span class="hx-time">새 응답 · 방금</span></div>
-          <dl class="hx-rows">
-            <div class="hit"><dt>문의 유형</dt><dd><span class="hx-val">환불</span></dd></div>
-            <div><dt>주문 번호</dt><dd>ORD&#8209;1042</dd></div>
-            <div><dt>고객 이름</dt><dd>김민지</dd></div>
-          </dl>
-        </div>
-        <div class="hx-rule" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M12 4v13m0 0-5-5m5 5 5-5"/></svg>
-          <span class="hx-chip"><b>문의 유형</b>이 <b>환불</b>이면 <b>billing@</b>에 메일</span>
-        </div>
-        <div class="hx-mail" aria-hidden="true">
-          <div class="hx-subj"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg><div><p>환불 요청 ORD&#8209;1042</p><p class="hx-to">받는 사람: billing@example.test</p></div></div>
-          <div class="hx-text">
-            <p>김민지 님의 환불 요청이에요.</p>
-            <p>문의 유형: <b>환불</b><br>주문 번호: ORD&#8209;1042</p>
+      <figure class="hx-card experience-sample" aria-labelledby="sample-preview-caption">
+        <figcaption class="experience-sample-caption" id="sample-preview-caption">예시 · 메일을 보내지 않아요</figcaption>
+        <div role="img" aria-label="예시: ‘문의하기’ 설문지에 문의 유형이 환불인 응답이 오면 ‘문의 유형이 환불’ 규칙에 맞으므로, 응답 내용이 담긴 메일이 billing@example.test로 가요. Pro에서는 규칙을 더 만들어 견적 요청은 sales@로, 지원 문의는 help@로 보낼 수 있어요.">
+          <div class="hx-resp" aria-hidden="true">
+            <div class="hx-head"><span class="hx-form-ico"></span><b>문의하기</b><span class="hx-time">새 응답 · 방금</span></div>
+            <dl class="hx-rows">
+              <div class="hit"><dt>문의 유형</dt><dd><span class="hx-val">환불</span></dd></div>
+              <div><dt>주문 번호</dt><dd>ORD&#8209;1042</dd></div>
+              <div><dt>고객 이름</dt><dd>김민지</dd></div>
+            </dl>
           </div>
+          <div class="hx-rule" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 4v13m0 0-5-5m5 5 5-5"/></svg>
+            <span class="hx-chip"><b>문의 유형</b>이 <b>환불</b>이면 <b>billing@</b>에 메일</span>
+          </div>
+          <div class="hx-mail" aria-hidden="true">
+            <div class="hx-subj"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg><div><p>환불 요청 ORD&#8209;1042</p><p class="hx-to">받는 사람: billing@example.test</p></div></div>
+            <div class="hx-text">
+              <p>김민지 님의 환불 요청이에요.</p>
+              <p>문의 유형: <b>환불</b><br>주문 번호: ORD&#8209;1042</p>
+            </div>
+          </div>
+          <div class="hx-more" aria-hidden="true"><span class="hx-more-l"><span class="hx-pro">Pro</span>에서 규칙 추가</span><span class="hx-pill">견적 → sales@</span><span class="hx-pill">지원 → help@</span></div>
         </div>
-        <div class="hx-more" aria-hidden="true"><span class="hx-more-l"><span class="hx-pro">Pro</span>에서 규칙 추가</span><span class="hx-pill">견적 → sales@</span><span class="hx-pill">지원 → help@</span></div>
       </figure>
     </div>
   </section>

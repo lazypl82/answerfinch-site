@@ -43,7 +43,12 @@ class VisualRhythm(unittest.TestCase):
                     # Approved visual order: the same platform label follows the same H1.
                     source, moved = re.subn(r'(<p class="kicker">[^\n]+</p>)\s+(<h1 id="hero-title">[^\n]+</h1>)', r'\2\n\1', source, count=1)
                     self.assertEqual(moved, 1, path)
-                before, after = Surface(source), Surface(path.read_text())
+                current = path.read_text()
+                if path in HOMES:
+                    current = re.sub(r'<figure class="hx-card experience-sample" aria-labelledby="sample-preview-caption">\s*'
+                                     r'<figcaption class="experience-sample-caption" id="sample-preview-caption">[^<]+</figcaption>\s*'
+                                     r'<div role="img" (aria-label="[^"]+")>', r'<figure class="hx-card" role="img" \1>', current)
+                before, after = Surface(source), Surface(current)
                 self.assertEqual(after.copy, before.copy)
                 self.assertEqual(after.links, before.links)
                 self.assertEqual(after.ids, before.ids)

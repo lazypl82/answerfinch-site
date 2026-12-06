@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google フォームの回答に応じてメール通知を送る方法 | Answerfinch</title>
+<!-- meta:start -->
+<meta name="description" content="条件付きのメールルールで、Google フォームに届いた問い合わせを担当者に振り分ける方法。回答をもとにプレビューし、テストして、送信履歴を確認します。">
+<link rel="canonical" href="https://answerfinch.com/help/ja/conditional-email-notifications.html">
+<link rel="alternate" hreflang="en" href="https://answerfinch.com/help/conditional-email-notifications.html">
+<link rel="alternate" hreflang="es" href="https://answerfinch.com/help/es/conditional-email-notifications.html">
+<link rel="alternate" hreflang="pt" href="https://answerfinch.com/help/pt/conditional-email-notifications.html">
+<link rel="alternate" hreflang="ja" href="https://answerfinch.com/help/ja/conditional-email-notifications.html">
+<link rel="alternate" hreflang="ko" href="https://answerfinch.com/help/ko/conditional-email-notifications.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Answerfinch by Lazy Labs">
+<meta property="og:title" content="Google フォームの回答に応じてメール通知を送る方法 | Answerfinch">
+<meta property="og:description" content="条件付きのメールルールで、Google フォームに届いた問い合わせを担当者に振り分ける方法。回答をもとにプレビューし、テストして、送信履歴を確認します。">
+<meta property="og:url" content="https://answerfinch.com/help/ja/conditional-email-notifications.html">
+<meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="icon" type="image/svg+xml" href="/assets/answerfinch-mark.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#FFFFFF">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
+<!-- meta:end -->
+<link rel="preload" href="/assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/figtree.css">
+<link rel="stylesheet" href="/assets/guides.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="/"><img src="/assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a>
+  <nav><a href="/help/" hreflang="en" aria-current="page">ガイド</a><a href="/index.html#pricing">料金</a><a href="/install">インストール</a></nav>
+</header>
+<main>
+<p class="kicker">ガイド</p>
+<h1>Google フォームの回答に応じてメール通知を送る方法</h1>
+<p class="dek">フォームでさまざまな種類の問い合わせを受け付けている場合、すべての回答が全員に必要なわけではありません。このガイドでは、営業に関する問い合わせが営業担当者に届くように、ルールを 1 件設定します。</p>
+<p class="soft">最終更新日：2026年12月5日</p>
+<p>Google フォームには、新しい回答をフォームの編集者に知らせる機能があります。回答がルールに一致したときだけメールを送りたい場合や、回答者や別の受信トレイに送りたい場合は、Answerfinch を使います。まずメールをプレビューしてから、通知をオンにして自分にテストを送ります。</p>
+<p>操作に慣れるまでの間に実際のお客様やチームのメンバーへメールが届かないよう、まずはフォームのコピーか小さなテスト用フォームで試してください。</p>
+
+<h2>始める前に</h2>
+<p>フォームの編集権限と、Answerfinch をインストールする権限が必要です。職場や学校で Google Workspace を使っている場合は、インストールできるアドオンを管理者が決めていることがあります。</p>
+<p>無料プランでは、Google アカウント全体で同時に 1 件のルールを実行でき、すべての種類の条件を使えます。Pro が必要になるのは、より多くのルールを同時に実行したい場合だけです。</p>
+<p>この例では、<b>お問い合わせの種類</b>という必須のラジオボタンの質問を追加し、選択肢を「営業」と「サポート」にします。メールに回答を載せたい場合は、<b>お名前</b>と<b>お問い合わせ内容</b>の質問も追加します。次に、自分でサンプルの回答を 1 件送信します。「営業」を選び、名前は「佐藤」、お問い合わせ内容は「見積もりをお願いします」とします。この回答をメールのプレビューに使います。</p>
+<p class="soft">回答があるたびにメールを受け取るだけでよければ、Google フォームの「回答」→「その他」→「新しい回答についてのメール通知を受け取る」で設定できます。詳しくは <a href="https://support.google.com/docs/answer/139706?hl=ja">Google のヘルプページ</a>をご覧ください。Answerfinch は、回答によってメールを送るかどうかを変えたい場合や、メールに回答を載せたい場合に使います。</p>
+
+<p class="soft">動画で確認したい方は、<a href="https://www.youtube.com/watch?v=P5uxcwD7CV0">YouTube の 73 秒の動画</a>をご覧ください。英語、韓国語、日本語、スペイン語、ポルトガル語の字幕があります。動画は返金の例ですが、営業の場合も手順は同じです。</p>
+
+<h2>1. ルールを作る</h2>
+<p>フォームのアドオンメニューから Answerfinch を開きます。「このフォームを接続」が表示されたら、「このフォームで始める」を選びます。このガイドの営業向けのルールを作るには、「回答に合う担当者に送る」または「新しいルール」を選びます。「無料でルールを作成」が表示されたら、それを選んで編集画面を開きます。変更したいルールがすでにある場合は、そのルールの「ルールの操作」（⋮）を開き、「ルールを編集」を選びます。</p>
+<p>最初のルールを設定していて、回答を自分宛てにメールで受け取りたい場合は、「<b>自分宛てのルールを保存</b>」が表示されていればそれを選びます。通知はオンにならず、ルールだけが保存されます。次に「<b>プレビューとテスト</b>」が表示されていればそれを選び、メールを確認してから「<b>通知をオンにしてテスト送信</b>」を選びます。詳しくは<a href="email-notifications-with-responses.html#email-me-every-response">回答内容をメールで受け取る設定方法</a>をご覧ください。</p>
+<ul class="ruled">
+  <li><span class="k">ルール名</span><span class="v">営業問い合わせの通知</span></li>
+  <li><span class="k">条件</span><span class="v">お問い合わせの種類、一致する、営業</span></li>
+  <li><span class="k">宛先</span><span class="v">指定したアドレス：テスト中は自分のメールアドレス</span></li>
+  <li><span class="k">ルールを有効にする</span><span class="v">チェックを入れる</span></li>
+</ul>
+<p>ラジオボタンの質問では、その質問の選択肢から値を選びます。記述式の質問では値を入力します。この場合、大文字と小文字、スペースも含めて完全に一致する必要があります。「サポート」の回答を除外するために 2 件目のルールを作る必要はありません。</p>
+<p><img alt="条件、固定の宛先、メールのプレビューが表示された Answerfinch のルール編集画面" src="/help/assets/screenshots/891daf2-rule-editor.png" width="760" height="620"></p>
+<p><em>ルール編集画面。この例は返金のルールですが、営業の場合も手順は同じです。</em></p>
+
+<h2>2. メールを書く</h2>
+<p>「新しい営業のお問い合わせ」のような短い件名を付けます。「本文」には、担当者が知っておくべきことを書きます。回答を入れるには、入れたい位置にカーソルを置き、「回答を挿入」を開いて質問を選びます（例：「お名前」）。「お問い合わせ内容」も同じように入れます。挿入した回答は、質問名が入った小さなタグとして表示されます。</p>
+<p>完成したメールは、たとえば次のようになります。</p>
+<blockquote>
+<p>新しい営業のお問い合わせ</p>
+<p>お名前：佐藤</p>
+<p>お問い合わせ内容：見積もりをお願いします</p>
+</blockquote>
+<p>本文の形式は、最初は「プレーンテキスト」です。簡単な書式を付けたい場合は、「回答を挿入」の横にあるメニューを「プレーンテキスト」から「HTML」に変えます。</p>
+<p>右側のプレビューには、条件に合う最近の回答をもとにしたメールが表示されます。何かを変更したら「更新」を選びます。最近の回答に条件に合うものがない場合は、回答の選択欄に「最新（条件外）」と表示され、条件に合わない回答が表示されます。フォームにまだ回答がない場合は「回答例」と表示され、回答例が使われます。「回答を選ぶ」と表示されたら、一覧から回答を選びます。プレビューでメールが送信されることはありません。</p>
+<p>内容に問題がなければ「保存」を選び、概要を確認します。「保存して開始」が表示された場合、条件に合う新しい回答の通知をオンにするにはそれを選び、通知をオンにせずに保存するには「保存のみ」を選びます。表示されない場合は「ルールを保存」を選びます。どの操作でもテストメールは送信されません。</p>
+
+<h2>3. 通知をオンにして自分にテストを送る</h2>
+<p>このルールが実行されておらず、ルールに「プレビューとテスト」が表示されている場合は、テストメールを確認して「通知をオンにしてテスト送信」を選びます。</p>
+<p>それ以外の場合は、ルールがまだ実行されていないときだけオンにします。無料プランで、代わりにこのルールを実行するか Answerfinch に確認されたら、「<b>切り替える</b>」を選びます。このルールが実行される唯一のルールになり、それまで実行されていたルールは、このフォームのものでも別のフォームのものでもオフになります。</p>
+<p>次に、ルールの「自分にテストを送る」を選びます。条件に合う最新の回答をもとに、Answerfinch が送信するメールが表示されます。「回答を選ぶ」と表示されたら、先に回答を選びます。テストは自分にだけ届きます。「自分にテストメールを送信」を選ぶか、送信せずに閉じる場合は「キャンセル」を選びます。</p>
+<p><img class="sidebar-example" alt="回答の選択欄と、宛先として自分のアドレスが表示されたテストのプレビュー" src="/help/assets/screenshots/test-preview@2x.png" width="270"></p>
+<p><em>テストのプレビュー。テストは常に自分のアドレスに届きます。</em></p>
+<p>「送信履歴」の「送信受付済み」は、Google がメールの送信を受け付けたことを示します。受信トレイに届いたかどうかまではわからないため、受信トレイも確認してください。テストも Google の 1 日の送信上限に含まれます。</p>
+
+<h2>4. 実際の回答で確認する</h2>
+<p>この時点では、ルールの宛先は自分のアドレスのままにしておきます。「お問い合わせの種類」で「営業」を選んだ新しい回答を送信し、「送信履歴」を開いて「更新」を選び、その回答の新しい記録があるか確認します。テストには「テスト送信」、フォームにまだ回答がなかった場合は「テスト・回答例」と表示されます。</p>
+<p>「サポート」の回答はこのルールに一致しないため、Answerfinch は何も送信せず、送信履歴に記録が追加されないこともあります。これは想定どおりの動作です。</p>
+<p>問題がなければ、ルールの「ルールの操作」（⋮）を開いて「ルールを編集」を選び、宛先を営業担当者のアドレスに変えて、もう一度保存します。</p>
+<p><img class="sidebar-example" alt="「送信受付済み」「失敗」「不明」の記録がある Answerfinch の送信履歴" src="/help/assets/screenshots/891daf2-send-log.png" width="270" height="800"></p>
+<p><em>送信履歴（記録は例です）。</em></p>
+
+<h2>別の送り先を追加する</h2>
+<p>1 件のルールには条件が 1 つあり、メールを 1 通送ります。「サポート」の問い合わせを別の宛先に送るには、「新しいルール」を選んでサポート用のルールを作ります。フォームに回答した本人にメールを送るには、確認メールのルールを作ります。Google フォームのメールアドレス収集がオフになっている場合や、Answerfinch がその設定を確認できない場合は、保存する前に、回答者のメールアドレスが入る質問を選ぶ必要があります。</p>
+<p>無料プランでは、同時に実行されるルールは 1 件です。Pro は月額 US$4 または年額 US$29（税込）で、Google の上限と Answerfinch の保存容量の上限の範囲内で、アカウント内のフォーム全体でより多くのルールを実行できます。</p>
+
+<h2>メールが届かない場合</h2>
+<p>正しい Google アカウントでログインしているか、フォームの通知がオンになっているか、ルールが有効か（無料プランの場合は、実行するルールとして選択されているかも）、回答がルールの値と本当に一致しているかを確認してください。サイドバーに通知の再接続が必要と表示されたら、「通知を再接続」を選びます。再接続しても、それまでの回答がさかのぼって処理されることはありません。送信履歴で、まだ再送信できる記録を探してください。</p>
+<p>再送信する前に、送信履歴の内容を確認してください。「不明」は、最初のメールが実際には送信されていた可能性があることを示します。そのため、再送信すると 2 通届くことがあります。再送信では、元のメールを保存したコピーではなく、現在の回答とルールが使われます。</p>
+<p>送信履歴は各フォームで最新 200 件まで保存され、表示や再送信ができるのは過去 30 日以内の記録です。どちらか先に達した上限が適用されます。回答の送信から 48 時間を超えてから Answerfinch がその回答を検知した場合、自動では送信されません。</p>
+<p>お困りの場合は <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> までメールでご連絡ください。どの手順か、アプリのバージョン、エラーコード（表示された場合）、UTC での時刻をお知らせください。フォームの回答、宛先のアドレス、ライセンスキーは送らないでください。2営業日以内に返信します。</p>
+  <section class="section" id="related">
+    <h2>関連ガイド</h2>
+    <ul>
+      <li><a href="/help/faq.html" hreflang="en">よくある質問（英語）</a></li>
+      <li><a href="personalized-confirmation-email.html">回答者に合わせた確認メール</a></li>
+      <li><a href="/help/conditional-email-recipes.html" hreflang="en">回答に応じた 3 つの設定例（英語）</a></li>
+      <li><a href="/help/email-alert-for-urgent-responses.html" hreflang="en">緊急の回答だけをメールで受け取る（英語）</a></li>
+      <li><a href="/help/email-when-optional-question-answered.html" hreflang="en">任意の質問に回答があったときにメールを受け取る（英語）</a></li>
+      <li><a href="/help/" hreflang="en">すべてのガイド（英語）</a></li>
+    </ul>
+  </section>
+
+  </main>
+<footer>
+  Answerfinch は Lazy Labs（韓国）が提供しています。サポート：<a href="mailto:support@answerfinch.com">support@answerfinch.com</a> · <a href="/support.html" hreflang="en">サポート</a> · <a href="/changelog/" hreflang="en">変更履歴（英語）</a> · <a href="/privacy.html#data-permissions" hreflang="en">データと権限（英語）</a> · <a href="/privacy.html" hreflang="en">プライバシーポリシー</a> · <a href="/terms.html" hreflang="en">利用規約</a><br>
+  Google フォームは Google LLC の商標です。
+  <!-- business-info:start -->
+  <section class="business-info" id="business-info" aria-labelledby="business-info-title">
+    <h2 id="business-info-title">事業者情報</h2>
+    <dl>
+      <div><dt>商号</dt><dd><span lang="ko">레이지 랩스(Lazy Labs)</span></dd></div>
+      <div><dt>代表者</dt><dd><span lang="ko">임승혁</span></dd></div>
+      <div><dt>事業所・苦情受付の住所</dt><dd><span lang="ko">경기도 부천시 소사구 소삼로10번길 6</span></dd></div>
+      <div><dt>電話</dt><dd><a href="tel:+8250219452027">0502-1945-2027</a></dd></div>
+      <div><dt>メール</dt><dd><a href="mailto:support@answerfinch.com">support@answerfinch.com</a></dd></div>
+      <div><dt>韓国の事業者登録番号</dt><dd>289-24-02816</dd></div>
+      <div><dt>ホスティング事業者</dt><dd>GitHub, Inc. (GitHub Pages)</dd></div>
+      <div><dt>韓国の通信販売業届出</dt><dd>現在は届出免除</dd></div>
+    </dl>
+    <p><a href="/terms.html" hreflang="en">利用規約（英語）</a></p>
+    <p><a href="/ja/tokushoho.html" hreflang="ja">特定商取引法に基づく表記</a></p>
+  </section>
+  <!-- business-info:end -->
+</footer>
+</body>
+</html>

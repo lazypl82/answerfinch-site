@@ -95,6 +95,52 @@
       "path": "/help/conditional-email-notifications.html",
       "type": "article",
       "priority": "0.8",
+      "lastmod": "2026-12-06",
+      "translation_group": "conditional-email-notifications",
+      "lang": "en"
+    },
+    {
+      "file": "help/es/conditional-email-notifications.html",
+      "path": "/help/es/conditional-email-notifications.html",
+      "lang": "es",
+      "translation_group": "conditional-email-notifications",
+      "type": "article",
+      "priority": "0.8",
+      "title": "Envía notificaciones por correo de Formularios de Google según las respuestas | Answerfinch",
+      "description": "Envía cada consulta de Formularios de Google a la persona adecuada de tu equipo con una regla de correo condicional. Revisa la vista previa con una respuesta, haz una prueba y consulta el registro de envíos.",
+      "lastmod": "2026-12-06"
+    },
+    {
+      "file": "help/pt/conditional-email-notifications.html",
+      "path": "/help/pt/conditional-email-notifications.html",
+      "lang": "pt",
+      "translation_group": "conditional-email-notifications",
+      "type": "article",
+      "priority": "0.8",
+      "title": "Como enviar notificações por e-mail dos Formulários Google conforme as respostas | Answerfinch",
+      "description": "Encaminhe as solicitações recebidas pelos Formulários Google para a pessoa certa da equipe com uma regra de e-mail condicional. Veja a prévia de uma resposta, faça um teste e confira o histórico de envios.",
+      "lastmod": "2026-12-06"
+    },
+    {
+      "file": "help/ja/conditional-email-notifications.html",
+      "path": "/help/ja/conditional-email-notifications.html",
+      "lang": "ja",
+      "translation_group": "conditional-email-notifications",
+      "type": "article",
+      "priority": "0.8",
+      "title": "Google フォームの回答に応じてメール通知を送る方法 | Answerfinch",
+      "description": "条件付きのメールルールで、Google フォームに届いた問い合わせを担当者に振り分ける方法。回答をもとにプレビューし、テストして、送信履歴を確認します。",
+      "lastmod": "2026-12-06"
+    },
+    {
+      "file": "help/ko/conditional-email-notifications.html",
+      "path": "/help/ko/conditional-email-notifications.html",
+      "lang": "ko",
+      "translation_group": "conditional-email-notifications",
+      "type": "article",
+      "priority": "0.8",
+      "title": "답변에 따라 Google Forms 이메일 알림 보내기 | Answerfinch",
+      "description": "조건부 이메일 규칙으로 Google Forms 문의를 알맞은 팀원에게 보내는 방법입니다. 응답으로 메일을 미리 보고, 테스트하고, 발송 기록을 확인하세요.",
       "lastmod": "2026-12-06"
     },
     {
@@ -102,6 +148,52 @@
       "path": "/help/personalized-confirmation-email.html",
       "type": "article",
       "priority": "0.8",
+      "lastmod": "2026-12-06",
+      "translation_group": "personalized-confirmation-email",
+      "lang": "en"
+    },
+    {
+      "file": "help/es/personalized-confirmation-email.html",
+      "path": "/help/es/personalized-confirmation-email.html",
+      "lang": "es",
+      "translation_group": "personalized-confirmation-email",
+      "type": "article",
+      "priority": "0.8",
+      "title": "Envía un correo de confirmación personalizado desde Formularios de Google | Answerfinch",
+      "description": "Descubre cuándo basta con la copia de respuestas de Formularios de Google y cómo preparar una confirmación personalizada con Answerfinch.",
+      "lastmod": "2026-12-06"
+    },
+    {
+      "file": "help/pt/personalized-confirmation-email.html",
+      "path": "/help/pt/personalized-confirmation-email.html",
+      "lang": "pt",
+      "translation_group": "personalized-confirmation-email",
+      "type": "article",
+      "priority": "0.8",
+      "title": "Como enviar um e-mail de confirmação personalizado pelos Formulários Google | Answerfinch",
+      "description": "Saiba quando a cópia das respostas enviada pelos Formulários Google é suficiente e como preparar uma confirmação personalizada com o Answerfinch.",
+      "lastmod": "2026-12-06"
+    },
+    {
+      "file": "help/ja/personalized-confirmation-email.html",
+      "path": "/help/ja/personalized-confirmation-email.html",
+      "lang": "ja",
+      "translation_group": "personalized-confirmation-email",
+      "type": "article",
+      "priority": "0.8",
+      "title": "Google フォームから回答者に合わせた確認メールを送る方法 | Answerfinch",
+      "description": "Google フォームの回答のコピー送信で十分な場合と、Answerfinch で回答者に合わせた確認メールを用意する方法を説明します。",
+      "lastmod": "2026-12-06"
+    },
+    {
+      "file": "help/ko/personalized-confirmation-email.html",
+      "path": "/help/ko/personalized-confirmation-email.html",
+      "lang": "ko",
+      "translation_group": "personalized-confirmation-email",
+      "type": "article",
+      "priority": "0.8",
+      "title": "Google Forms에서 맞춤 확인 메일 보내기 | Answerfinch",
+      "description": "Google Forms의 응답 사본만으로 충분한 경우를 확인하고, Answerfinch로 맞춤 확인 메일을 준비하는 방법을 알아보세요.",
       "lastmod": "2026-12-06"
     },
     {
@@ -169,6 +261,52 @@
       "priority": "0.8",
       "title": "Send Google Forms email notifications to multiple people | Answerfinch",
       "description": "Send the same Google Forms response notification to multiple people. Use a Google Group address on Free or send one email to up to 10 people with To, CC and BCC on Pro.",
+      "lastmod": "2026-12-06",
+      "translation_group": "email-notifications-multiple-people",
+      "lang": "en"
+    },
+    {
+      "file": "help/es/email-notifications-multiple-people.html",
+      "path": "/help/es/email-notifications-multiple-people.html",
+      "lang": "es",
+      "translation_group": "email-notifications-multiple-people",
+      "type": "article",
+      "priority": "0.8",
+      "title": "Envía notificaciones por correo de Formularios de Google a varias personas | Answerfinch",
+      "description": "Envía la misma notificación de respuestas de Formularios de Google a varias personas. Usa la dirección de un grupo de Google en el plan gratuito o envía un correo a hasta 10 personas con Para, CC y CCO en Pro.",
+      "lastmod": "2026-12-06"
+    },
+    {
+      "file": "help/pt/email-notifications-multiple-people.html",
+      "path": "/help/pt/email-notifications-multiple-people.html",
+      "lang": "pt",
+      "translation_group": "email-notifications-multiple-people",
+      "type": "article",
+      "priority": "0.8",
+      "title": "Como enviar notificações por e-mail dos Formulários Google para várias pessoas | Answerfinch",
+      "description": "Envie a mesma notificação de resposta dos Formulários Google para várias pessoas. Use o endereço de um Grupo do Google no plano gratuito ou envie um e-mail para até 10 pessoas com Para, Cc e Cco no Pro.",
+      "lastmod": "2026-12-06"
+    },
+    {
+      "file": "help/ja/email-notifications-multiple-people.html",
+      "path": "/help/ja/email-notifications-multiple-people.html",
+      "lang": "ja",
+      "translation_group": "email-notifications-multiple-people",
+      "type": "article",
+      "priority": "0.8",
+      "title": "Google フォームのメール通知を複数の人に送る方法 | Answerfinch",
+      "description": "Google フォームの同じ回答通知を複数の人に送る方法。無料プランでは Google グループのアドレスを使い、Pro では To・CC・BCC で 1 通のメールを最大 10 人に送れます。",
+      "lastmod": "2026-12-06"
+    },
+    {
+      "file": "help/ko/email-notifications-multiple-people.html",
+      "path": "/help/ko/email-notifications-multiple-people.html",
+      "lang": "ko",
+      "translation_group": "email-notifications-multiple-people",
+      "type": "article",
+      "priority": "0.8",
+      "title": "Google Forms 이메일 알림을 여러 사람에게 보내기 | Answerfinch",
+      "description": "같은 Google Forms 응답 알림을 여러 사람에게 보내세요. 무료 플랜에서는 Google 그룹 주소를 쓰고, Pro에서는 받는 사람·참조·숨은 참조를 합쳐 최대 10명에게 메일 한 통을 보낼 수 있습니다.",
       "lastmod": "2026-12-06"
     },
     {

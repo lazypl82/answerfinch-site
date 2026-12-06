@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>답변에 따라 Google Forms 이메일 알림 보내기 | Answerfinch</title>
+<!-- meta:start -->
+<meta name="description" content="조건부 이메일 규칙으로 Google Forms 문의를 알맞은 팀원에게 보내는 방법입니다. 응답으로 메일을 미리 보고, 테스트하고, 발송 기록을 확인하세요.">
+<link rel="canonical" href="https://answerfinch.com/help/ko/conditional-email-notifications.html">
+<link rel="alternate" hreflang="en" href="https://answerfinch.com/help/conditional-email-notifications.html">
+<link rel="alternate" hreflang="es" href="https://answerfinch.com/help/es/conditional-email-notifications.html">
+<link rel="alternate" hreflang="pt" href="https://answerfinch.com/help/pt/conditional-email-notifications.html">
+<link rel="alternate" hreflang="ja" href="https://answerfinch.com/help/ja/conditional-email-notifications.html">
+<link rel="alternate" hreflang="ko" href="https://answerfinch.com/help/ko/conditional-email-notifications.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Answerfinch by Lazy Labs">
+<meta property="og:title" content="답변에 따라 Google Forms 이메일 알림 보내기 | Answerfinch">
+<meta property="og:description" content="조건부 이메일 규칙으로 Google Forms 문의를 알맞은 팀원에게 보내는 방법입니다. 응답으로 메일을 미리 보고, 테스트하고, 발송 기록을 확인하세요.">
+<meta property="og:url" content="https://answerfinch.com/help/ko/conditional-email-notifications.html">
+<meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="icon" type="image/svg+xml" href="/assets/answerfinch-mark.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#FFFFFF">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
+<!-- meta:end -->
+<link rel="preload" href="/assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/figtree.css">
+<link rel="stylesheet" href="/assets/guides.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="/"><img src="/assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a>
+  <nav><a href="/help/" hreflang="en" aria-current="page">가이드</a><a href="/#pricing">요금</a><a href="/install">설치</a></nav>
+</header>
+<main>
+<p class="kicker">가이드</p>
+<h1>답변에 따라 Google Forms 이메일 알림 보내기</h1>
+<p class="dek">설문지로 여러 종류의 문의를 받는다면 모든 응답이 모든 사람에게 필요하지는 않습니다. 이 가이드에서는 규칙 하나를 만들어 영업 문의가 영업 담당자에게 가도록 설정합니다.</p>
+<p class="soft">최종 수정일: 2026년 12월 5일</p>
+<p>Google Forms는 새 응답이 오면 설문지 편집자에게 알림을 보낼 수 있습니다. 답변이 규칙에 맞을 때만 메일을 받고 싶거나, 응답자나 다른 받은편지함으로 메일을 보내고 싶다면 Answerfinch를 사용하세요. 먼저 메일을 미리 본 다음, 알림을 켜고 나에게 테스트 메일을 보내세요.</p>
+<p>처음에는 설문지 사본이나 작은 테스트 설문지로 해 보세요. 사용법을 익히는 동안 실제 고객이나 팀원에게 메일이 가는 일을 막을 수 있습니다.</p>
+
+<h2>시작하기 전에</h2>
+<p>설문지 수정 권한과 Answerfinch를 설치할 권한이 필요합니다. 회사나 학교에서 Google Workspace를 사용한다면 설치할 수 있는 부가기능을 관리자가 정할 수 있습니다.</p>
+<p>무료 플랜에서는 Google 계정 전체에서 한 번에 규칙 1개를 실행할 수 있고, 모든 조건 유형을 쓸 수 있습니다. 동시에 실행할 규칙을 늘리고 싶을 때만 Pro가 필요합니다.</p>
+<p>이 예시에서는 선택지가 영업과 지원인 객관식 필수 질문 <b>문의 유형</b>을 추가합니다. 메일에 답변을 넣고 싶다면 <b>이름</b>과 <b>문의 내용</b> 질문도 추가하세요. 그런 다음 직접 샘플 응답을 하나 제출합니다. 영업을 고르고, 이름은 김민지, 문의 내용은 “견적을 받고 싶습니다”로 입력하세요. 이 응답으로 메일을 미리 봅니다.</p>
+<p class="soft">응답이 올 때마다 메일만 받으면 된다면 Google Forms의 응답 → 더보기 → 새로운 응답에 대한 이메일 알림 받기에서 바로 설정할 수 있습니다. <a href="https://support.google.com/docs/answer/139706?hl=ko">Google 도움말 페이지</a>를 참고하세요. Answerfinch는 답변에 따라 메일을 보내야 하거나 메일에 답변을 넣어야 할 때 쓰는 도구입니다.</p>
+
+<p class="soft">영상으로 보고 싶다면 <a href="https://www.youtube.com/watch?v=P5uxcwD7CV0">YouTube에서 73초 영상을 보세요</a>. 영어, 한국어, 일본어, 스페인어, 포르투갈어 자막을 지원합니다. 영상은 환불 예시를 쓰지만 영업 문의도 단계는 같습니다.</p>
+
+<h2>1. 규칙 만들기</h2>
+<p>설문지의 부가기능 메뉴에서 Answerfinch를 엽니다. ‘이 설문지 연결’이 보이면 ‘이 설문지에서 시작’을 누릅니다. 이 가이드의 영업 문의 규칙을 만들려면 ‘조건에 따라 담당자에게 보내기’ 또는 ‘새 규칙’을 누릅니다. ‘무료&nbsp;플랜에서 규칙 만들기’가 보이면 눌러 편집기를 엽니다. 이미 있는 규칙을 고치려면 그 규칙의 ‘규칙 메뉴’(⋮)를 열고 ‘규칙 수정’을 선택합니다.</p>
+<p>첫 규칙을 만들면서 답변을 내 메일로 받고 싶다면, <b>내 메일로 받을 규칙 저장</b>이 보일 때 이 버튼을 누릅니다. 알림은 켜지 않고 규칙만 저장합니다. 그다음 <b>미리 보고 테스트하기</b>가 보이면 선택하고, 메일을 확인한 뒤 <b>알림 켜고 테스트 보내기</b>를 누릅니다. 자세한 내용은 <a href="email-notifications-with-responses.html#email-me-every-response">응답 내용을 메일로 받는 방법</a>을 참고하세요.</p>
+<ul class="ruled">
+  <li><span class="k">규칙 이름</span><span class="v">영업 문의 알림</span></li>
+  <li><span class="k">조건</span><span class="v">문의 유형, 다음과 같음, 영업</span></li>
+  <li><span class="k">받는 사람</span><span class="v">이 주소: 테스트하는 동안은 내 이메일 주소</span></li>
+  <li><span class="k">규칙 사용</span><span class="v">체크</span></li>
+</ul>
+<p>객관식 질문은 질문에 있는 선택지 중에서 값을 고릅니다. 텍스트 질문은 값을 직접 입력하며, 대소문자와 띄어쓰기까지 정확히 같아야 합니다. 지원 문의 응답을 제외하려고 규칙을 하나 더 만들 필요는 없습니다.</p>
+<p><img alt="조건, 고정된 받는 사람, 메일 미리보기가 있는 Answerfinch 규칙 편집기" src="/help/assets/screenshots/891daf2-rule-editor.png" width="760" height="620"></p>
+<p><em>규칙 편집기입니다. 이 예시는 환불 규칙이지만 영업 문의도 단계는 같습니다.</em></p>
+
+<h2>2. 메일 작성하기</h2>
+<p>제목은 “새 영업 문의”처럼 짧게 적습니다. ‘본문’에는 팀원이 알아야 할 내용을 씁니다. 답변을 넣으려면 넣을 위치에 커서를 두고 ‘응답 삽입’을 열어 질문(예: 이름)을 고릅니다. 문의 내용도 같은 방법으로 넣습니다. 각 답변은 질문 이름이 적힌 작은 태그로 표시됩니다.</p>
+<p>완성된 메일은 예를 들어 다음과 같습니다.</p>
+<blockquote>
+<p>새 영업 문의</p>
+<p>이름: 김민지</p>
+<p>문의 내용: 견적을 받고 싶습니다</p>
+</blockquote>
+<p>처음에는 ‘일반 텍스트’로 시작합니다. 간단한 서식을 쓰려면 ‘응답 삽입’ 옆의 메뉴를 ‘일반 텍스트’에서 HTML로 바꿉니다.</p>
+<p>오른쪽 미리보기에는 조건에 맞는 최근 응답으로 만든 메일이 표시됩니다. 내용을 바꾼 뒤에는 ‘새로고침’을 누르세요. 최근 응답 중 조건에 맞는 것이 없으면 응답 선택 목록에 ‘최신 응답(조건과 다름)’이 표시되고, 조건에 맞지 않는 응답으로 미리보기가 나옵니다. 설문지에 응답이 아직 없으면 ‘예시’가 표시되고 예시 답변을 사용합니다. ‘응답 선택’이 표시되면 목록에서 응답을 하나 고릅니다. 미리보기로는 아무것도 발송되지 않습니다.</p>
+<p>내용이 맞으면 ‘저장’을 누르고 요약을 확인합니다. ‘저장하고 시작’이 보이면 이 버튼을 눌러 조건에 맞는 새 응답에 대한 알림을 켜거나, ‘저장만 하기’를 눌러 알림을 켜지 않고 저장합니다. ‘저장하고 시작’이 보이지 않으면 ‘규칙 저장’을 누릅니다. 어느 버튼을 눌러도 테스트 메일은 발송되지 않습니다.</p>
+
+<h2>3. 알림을 켜고 나에게 테스트 메일 보내기</h2>
+<p>이 규칙이 실행 중이 아니고 규칙에 ‘미리 보고 테스트하기’가 보이면, 테스트 메일을 확인한 뒤 ‘알림 켜고 테스트 보내기’를 누릅니다.</p>
+<p>그 밖의 경우에는 규칙이 아직 실행 중이 아닐 때만 규칙을 켭니다. 무료 플랜에서 Answerfinch가 이 규칙을 대신 실행할지 물으면 <b>바꾸기</b>를 누릅니다. 이 규칙이 실행되는 유일한 규칙이 되고, 이 설문지나 다른 설문지에서 실행 중이던 규칙은 꺼집니다.</p>
+<p>그런 다음 규칙에서 ‘테스트 메일 받기’를 선택합니다. Answerfinch가 조건에 맞는 최신 응답으로 만든, 실제로 보낼 메일을 보여 줍니다. ‘응답 선택’이 표시되면 먼저 응답을 고릅니다. 테스트 메일은 나에게만 갑니다. ‘내 주소로 테스트 메일 보내기’를 누르거나, 보내지 않고 닫으려면 ‘취소’를 누릅니다.</p>
+<p><img class="sidebar-example" alt="응답 선택 목록과 받는 사람으로 내 주소가 표시된 테스트 미리보기" src="/help/assets/screenshots/test-preview@2x.png" width="270"></p>
+<p><em>테스트 미리보기입니다. 테스트 메일은 항상 내 주소로 갑니다.</em></p>
+<p>‘보낸 메일’ 탭의 ‘보냄’은 Google이 메일 발송 요청을 받아들였다는 뜻입니다. 받은편지함에 도착했는지는 알려 주지 않으므로 받은편지함도 확인하세요. 테스트 메일도 Google의 일일 발송 한도에 포함됩니다.</p>
+
+<h2>4. 실제 응답으로 확인하기</h2>
+<p>지금은 규칙의 받는 사람을 내 주소로 그대로 둡니다. 문의 유형을 영업으로 골라 새 응답을 제출한 뒤 ‘보낸 메일’을 열고 ‘새로고침’을 눌러 그 응답에 대한 새 기록이 있는지 확인합니다. 테스트 메일은 ‘테스트’로 표시되고, 설문지에 응답이 없던 때 보낸 테스트 메일은 ‘테스트 · 예시 응답’으로 표시됩니다.</p>
+<p>지원 문의 응답은 이 규칙의 조건에 맞지 않으므로 Answerfinch는 아무것도 보내지 않으며, 기록이 추가되지 않을 수도 있습니다. 정상적인 동작입니다.</p>
+<p>결과가 만족스러우면 규칙의 ‘규칙 메뉴’(⋮)를 열고 ‘규칙 수정’을 선택해 주소를 영업 담당 팀원의 주소로 바꾼 뒤 다시 저장합니다.</p>
+<p><img class="sidebar-example" alt="Sent, Failed, Unknown 기록이 표시된 Answerfinch 발송 기록" src="/help/assets/screenshots/891daf2-send-log.png" width="270" height="800"></p>
+<p><em>발송 기록입니다. 예시 기록이 표시되어 있습니다.</em></p>
+
+<h2>다른 경로 추가하기</h2>
+<p>규칙 하나에는 조건이 하나 있고, 규칙 하나는 메일 한 통을 보냅니다. 지원 문의를 다른 곳으로 보내려면 ‘새 규칙’을 눌러 지원 문의 규칙을 만듭니다. 설문지를 작성한 사람에게 메일을 보내려면 확인 메일 규칙을 만듭니다. Google Forms의 이메일 수집이 꺼져 있거나 Answerfinch가 이를 확인할 수 없으면, 저장하기 전에 응답자의 이메일이 들어 있는 질문을 골라야 합니다.</p>
+<p>무료 플랜에서는 한 번에 규칙 1개가 실행됩니다. Pro는 월 US$4 또는 연 US$29(세금 포함)이며, Google의 한도와 Answerfinch의 저장 공간 한도 안에서 계정의 여러 설문지에 걸쳐 더 많은 규칙을 실행합니다.</p>
+
+<h2>메일이 도착하지 않을 때</h2>
+<p>올바른 Google 계정으로 로그인했는지, 설문지의 알림이 켜져 있는지, 규칙이 사용 중인지(무료 플랜이라면 실행할 규칙으로 선택되어 있는지), 답변이 규칙의 값과 정말 일치하는지 확인하세요. 사이드바에 알림을 다시 연결해야 한다는 안내가 나오면 ‘알림 다시 연결’을 누릅니다. 다시 연결해도 이전 응답은 다시 처리되지 않으므로, ‘보낸 메일’에서 아직 다시 보낼 수 있는 기록을 찾아보세요.</p>
+<p>다시 보내기 전에 기록을 먼저 확인하세요. ‘확인 안 됨’은 첫 메일이 실제로 발송되었을 수도 있다는 뜻이므로, 다시 보내면 같은 메일이 두 번 갈 수 있습니다. 다시 보내기는 원래 메일의 저장된 사본이 아니라 현재 응답과 현재 규칙을 사용합니다.</p>
+<p>설문지마다 최근 기록 200개를 보관하며, 최근 30일 이내의 기록을 보거나 다시 보낼 수 있습니다. 두 한도 중 먼저 닿는 쪽이 적용됩니다. Answerfinch는 제출된 지 48시간이 지난 뒤에 확인한 응답은 자동으로 보내지 않습니다.</p>
+<p>도움이 필요하면 <a href="mailto:support@answerfinch.com">support@answerfinch.com</a>으로 메일을 보내 주세요. 진행 중이던 단계, 앱 버전, 오류 코드(있는 경우), UTC 기준 시각을 알려 주세요. 설문지 응답, 받는 사람 주소, 라이선스 키는 보내지 마세요. 영업일 기준 2일 안에 답장드립니다.</p>
+  <section class="section" id="related">
+    <h2>관련 가이드</h2>
+    <ul>
+      <li><a href="/help/faq.html" hreflang="en">자주 묻는 질문(영어)</a></li>
+      <li><a href="personalized-confirmation-email.html">맞춤 확인 메일 보내기</a></li>
+      <li><a href="/help/conditional-email-recipes.html" hreflang="en">답변에 따라 메일을 보내는 예시 3가지(영어)</a></li>
+      <li><a href="/help/email-alert-for-urgent-responses.html" hreflang="en">긴급한 응답만 메일로 받기(영어)</a></li>
+      <li><a href="/help/email-when-optional-question-answered.html" hreflang="en">선택 질문에 답변이 있을 때 메일 받기(영어)</a></li>
+      <li><a href="/help/" hreflang="en">모든 가이드(영어)</a></li>
+    </ul>
+  </section>
+
+  </main>
+<footer>
+  Answerfinch는 대한민국의 Lazy Labs가 제공합니다. 문의: <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> · <a href="/support.html" hreflang="en">지원</a> · <a href="/changelog/" hreflang="en">변경 이력(영어)</a> · <a href="/privacy.html#data-permissions" hreflang="en">데이터와 권한(영어)</a> · <a href="/privacy.html" hreflang="en">개인정보 처리방침</a> · <a href="/terms.html" hreflang="en">이용약관</a><br>
+  Google Forms는 Google LLC의 상표입니다.
+  <!-- business-info:start -->
+  <section class="business-info" id="business-info" aria-labelledby="business-info-title">
+    <h2 id="business-info-title">사업자 정보</h2>
+    <dl>
+      <div><dt>상호</dt><dd><span lang="ko">레이지 랩스(Lazy Labs)</span></dd></div>
+      <div><dt>대표</dt><dd><span lang="ko">임승혁</span></dd></div>
+      <div><dt>사업장·소비자 불만 처리 주소</dt><dd><span lang="ko">경기도 부천시 소사구 소삼로10번길 6</span></dd></div>
+      <div><dt>전화</dt><dd><a href="tel:+8250219452027">0502-1945-2027</a></dd></div>
+      <div><dt>이메일</dt><dd><a href="mailto:support@answerfinch.com">support@answerfinch.com</a></dd></div>
+      <div><dt>사업자등록번호</dt><dd>289-24-02816</dd></div>
+      <div><dt>호스팅 서비스 제공자</dt><dd>GitHub, Inc. (GitHub Pages)</dd></div>
+      <div><dt>통신판매업 신고</dt><dd>현재 면제</dd></div>
+    </dl>
+    <p><a href="/ko/terms.html" hreflang="ko">이용약관</a></p>
+  </section>
+  <!-- business-info:end -->
+</footer>
+</body>
+</html>

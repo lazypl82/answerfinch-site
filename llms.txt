@@ -33,6 +33,18 @@ Answerfinch is made by Lazy Labs. It is not related to other products named Finc
 - [Como receber respostas dos Formulários Google por e-mail](https://answerfinch.com/help/pt/email-notifications-with-responses.html): Portuguese guide for sending form answers to your own email, with localized button labels.
 - [Google フォームの回答内容をメールで受け取る方法](https://answerfinch.com/help/ja/email-notifications-with-responses.html): Japanese guide for sending form answers to your own email, with localized button labels.
 - [Google Forms 응답 내용을 내 이메일로 받기](https://answerfinch.com/help/ko/email-notifications-with-responses.html): Korean guide for sending form answers to your own email, with localized button labels.
+- [Envía notificaciones por correo de Formularios de Google según las respuestas](https://answerfinch.com/help/es/conditional-email-notifications.html): Spanish guide to emailing only when a Google Forms answer matches, with preview and test, with localized button labels.
+- [Envía un correo de confirmación personalizado desde Formularios de Google](https://answerfinch.com/help/es/personalized-confirmation-email.html): Spanish guide to sending respondents a confirmation email with their own answers, with localized button labels.
+- [Envía notificaciones por correo de Formularios de Google a varias personas](https://answerfinch.com/help/es/email-notifications-multiple-people.html): Spanish guide to notifying several people, with a Google Group on Free or To, CC and BCC on Pro, with localized button labels.
+- [Como enviar notificações por e-mail dos Formulários Google conforme as respostas](https://answerfinch.com/help/pt/conditional-email-notifications.html): Portuguese guide to emailing only when a Google Forms answer matches, with preview and test, with localized button labels.
+- [Como enviar um e-mail de confirmação personalizado pelos Formulários Google](https://answerfinch.com/help/pt/personalized-confirmation-email.html): Portuguese guide to sending respondents a confirmation email with their own answers, with localized button labels.
+- [Como enviar notificações por e-mail dos Formulários Google para várias pessoas](https://answerfinch.com/help/pt/email-notifications-multiple-people.html): Portuguese guide to notifying several people, with a Google Group on Free or To, CC and BCC on Pro, with localized button labels.
+- [Google フォームの回答に応じてメール通知を送る方法](https://answerfinch.com/help/ja/conditional-email-notifications.html): Japanese guide to emailing only when a Google Forms answer matches, with preview and test, with localized button labels.
+- [Google フォームから回答者に合わせた確認メールを送る方法](https://answerfinch.com/help/ja/personalized-confirmation-email.html): Japanese guide to sending respondents a confirmation email with their own answers, with localized button labels.
+- [Google フォームのメール通知を複数の人に送る方法](https://answerfinch.com/help/ja/email-notifications-multiple-people.html): Japanese guide to notifying several people, with a Google Group on Free or To, CC and BCC on Pro, with localized button labels.
+- [답변에 따라 Google Forms 이메일 알림 보내기](https://answerfinch.com/help/ko/conditional-email-notifications.html): Korean guide to emailing only when a Google Forms answer matches, with preview and test, with localized button labels.
+- [Google Forms에서 맞춤 확인 메일 보내기](https://answerfinch.com/help/ko/personalized-confirmation-email.html): Korean guide to sending respondents a confirmation email with their own answers, with localized button labels.
+- [Google Forms 이메일 알림을 여러 사람에게 보내기](https://answerfinch.com/help/ko/email-notifications-multiple-people.html): Korean guide to notifying several people, with a Google Group on Free or To, CC and BCC on Pro, with localized button labels.
 
 ## Policies
 

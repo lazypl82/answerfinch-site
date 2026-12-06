@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como enviar notificações por e-mail dos Formulários Google conforme as respostas | Answerfinch</title>
+<!-- meta:start -->
+<meta name="description" content="Encaminhe as solicitações recebidas pelos Formulários Google para a pessoa certa da equipe com uma regra de e-mail condicional. Veja a prévia de uma resposta, faça um teste e confira o histórico de envios.">
+<link rel="canonical" href="https://answerfinch.com/help/pt/conditional-email-notifications.html">
+<link rel="alternate" hreflang="en" href="https://answerfinch.com/help/conditional-email-notifications.html">
+<link rel="alternate" hreflang="es" href="https://answerfinch.com/help/es/conditional-email-notifications.html">
+<link rel="alternate" hreflang="pt" href="https://answerfinch.com/help/pt/conditional-email-notifications.html">
+<link rel="alternate" hreflang="ja" href="https://answerfinch.com/help/ja/conditional-email-notifications.html">
+<link rel="alternate" hreflang="ko" href="https://answerfinch.com/help/ko/conditional-email-notifications.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Answerfinch by Lazy Labs">
+<meta property="og:title" content="Como enviar notificações por e-mail dos Formulários Google conforme as respostas | Answerfinch">
+<meta property="og:description" content="Encaminhe as solicitações recebidas pelos Formulários Google para a pessoa certa da equipe com uma regra de e-mail condicional. Veja a prévia de uma resposta, faça um teste e confira o histórico de envios.">
+<meta property="og:url" content="https://answerfinch.com/help/pt/conditional-email-notifications.html">
+<meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="icon" type="image/svg+xml" href="/assets/answerfinch-mark.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#FFFFFF">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
+<!-- meta:end -->
+<link rel="preload" href="/assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/figtree.css">
+<link rel="stylesheet" href="/assets/guides.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="/"><img src="/assets/answerfinch-mark.svg" alt="Logotipo do Answerfinch" aria-hidden="true">Answerfinch</a>
+  <nav><a href="/help/" hreflang="en" aria-current="page">Guias</a><a href="/#pricing">Preços</a><a href="/install">Instalar</a></nav>
+</header>
+<main>
+<p class="kicker">Guia</p>
+<h1>Como enviar notificações por e-mail dos Formulários Google conforme as respostas</h1>
+<p class="dek">Se o seu formulário recebe diferentes tipos de solicitação, nem todo mundo precisa ver todas as respostas. Aqui você vai configurar uma regra para que as solicitações de vendas cheguem à pessoa que cuida de vendas.</p>
+<p class="soft">Última atualização: 6 de dezembro de 2026</p>
+<p>Os Formulários Google podem notificar os editores do formulário sobre novas respostas. Use o Answerfinch quando quiser receber um e-mail só se uma resposta atender à sua regra, ou quando quiser enviá-lo para quem respondeu ou para outra caixa de entrada. Primeiro confira a prévia da mensagem, depois ative os alertas e envie um teste para você.</p>
+<p>Faça os primeiros testes em uma cópia do seu formulário ou em um pequeno formulário de teste, para não enviar e-mails a um cliente ou colega de verdade enquanto aprende.</p>
+
+<h2>Antes de começar</h2>
+<p>Você precisa ter acesso de edição ao formulário e permissão para instalar o Answerfinch. Se você usa o Google Workspace no trabalho ou na escola, o administrador pode decidir quais complementos você pode instalar.</p>
+<p>No plano gratuito, você pode executar uma regra por vez em toda a sua Conta do Google, com todos os tipos de condição. Você só precisa do Pro se quiser mais regras em execução ao mesmo tempo.</p>
+<p>Para este exemplo, adicione uma pergunta obrigatória de múltipla escolha chamada <b>Tipo de solicitação</b>, com as opções Vendas e Suporte. Adicione as perguntas <b>Nome</b> e <b>Mensagem</b> se quiser as respostas delas no e-mail. Depois, envie você mesmo uma resposta de exemplo: escolha Vendas, use o nome Sam e a mensagem “Gostaria de um orçamento”. Você vai usá-la para ver a prévia do e-mail.</p>
+<p class="soft">Se você só quer um e-mail sempre que alguém responder, os Formulários Google já fazem isso em Respostas → Mais → Receber notificações por e-mail para novas respostas. Veja a <a href="https://support.google.com/docs/answer/139706?hl=pt-BR">página de ajuda do Google</a>. O Answerfinch serve para quando o e-mail precisa depender da resposta ou incluí-la.</p>
+
+<p class="soft">Prefere assistir? <a href="https://www.youtube.com/watch?v=P5uxcwD7CV0">Assista ao vídeo de 73 segundos no YouTube</a>, com legendas em inglês, coreano, japonês, espanhol e português. Ele usa um exemplo de reembolso. As etapas são as mesmas para vendas.</p>
+
+<h2>1. Crie a regra</h2>
+<p>Abra o Answerfinch pelo menu de complementos do formulário. Se aparecer Conecte este formulário, escolha Começar neste formulário. Para a regra de vendas deste guia, escolha Enviar conforme a resposta ou Nova regra. Se aparecer Criar regra no plano gratuito, escolha essa opção para abrir o editor. Se você já tem uma regra que quer alterar, abra Ações da regra (⋮) nessa regra e escolha Editar regra.</p>
+<p>Se você está configurando sua primeira regra e quer receber as respostas por e-mail, escolha <b>Salvar regra para meu e-mail</b>, se essa opção aparecer. Ela salva a regra sem ativar os alertas. Depois, escolha <b>Prévia e teste</b>, se aparecer, e confira o e-mail antes de escolher <b>Ativar alertas e enviar teste</b>. Veja <a href="email-notifications-with-responses.html#email-me-every-response">como configurar e-mails com as respostas</a>.</p>
+<ul class="ruled">
+  <li><span class="k">Nome da regra</span><span class="v">Alerta de solicitação de vendas</span></li>
+  <li><span class="k">Condição</span><span class="v">Tipo de solicitação, É igual a, Vendas</span></li>
+  <li><span class="k">Destinatário</span><span class="v">Este endereço: seu próprio e-mail enquanto você testa</span></li>
+  <li><span class="k">Regra ativa</span><span class="v">marcada</span></li>
+</ul>
+<p>Em uma pergunta de múltipla escolha, você escolhe o valor entre as opções da própria pergunta. Em uma pergunta de texto, você digita o valor, e ele precisa ser exatamente igual, incluindo letras maiúsculas e espaços. Você não precisa de uma segunda regra para ignorar as respostas de Suporte.</p>
+<p><img alt="O editor de regras do Answerfinch com uma condição, um destinatário fixo e a prévia de um e-mail" src="/help/assets/screenshots/891daf2-rule-editor.png" width="760" height="620"></p>
+<p><em>O editor de regras. Este exemplo usa uma regra de reembolso; as etapas são as mesmas para vendas.</em></p>
+
+<h2>2. Escreva o e-mail</h2>
+<p>Use um assunto curto, como “Nova solicitação de vendas”. Em Mensagem, escreva o que seu colega precisa saber. Para adicionar uma resposta, coloque o cursor onde ela deve entrar, abra Inserir resposta e escolha a pergunta, por exemplo Nome. Faça o mesmo para a pergunta Mensagem. Cada resposta aparece como uma pequena etiqueta com o nome da pergunta.</p>
+<p>O e-mail final poderia ficar assim:</p>
+<blockquote>
+<p>Nova solicitação de vendas</p>
+<p>Nome: Sam</p>
+<p>Mensagem: Gostaria de um orçamento</p>
+</blockquote>
+<p>Você começa com Texto simples. Para uma formatação básica, mude o menu ao lado de Inserir resposta de Texto simples para HTML.</p>
+<p>À direita, a prévia mostra o e-mail montado a partir de uma resposta recente que atende à regra. Escolha Atualizar depois de qualquer alteração. Se as respostas recentes não atenderem à regra, o seletor mostra Última (não atende) e exibe uma resposta que não atende. Se o formulário ainda não tiver respostas, ele mostra Exemplos e usa respostas de exemplo. Se aparecer Selecione uma resposta, escolha uma da lista. A prévia nunca envia nada.</p>
+<p>Quando estiver tudo certo, escolha Salvar e revise o resumo. Se aparecer Salvar e ativar, escolha essa opção para ativar os alertas para novas respostas que atendam à regra, ou escolha Apenas salvar para salvar sem ativar os alertas. Caso contrário, escolha Salvar regra. Nenhuma dessas opções envia um e-mail de teste.</p>
+
+<h2>3. Ative os alertas e envie um teste para você</h2>
+<p>Se esta regra não estiver em execução e aparecer Prévia e teste nela, confira o e-mail de teste e escolha Ativar alertas e enviar teste.</p>
+<p>Nos demais casos, ative a regra somente se ela ainda não estiver em execução. No plano gratuito, se o Answerfinch pedir para executar esta regra no lugar da outra, escolha <b>Trocar regra</b>. Ela passa a ser a única regra em execução, e a regra que estava em execução, neste formulário ou em outro, é desativada.</p>
+<p>Depois, escolha Enviar um teste para mim na regra. O Answerfinch mostra o e-mail que vai enviar, montado a partir da última resposta que atende à regra. Se aparecer Selecione uma resposta, escolha uma antes. O teste vai só para você. Escolha Enviar e-mail de teste para mim, ou Cancelar para fechar sem enviar.</p>
+<p><img class="sidebar-example" alt="A prévia do teste, com o seletor de respostas e o seu próprio endereço como destinatário" src="/help/assets/screenshots/test-preview@2x.png" width="270"></p>
+<p><em>A prévia do teste. O teste sempre vai para o seu próprio endereço.</em></p>
+<p>No histórico de envios, Enviado significa que o Google aceitou o e-mail para envio. Isso não indica se ele chegou à caixa de entrada, então confira sua caixa de entrada também. Os testes contam para o limite diário de envio do Google.</p>
+
+<h2>4. Confira com uma resposta real</h2>
+<p>Por enquanto, mantenha seu próprio endereço na regra. Envie uma nova resposta com Tipo de solicitação definido como Vendas, abra Histórico de envios, escolha Atualizar e procure uma nova entrada para essa resposta. Os testes aparecem como Envio de teste, ou como Teste · respostas de exemplo se o formulário ainda não tinha respostas.</p>
+<p>Uma resposta de Suporte não atende a esta regra, então o Answerfinch não envia nada e pode não adicionar uma entrada ao histórico. Isso é esperado.</p>
+<p>Quando a regra estiver do jeito que você quer, abra Ações da regra (⋮) na regra, escolha Editar regra, troque o endereço pelo do seu colega de vendas e salve de novo.</p>
+<p><img class="sidebar-example" alt="O histórico de envios do Answerfinch com entradas Enviado, Falhou e Desconhecido" src="/help/assets/screenshots/891daf2-send-log.png" width="270" height="800"></p>
+<p><em>O histórico de envios, com entradas de exemplo.</em></p>
+
+<h2>Adicione outro encaminhamento</h2>
+<p>Cada regra tem uma condição e envia um e-mail. Para enviar as solicitações de Suporte para outro lugar, escolha Nova regra e crie uma regra de Suporte. Para enviar um e-mail à pessoa que preencheu o formulário, crie uma regra de confirmação. Se a coleta de e-mails dos Formulários Google estiver desativada, ou se o Answerfinch não conseguir verificá-la, você vai precisar escolher qual pergunta contém o e-mail dessa pessoa antes de salvar.</p>
+<p>No plano gratuito, uma regra é executada por vez. O Pro custa US$&nbsp;4 por mês ou US$&nbsp;29 por ano, impostos incluídos, e executa mais regras nos formulários da sua conta, dentro dos limites do Google e dos limites de armazenamento do Answerfinch.</p>
+
+<h2>Se o e-mail não chegar</h2>
+<p>Confira se você entrou na Conta do Google certa, se os alertas estão ativados no formulário, se a regra está ativa (e selecionada, no plano gratuito) e se a resposta realmente corresponde ao valor da regra. Se a barra lateral disser que os alertas precisam ser reconectados, escolha Reconectar alertas. A reconexão não recupera respostas anteriores, então procure no histórico de envios as entradas que ainda podem ser reenviadas.</p>
+<p>Leia o histórico antes de reenviar qualquer coisa. Desconhecido pode significar que o primeiro e-mail chegou a ser enviado, então reenviar pode fazer com que ele seja enviado duas vezes. Um reenvio usa a resposta e a regra atuais, não uma cópia salva do e-mail original.</p>
+<p>Cada formulário guarda as 200 entradas mais recentes do histórico, e você pode ver ou reenviar entradas dos últimos 30 dias, valendo o limite que for atingido primeiro. O Answerfinch não envia respostas automaticamente se só as identificar mais de 48 horas depois do envio.</p>
+<p>Para pedir ajuda, escreva para <a href="mailto:support@answerfinch.com">support@answerfinch.com</a>. Informe a etapa, a versão do app, o código de erro, se houver, e o horário em UTC. Não envie respostas do formulário, endereços de destinatários nem chaves de licença. Respondemos em até 2 dias úteis.</p>
+  <section class="section" id="related">
+    <h2>Guias relacionados</h2>
+    <ul>
+      <li><a href="/help/faq.html" hreflang="en">Perguntas frequentes (em inglês)</a></li>
+      <li><a href="personalized-confirmation-email.html">E-mails de confirmação personalizados</a></li>
+      <li><a href="/help/conditional-email-recipes.html" hreflang="en">Três receitas com base nas respostas (em inglês)</a></li>
+      <li><a href="/help/email-alert-for-urgent-responses.html" hreflang="en">Receba um e-mail só para respostas urgentes (em inglês)</a></li>
+      <li><a href="/help/email-when-optional-question-answered.html" hreflang="en">Receba um e-mail quando uma pergunta opcional for respondida (em inglês)</a></li>
+      <li><a href="/help/" hreflang="en">Todos os guias (em inglês)</a></li>
+    </ul>
+  </section>
+
+  </main>
+<footer>
+  Answerfinch é um produto da Lazy Labs (Coreia do Sul). Suporte: <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> · <a href="/support.html" hreflang="en">Página de suporte (em inglês)</a> · <a href="/changelog/" hreflang="en">Histórico de versões (em inglês)</a> · <a href="/privacy.html#data-permissions" hreflang="en">Dados e permissões (em inglês)</a> · <a href="/privacy.html" hreflang="en">Privacidade (em inglês)</a> · <a href="/terms.html" hreflang="en">Termos (em inglês)</a><br>
+  Formulários Google é uma marca da Google LLC.
+  <!-- business-info:start -->
+  <section class="business-info" id="business-info" aria-labelledby="business-info-title">
+    <h2 id="business-info-title">Informações da empresa</h2>
+    <dl>
+      <div><dt>Nome comercial</dt><dd><span lang="ko">레이지 랩스(Lazy Labs)</span></dd></div>
+      <div><dt>Representante</dt><dd><span lang="ko">임승혁</span></dd></div>
+      <div><dt>Endereço comercial e para reclamações</dt><dd><span lang="ko">경기도 부천시 소사구 소삼로10번길 6</span></dd></div>
+      <div><dt>Telefone</dt><dd><a href="tel:+8250219452027">0502-1945-2027</a></dd></div>
+      <div><dt>E-mail</dt><dd><a href="mailto:support@answerfinch.com">support@answerfinch.com</a></dd></div>
+      <div><dt>Número de registro empresarial</dt><dd>289-24-02816</dd></div>
+      <div><dt>Provedor de hospedagem</dt><dd>GitHub, Inc. (GitHub Pages)</dd></div>
+      <div><dt>Registro de vendas a distância na Coreia</dt><dd>Atualmente dispensado</dd></div>
+    </dl>
+    <p><a href="/terms.html" hreflang="en">Termos de Serviço (em inglês)</a></p>
+  </section>
+  <!-- business-info:end -->
+</footer>
+</body>
+</html>

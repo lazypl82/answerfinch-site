@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google フォームから回答者に合わせた確認メールを送る方法 | Answerfinch</title>
+<!-- meta:start -->
+<meta name="description" content="Google フォームの回答のコピー送信で十分な場合と、Answerfinch で回答者に合わせた確認メールを用意する方法を説明します。">
+<link rel="canonical" href="https://answerfinch.com/help/ja/personalized-confirmation-email.html">
+<link rel="alternate" hreflang="en" href="https://answerfinch.com/help/personalized-confirmation-email.html">
+<link rel="alternate" hreflang="es" href="https://answerfinch.com/help/es/personalized-confirmation-email.html">
+<link rel="alternate" hreflang="pt" href="https://answerfinch.com/help/pt/personalized-confirmation-email.html">
+<link rel="alternate" hreflang="ja" href="https://answerfinch.com/help/ja/personalized-confirmation-email.html">
+<link rel="alternate" hreflang="ko" href="https://answerfinch.com/help/ko/personalized-confirmation-email.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Answerfinch by Lazy Labs">
+<meta property="og:title" content="Google フォームから回答者に合わせた確認メールを送る方法 | Answerfinch">
+<meta property="og:description" content="Google フォームの回答のコピー送信で十分な場合と、Answerfinch で回答者に合わせた確認メールを用意する方法を説明します。">
+<meta property="og:url" content="https://answerfinch.com/help/ja/personalized-confirmation-email.html">
+<meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="icon" type="image/svg+xml" href="/assets/answerfinch-mark.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#FFFFFF">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
+<!-- meta:end -->
+<link rel="preload" href="/assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/figtree.css">
+<link rel="stylesheet" href="/assets/guides.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="/"><img src="/assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a>
+  <nav><a href="/help/" hreflang="en" aria-current="page">ガイド</a><a href="/index.html#pricing">料金</a><a href="/install">インストール</a></nav>
+</header>
+<main>
+<p class="kicker">ガイド</p>
+<h1>Google フォームから回答者に合わせた確認メールを送る方法</h1>
+<p class="dek">回答者が自分の回答のコピーを受け取れれば十分なら、Google フォームで送信できます。回答内容を入れた独自のメッセージを送りたい場合や、特定の回答のときだけ送りたい場合は、Answerfinch を使います。</p>
+<p class="soft">最終更新日：2026年12月6日</p>
+
+<h2>まず、Google の回答のコピーで十分か確認する</h2>
+<p>フォームで「設定」を開き、「回答」を開きます。</p>
+<ol>
+<li>「メールアドレスを収集する」で収集方法を選びます。「確認済み」では、回答者の Google アカウントが使われます。「回答者からの入力」では、回答者がアドレスを入力します。</li>
+<li>「回答のコピーを回答者に送信」で「リクエストされた場合」または「常に表示」を選びます。</li>
+</ol>
+<p><img alt="メールアドレスの収集と回答のコピーのオプションがある Google フォームの回答設定" src="/help/assets/screenshots/forms-settings-email-receipts.png"></p>
+<p><em>Google フォームでこれらの設定がある場所。画像のフォームでは、どちらのオプションもオフになっています。</em></p>
+<p>回答のコピーだけで十分なら、ここで終わりです。この設定については、Google の<a href="https://support.google.com/docs/answer/139706?hl=ja">ヘルプページ</a>で説明されています。Google の回答のコピーと Answerfinch の確認メールを両方オンにすると、回答者に 2 通のメールが届くことがあるため、どちらを使うか決めてください。</p>
+
+<h2>例：申し込みの確認メール</h2>
+<p>この例では、申し込みを受け付けたことを伝える短いメッセージを一人ひとりに送ります。参加枠の承認、支払いの受け付け、予約の確定は行いません。</p>
+<p>小さなテスト用フォームか、実際のフォームのコピーを使い、次の質問と設定にします。</p>
+<ul class="ruled">
+  <li><span class="k">お名前</span><span class="v">記述式（短文）、必須</span></li>
+  <li><span class="k">参加セッション</span><span class="v">ラジオボタンまたはプルダウン</span></li>
+  <li><span class="k">メールアドレスの収集</span><span class="v">フォームに合う場合は「確認済み」</span></li>
+</ul>
+<p>自分でサンプルの回答を 1 件送信します。たとえば、お名前は「佐藤」、参加セッションは「金曜ワークショップ」とします。この回答をメールのプレビューに使います。</p>
+
+<p class="soft">動画で確認したい方は、<a href="https://www.youtube.com/watch?v=ZiajdcGkUcY">YouTube の 66 秒の動画</a>をご覧ください。英語、韓国語、日本語、スペイン語、ポルトガル語の字幕があります。</p>
+
+<h2>1. 送信するタイミングを選ぶ</h2>
+<p>フォームのアドオンメニューから Answerfinch を開きます。初めて開くときは「このフォームを接続」が表示されることがあります。その場合は「このフォームで始める」を選びます。次に「回答に合う担当者に送る」を選びます。このフォームにすでにルールがある場合は「新しいルール」を選びます。「無料でルールを作成」が表示されたら、それを選んで編集画面を開きます。「ルール名」に「申し込み確認」と入力します。既存のルールを変更する場合は、代わりにそのルールの「ルールの操作」（⋮）を開いて「ルールを編集」を選びます。</p>
+<p>「条件」で「お名前」を選び、次に「回答がある」を選びます。「お名前」は必須なので、送信が完了したすべての回答が条件に一致します。特定の種類の申し込みだけにメールを送る場合は、代わりにその質問で「一致する」を選び、値を指定します。1 件のルールに設定できる条件は 1 つです。</p>
+
+<h2>2. 送信先を選ぶ</h2>
+<p>「宛先」で「回答者」を選び、次に「Google フォームで収集したメール」を選びます。フォーム内の質問でメールアドレスを尋ねている場合は、代わりに同じ一覧からその質問を選びます。メールアドレスの収集がオフになっている場合や、Answerfinch がその設定を確認できない場合は、保存する前に質問を選ぶ必要があります。</p>
+<p><img alt="確認メールのルール：名前の質問に回答があれば、回答者にメールを送る" src="/help/assets/screenshots/confirmation-rule@2x.png" width="760" height="620"></p>
+<p><em>編集画面に表示した確認メールのルール。</em></p>
+<p>Answerfinch は、回答に含まれる 1 件のアドレスに送信します。記述式の質問には誰でも他人のアドレスを入力できるため、そのアドレスを本人確認の証拠として扱わないでください。また、最初は自分のアドレスでテストしてください。</p>
+
+<h2>3. メッセージを書く</h2>
+<p>「お申し込みを受け付けました」のような、わかりやすい件名にします。「本文」に短いメッセージを書きます。回答を入れるには、入れたい位置にカーソルを置き、「回答を挿入」を開いて質問を選びます。完成したメールは、たとえば次のようになります。</p>
+<blockquote>
+<p>佐藤 様</p>
+<p>金曜ワークショップへのお申し込みを受け付けました。</p>
+<p>このメールは控えとして保管してください。ほかに必要なことがある場合は、別途ご連絡します。</p>
+</blockquote>
+<p>フォームで裏付けられることだけを書いてください。フォーム以外の方法で確認が取れていない限り、承認、支払い、席の確保を約束しないでください。</p>
+<p><img alt="名前とセッションの回答が入った確認メッセージと、そのプレビュー" src="/help/assets/screenshots/confirmation-template@2x.png" width="760" height="620"></p>
+<p><em>メッセージとプレビュー。</em></p>
+<p>右側のプレビューには、条件に合う最近の回答をもとにしたメールが表示されます。最近の回答に条件に合うものがない場合は、回答の選択欄に「最新（条件外）」と表示され、条件に合わない回答が表示されます。フォームにまだ回答がない場合は「回答例」と表示され、回答例が使われます。「回答を選ぶ」と表示されたら、一覧から回答を選びます。何かを変更したら「更新」を選びます。プレビューでメールが送信されることはありません。内容に問題がなければ「保存」を選び、概要を確認して「ルールを保存」を選びます。</p>
+
+<h2>4. 通知をオンにして自分にテストを送る</h2>
+<p>このルールが実行されておらず、ルールに「プレビューとテスト」が表示されている場合は、テストメールを確認して「通知をオンにしてテスト送信」を選びます。</p>
+<p>それ以外の場合は、ルールがまだ実行されていないときだけオンにします。無料プランで、代わりにこのルールを実行するか Answerfinch に確認されたら、「<b>切り替える</b>」を選びます。このルールが実行される唯一のルールになり、それまで実行されていたルールは、このフォームのものでも別のフォームのものでもオフになります。</p>
+<p>次に、ルールの「自分にテストを送る」を選びます。条件に合う最新の回答をもとにしたメールが表示され、一覧から別の回答を選ぶこともできます。「回答を選ぶ」と表示されたら、先に回答を選びます。実際のルールは回答者にメールを送りますが、テストは自分にだけ届きます。「自分にテストメールを送信」または「キャンセル」を選びます。</p>
+<p><img class="sidebar-example" width="270" alt="別の回答を選んだテストのプレビュー" src="/help/assets/screenshots/test-response-selected@2x.png"></p>
+<p><em>別の回答を選んだ状態のテストのプレビュー。</em></p>
+<p>「送信履歴」の「送信受付済み」は、Google がメールの送信を受け付けたことを示します。受信トレイに届いたかどうかまではわかりません。しっかり確認するには、自分のメールアドレスで新しい回答を送信し、確認メールが想定どおりに届くか確かめてください。</p>
+
+<h2>無料プランと Pro</h2>
+<p>確認メールのルール 1 件は無料プランで使えます。無料プランでは、Google アカウント全体で同時に 1 件のルールを実行できます。チームのメンバーにもメールを送りたい場合は、2 件目のルールが必要です。Pro は月額 US$4 または年額 US$29（税込）で、アカウント内のフォーム全体でより多くのルールを実行できます。別途の試用期間はありません。</p>
+
+<h2>確認メールが届かない場合</h2>
+<p>ルールが有効か、通知がオンか、条件に一致しているか、回答に有効なアドレスが 1 件あるか、Google の 1 日の送信上限に達していないかを確認してください。テストと再送信もこの上限に含まれます。</p>
+<p>「送信履歴」の「失敗」または「不明」の記録に「再送信」（「不明」の場合は「それでも再送信」）が表示されている場合は、それを選んでプレビューを確認し、「現在のルールで再送信」を選びます。「不明」は、最初のメールが実際には送信されていた可能性があることを示します。そのため、再送信すると 2 通届くことがあります。再送信では、元のメールを保存したコピーではなく、現在のルールと回答が使われます。</p>
+<p>送信履歴は各フォームで最新 200 件まで保存され、表示や再送信ができるのは過去 30 日以内の記録です。どちらか先に達した上限が適用されます。回答の送信から 48 時間を超えてから Answerfinch がその回答を検知した場合、自動では送信されません。</p>
+<p>お困りの場合は、どの手順か、アプリのバージョン、エラーコード（表示された場合）、UTC での時刻を添えて <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> までメールでご連絡ください。回答、アドレス、メッセージの本文、ライセンスキーは送らないでください。2営業日以内に返信します。</p>
+  <section class="section" id="related">
+    <h2>関連ガイド</h2>
+    <ul>
+      <li><a href="conditional-email-notifications.html">回答に応じた通知を設定する</a></li>
+      <li><a href="/help/conference-signup-confirmation.html" hreflang="en">カンファレンスの申し込み確認メール（英語）</a></li>
+      <li><a href="/help/faq.html" hreflang="en">よくある質問（英語）</a></li>
+      <li><a href="/help/follow-up-email-when-requested.html" hreflang="en">希望した人にだけフォローアップする（英語）</a></li>
+      <li><a href="/help/" hreflang="en">すべてのガイド（英語）</a></li>
+    </ul>
+  </section>
+
+  </main>
+<footer>
+  Answerfinch は Lazy Labs（韓国）が提供しています。サポート：<a href="mailto:support@answerfinch.com">support@answerfinch.com</a> · <a href="/support.html" hreflang="en">サポート</a> · <a href="/changelog/" hreflang="en">変更履歴（英語）</a> · <a href="/privacy.html#data-permissions" hreflang="en">データと権限（英語）</a> · <a href="/privacy.html" hreflang="en">プライバシーポリシー</a> · <a href="/terms.html" hreflang="en">利用規約</a><br>
+  Google フォームは Google LLC の商標です。
+  <!-- business-info:start -->
+  <section class="business-info" id="business-info" aria-labelledby="business-info-title">
+    <h2 id="business-info-title">事業者情報</h2>
+    <dl>
+      <div><dt>商号</dt><dd><span lang="ko">레이지 랩스(Lazy Labs)</span></dd></div>
+      <div><dt>代表者</dt><dd><span lang="ko">임승혁</span></dd></div>
+      <div><dt>事業所・苦情受付の住所</dt><dd><span lang="ko">경기도 부천시 소사구 소삼로10번길 6</span></dd></div>
+      <div><dt>電話</dt><dd><a href="tel:+8250219452027">0502-1945-2027</a></dd></div>
+      <div><dt>メール</dt><dd><a href="mailto:support@answerfinch.com">support@answerfinch.com</a></dd></div>
+      <div><dt>韓国の事業者登録番号</dt><dd>289-24-02816</dd></div>
+      <div><dt>ホスティング事業者</dt><dd>GitHub, Inc. (GitHub Pages)</dd></div>
+      <div><dt>韓国の通信販売業届出</dt><dd>現在は届出免除</dd></div>
+    </dl>
+    <p><a href="/terms.html" hreflang="en">利用規約（英語）</a></p>
+    <p><a href="/ja/tokushoho.html" hreflang="ja">特定商取引法に基づく表記</a></p>
+  </section>
+  <!-- business-info:end -->
+</footer>
+</body>
+</html>

@@ -53,7 +53,7 @@
 
 <h2>1. Create the rule</h2>
 <p>Open Answerfinch from your form's add-on menu. If you see Connect this form, choose Start in this form. For the sales rule in this guide, choose Route emails by answer or New rule. If you see Create rule on Free, choose it to open the editor. If you already have a rule you want to change, open Rule actions (⋮) on that rule and choose Edit rule.</p>
-<p>If you're setting up your first rule and want the answers emailed to you, choose <b>Send to my email</b> if you see it. After saving, choose <b>Preview and test</b> and check the email before you choose <b>Turn on alerts and send test</b>. See <a href="email-notifications-with-responses.html#email-me-every-response">how to set up emails with the answers</a>.</p>
+<p>If you're setting up your first rule and want the answers emailed to you, choose <b>Save a rule for my email</b> if you see it. It saves the rule without turning on alerts. Then choose <b>Preview and test</b> if you see it, and check the email before you choose <b>Turn on alerts and send test</b>. See <a href="email-notifications-with-responses.html#email-me-every-response">how to set up emails with the answers</a>.</p>
 <ul class="ruled">
   <li><span class="k">Rule name</span><span class="v">Sales inquiry alert</span></li>
   <li><span class="k">Condition</span><span class="v">Inquiry type, Is equal to, Sales</span></li>
@@ -74,12 +74,12 @@
 </blockquote>
 <p>You start with Plain text. For basic formatting, change the menu beside Insert answer from Plain text to HTML.</p>
 <p>On the right, the preview shows the email built from a recent matching response. Choose Refresh after you change anything. If recent responses don't match, the picker says Latest (no match) and shows one that doesn't. If the form has no responses yet, it says Examples and uses example answers. If it asks you to Select a response, pick one from the list. The preview never sends anything.</p>
-<p>When it looks right, choose Save, check the summary, and choose Save rule. Saving a rule doesn't turn on alerts for the form. That's the next step.</p>
+<p>When it looks right, choose Save and review the summary. If you see Save and start, choose it to turn on alerts for new matching responses, or choose Save only to save without turning alerts on. Otherwise, choose Save rule. None of these options sends a test email.</p>
 
 <h2>3. Turn on alerts and send yourself a test</h2>
-<p>If you see Preview and test on the rule, choose it to check the test email. Confirm with Turn on alerts and send test.</p>
-<p>If you don't see it, turn on the switch beside the rule. On Free, if Answerfinch asks to run this rule instead, choose <b>Switch rule</b>. This becomes the one rule that runs, and the rule that was running turns off, on this form or another one.</p>
-<p>If you turned alerts on with the switch, choose Send me a test on the rule. Answerfinch shows the email it will send, built from the latest matching response. If it asks you to Select a response, pick one first. The test goes only to you. Choose Send test to myself, or Cancel to close without sending.</p>
+<p>If this rule isn’t running and you see Preview and test on the rule, review the test email and choose Turn on alerts and send test.</p>
+<p>For all other cases, turn the rule on only if it isn’t already running. On Free, if Answerfinch asks to run this rule instead, choose <b>Switch rule</b>. This becomes the one rule that runs, and the rule that was running turns off, on this form or another one.</p>
+<p>Then choose Send me a test on the rule. Answerfinch shows the email it will send, built from the latest matching response. If it asks you to Select a response, pick one first. The test goes only to you. Choose Send test to myself, or Cancel to close without sending.</p>
 <p><img class="sidebar-example" alt="The test preview, with the response picker and your own address as the recipient" src="assets/screenshots/test-preview@2x.png" width="270"></p>
 <p><em>The test preview. The test always goes to your own address.</em></p>
 <p>In the send log, Sent means Google accepted the email for sending. It doesn't tell you whether it reached the inbox, so check your inbox too. Tests count toward Google's daily sending limit.</p>

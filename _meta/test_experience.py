@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 from test_visual_rhythm import HOMES
-from delivery_copy_corrections import CORRECTIONS, DATE
+from delivery_copy_corrections import corrected_pages
 from new_pages import NEW_PAGES, sitemap_url
 
 
@@ -49,9 +49,11 @@ class Experience(unittest.TestCase):
             expected = before(name)
             if name == 'sitemap.xml':
                 # Pages corrected on 2026-12-05 carry that lastmod; nothing else in the sitemap may change.
-                for page in sorted({p for p, _, _ in CORRECTIONS if p.endswith('.html')}):
+                for page, day in sorted(corrected_pages().items()):
+                    if not page.endswith('.html'):
+                        continue
                     url = 'https://answerfinch.com/' + page.removesuffix('index.html')
-                    expected = re.sub(r'(<loc>' + re.escape(url) + r'</loc><lastmod>)[^<]+', r'\g<1>' + DATE, expected)
+                    expected = re.sub(r'(<loc>' + re.escape(url) + r'</loc><lastmod>)[^<]+', r'\g<1>' + day, expected)
                 current = Path(name).read_text()
                 # Pages added after the baseline (_meta/new_pages.py) appear once with their lastmod; drop them,
                 # then everything else must still equal the pinned sitemap.

@@ -8,6 +8,7 @@ import unittest
 
 from delivery_copy_corrections import corrected
 from internal_links import LINK_CHANGES
+from new_pages import is_new
 
 
 def approved(path, text):
@@ -50,6 +51,8 @@ class VisualRhythm(unittest.TestCase):
     def test_copy_links_assets_and_anchors_do_not_change(self):
         for path in HOMES + GUIDES:
             with self.subTest(path=path):
+                if is_new(path.as_posix()):
+                    continue  # Registered in _meta/new_pages.py: no baseline text exists to pin.
                 # The 2026-12-05 delivery-copy corrections and internal-link changes are the only approved changes since the baseline.
                 source = approved(path.as_posix(), baseline(path))
                 if path in HOMES:

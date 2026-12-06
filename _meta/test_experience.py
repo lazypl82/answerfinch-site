@@ -6,6 +6,7 @@ from pathlib import Path
 
 from test_visual_rhythm import HOMES
 from delivery_copy_corrections import CORRECTIONS, DATE
+from new_pages import NEW_PAGES, sitemap_url
 
 
 BASE = "9cbd721fd225dd69f11c6d44f9b02a732851397f"
@@ -51,6 +52,16 @@ class Experience(unittest.TestCase):
                 for page in sorted({p for p, _, _ in CORRECTIONS if p.endswith('.html')}):
                     url = 'https://answerfinch.com/' + page.removesuffix('index.html')
                     expected = re.sub(r'(<loc>' + re.escape(url) + r'</loc><lastmod>)[^<]+', r'\g<1>' + DATE, expected)
+                current = Path(name).read_text()
+                # Pages added after the baseline (_meta/new_pages.py) appear once with their lastmod; drop them,
+                # then everything else must still equal the pinned sitemap.
+                for page, day in NEW_PAGES.items():
+                    line = re.compile(r'[ \t]*<url><loc>' + re.escape(sitemap_url(page)) + r'</loc><lastmod>([^<]+)</lastmod>.*?</url>\n')
+                    found = line.findall(current)
+                    self.assertEqual(found, [day], page)
+                    current = line.sub('', current)
+                self.assertEqual(current, expected, name)
+                continue
             self.assertEqual(Path(name).read_text(), expected, name)
 
     def test_changelog_has_one_link_per_record_and_existing_detail(self):

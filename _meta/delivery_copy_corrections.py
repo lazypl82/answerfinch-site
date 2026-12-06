@@ -78,6 +78,8 @@ CORRECTIONS = [
 # Later approved corrections, each with its own date: (YYYY-MM-DD, path, old, new). Applied after CORRECTIONS,
 # in order. Source documents are named in the comment above each group.
 DATED = [
+    # 2026-12-06 visible date for the EN conditional guide after the AF-AUD-03 step change (Shaula, #41)
+    ('2026-12-06', 'help/conditional-email-notifications.html', '<p class="soft">Last updated: December 5, 2026</p>', '<p class="soft">Last updated: December 6, 2026</p>'),
     # 2026-12-06 AF-AUD-03 save and test steps (business/answerfinch/marketing/2026-12-06-aud03-save-step-corrections.md v3, Acrux PASS)
     ('2026-12-06', 'help/email-notifications-with-responses.html', 'choose <b>Send to my email</b> if you see it when setting up your first rule.', 'choose <b>Save a rule for my email</b> if you see it when setting up your first rule.'),
     ('2026-12-06', 'help/email-notifications-with-responses.html', 'In <b>Rules</b>, choose <b>Send to my email</b> if you see it.', 'In <b>Rules</b>, choose <b>Save a rule for my email</b> if you see it.'),

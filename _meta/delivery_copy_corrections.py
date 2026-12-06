@@ -75,8 +75,25 @@ CORRECTIONS = [
 ]
 
 
+# Later approved corrections, each with its own date: (YYYY-MM-DD, path, old, new). Applied after CORRECTIONS,
+# in order. Source documents are named in the comment above each group.
+DATED = [
+]
+
+
 def corrected(path, text):
     for name, old, new in CORRECTIONS:
         if name == path:
             text = text.replace(old, new)
+    for _, name, old, new in DATED:
+        if name == path:
+            text = text.replace(old, new)
     return text
+
+
+def corrected_pages():
+    """Each corrected page with the date of its latest approved correction (its sitemap lastmod)."""
+    pages = {p: DATE for p, _, _ in CORRECTIONS}
+    for day, p, _, _ in DATED:
+        pages[p] = max(pages.get(p, day), day)
+    return pages

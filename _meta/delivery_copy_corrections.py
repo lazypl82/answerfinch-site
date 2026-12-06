@@ -78,6 +78,19 @@ CORRECTIONS = [
 # Later approved corrections, each with its own date: (YYYY-MM-DD, path, old, new). Applied after CORRECTIONS,
 # in order. Source documents are named in the comment above each group.
 DATED = [
+    # 2026-12-06 language homes link to the same-language guides published in #41 (Adhara, HQ request)
+    ('2026-12-06', 'ja/index.html', '<a class="more" href="/help/conditional-email-notifications.html" hreflang="en">英語のガイドを読む →</a>', '<a class="more" href="/help/ja/conditional-email-notifications.html">ガイドを読む →</a>'),
+    ('2026-12-06', 'ja/index.html', '<a href="/help/conditional-email-notifications.html" hreflang="en">回答に応じてメールを送る（英語）</a>', '<a href="/help/ja/conditional-email-notifications.html">回答に応じてメールを送る</a>'),
+    ('2026-12-06', 'ja/index.html', '<a href="/help/personalized-confirmation-email.html" hreflang="en">確認メール（英語）</a>', '<a href="/help/ja/personalized-confirmation-email.html">確認メール</a>'),
+    ('2026-12-06', 'es/index.html', '<a class="more" href="/help/conditional-email-notifications.html" hreflang="en">Leer la guía (en inglés) →</a>', '<a class="more" href="/help/es/conditional-email-notifications.html">Leer la guía →</a>'),
+    ('2026-12-06', 'es/index.html', '<a href="/help/conditional-email-notifications.html" hreflang="en">Correos según la respuesta (en inglés)</a>', '<a href="/help/es/conditional-email-notifications.html">Correos según la respuesta</a>'),
+    ('2026-12-06', 'es/index.html', '<a href="/help/personalized-confirmation-email.html" hreflang="en">Correos de confirmación (en inglés)</a>', '<a href="/help/es/personalized-confirmation-email.html">Correos de confirmación</a>'),
+    ('2026-12-06', 'pt/index.html', '<a class="more" href="/help/conditional-email-notifications.html" hreflang="en">Ler o guia (em inglês) →</a>', '<a class="more" href="/help/pt/conditional-email-notifications.html">Ler o guia →</a>'),
+    ('2026-12-06', 'pt/index.html', '<a href="/help/conditional-email-notifications.html" hreflang="en">E-mails conforme a resposta (em inglês)</a>', '<a href="/help/pt/conditional-email-notifications.html">E-mails conforme a resposta</a>'),
+    ('2026-12-06', 'pt/index.html', '<a href="/help/personalized-confirmation-email.html" hreflang="en">E-mails de confirmação (em inglês)</a>', '<a href="/help/pt/personalized-confirmation-email.html">E-mails de confirmação</a>'),
+    ('2026-12-06', 'ko/index.html', '<a class="more" href="/help/conditional-email-notifications.html" hreflang="en">영어 가이드 읽기 →</a>', '<a class="more" href="/help/ko/conditional-email-notifications.html">가이드 읽기 →</a>'),
+    ('2026-12-06', 'ko/index.html', '<a href="/help/conditional-email-notifications.html" hreflang="en">답에 따라 메일 보내기(영어)</a>', '<a href="/help/ko/conditional-email-notifications.html">답에 따라 메일 보내기</a>'),
+    ('2026-12-06', 'ko/index.html', '<a href="/help/personalized-confirmation-email.html" hreflang="en">확인 메일(영어)</a>', '<a href="/help/ko/personalized-confirmation-email.html">확인 메일</a>'),
     # 2026-12-06 visible date for the EN conditional guide after the AF-AUD-03 step change (Shaula, #41)
     ('2026-12-06', 'help/conditional-email-notifications.html', '<p class="soft">Last updated: December 5, 2026</p>', '<p class="soft">Last updated: December 6, 2026</p>'),
     # 2026-12-06 AF-AUD-03 save and test steps (business/answerfinch/marketing/2026-12-06-aud03-save-step-corrections.md v3, Acrux PASS)

@@ -124,6 +124,9 @@ DATED = [
     ('2026-12-06', 'es/index.html', '        <li><a href="/help/es/personalized-confirmation-email.html">Correos de confirmación</a></li>\n', '        <li><a href="/help/es/personalized-confirmation-email.html">Correos de confirmación</a></li>\n        <li><a href="/help/es/email-notifications-multiple-people.html">Enviar a varias personas</a></li>\n'),
     ('2026-12-06', 'pt/index.html', '        <li><a href="/help/pt/personalized-confirmation-email.html">E-mails de confirmação</a></li>\n', '        <li><a href="/help/pt/personalized-confirmation-email.html">E-mails de confirmação</a></li>\n        <li><a href="/help/pt/email-notifications-multiple-people.html">Enviar para várias pessoas</a></li>\n'),
     ('2026-12-06', 'ko/index.html', '        <li><a href="/help/ko/personalized-confirmation-email.html">확인 메일</a></li>\n', '        <li><a href="/help/ko/personalized-confirmation-email.html">확인 메일</a></li>\n        <li><a href="/help/ko/email-notifications-multiple-people.html">여러 사람에게 보내기</a></li>\n'),
+    # 2026-12-06 ES·PT button label 'Create rule on Free' matched to the v10.13 app locale (Shaula, backlog P2)
+    ('2026-12-06', 'help/es/email-notifications-with-responses.html', '<b>Crear regla en Free</b>', '<b>Crear regla en el plan gratuito</b>'),
+    ('2026-12-06', 'help/pt/email-notifications-with-responses.html', '<b>Criar regra no Free</b>', '<b>Criar regra no plano gratuito</b>'),
 ]
 
 

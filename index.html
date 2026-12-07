@@ -98,9 +98,10 @@
       <script>(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const stages=[...document.querySelectorAll('.stage[data-scene]')];if(!stages.length)return;let busy=false;const queue=[];
 for(const st of stages){st.sc=st.querySelector('.pf-scene,.af-scene');st.sc.classList.remove('run');st.plays=0;st.ready=false;st.left=true;st.playing=false}
 const ready=st=>{st.sc.classList.remove('run');void st.sc.offsetWidth;st.sc.classList.add('run','hold');st.ready=true;st.left=false};
-const play=st=>{if(!st.ready)ready(st);busy=true;st.playing=true;st.plays++;st.sc.classList.remove('hold');setTimeout(()=>{st.playing=false;st.ready=false;busy=false;const n=queue.shift();if(n)play(n)},st.dataset.length*1000+300)};
-const io=new IntersectionObserver(es=>{for(const e of es){const st=e.target,r=e.intersectionRatio;
-if(r===0){st.left=true;const i=queue.indexOf(st);if(i>=0)queue.splice(i,1);continue}
+const play=st=>{if(!st.ready)ready(st);busy=true;st.playing=true;st.plays++;st.sc.classList.remove('hold');setTimeout(()=>{st.playing=false;st.ready=false;busy=false;let n;while((n=queue.shift())&&n.ratio<.45);if(n)play(n)},st.dataset.length*1000+300)};
+const io=new IntersectionObserver(es=>{for(const e of es){const st=e.target,r=e.intersectionRatio,i=queue.indexOf(st);
+st.ratio=r;if(r<.45&&i>=0)queue.splice(i,1);   // a queued scene that scrolls below 45% leaves the queue (Acrux 12/07)
+if(r===0){st.left=true;continue}
 if(st.playing||st.plays>=2||(!st.ready&&!st.left))continue;
 if(!st.ready&&!busy)ready(st);   // prepare the first frame only when nothing else is playing; a waiting scene keeps its finished picture
 if(r>=.45&&!queue.includes(st))busy?queue.push(st):play(st)}},{threshold:[0,.01,.45]});

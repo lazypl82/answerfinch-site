@@ -14,9 +14,10 @@
  @keyframes lazy-dot{0%{transform:translateX(150px);opacity:0}8%{opacity:1}75%{transform:translateX(-4px)}85%{transform:translateX(2px) scale(1.12,.88)}94%{transform:translateX(0) scale(.97,1.03)}100%{transform:none;opacity:1}}}
 /* Compare section (EN home, 12/07 founder review): heading and sub stacked, table at full width with even columns,
    header row and the Answerfinch column distinguishable in both themes. Copy unchanged. */
-section[aria-labelledby="compare-title"] .section-head{display:block}
-section[aria-labelledby="compare-title"] .section-head h2{max-width:24ch}
-section[aria-labelledby="compare-title"] .section-head .sub{margin-top:var(--s1)}
+/* every section head on the EN home: heading with its sub directly under it (no far-right sub) */
+main .section-head{display:block}
+main .section-head h2{max-width:26ch}
+main .section-head .sub{margin-top:var(--s1)}
 section[aria-labelledby="compare-title"] .wrap.narrow>.table-wrap{grid-column:1/-1}
 section[aria-labelledby="compare-title"] .compare{table-layout:fixed}
 section[aria-labelledby="compare-title"] .compare thead th{background:color-mix(in srgb,var(--ink) 5%,var(--paper));font-weight:600;color:var(--ink)}

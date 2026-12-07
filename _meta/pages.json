@@ -255,6 +255,24 @@
       "lastmod": "2026-12-05"
     },
     {
+      "file": "help/fix/namedvalues-undefined.html",
+      "path": "/help/fix/namedvalues-undefined.html",
+      "type": "article",
+      "priority": "0.7",
+      "title": "Why e or e.namedValues is missing in a Google Forms email script | Answerfinch",
+      "description": "You wrote a script to email each Google Forms response, and it stops when it reads `e.namedValues`. Two different things can cause this, and the error message tells you which one to check first.",
+      "lastmod": "2026-12-07"
+    },
+    {
+      "file": "help/fix/works-on-run-not-on-submit.html",
+      "path": "/help/fix/works-on-run-not-on-submit.html",
+      "type": "article",
+      "priority": "0.7",
+      "title": "Your Google Forms email script works when you click Run, but not when someone submits the form | Answerfinch",
+      "description": "The script sends an email when you press Run, so the code looks fine. But real submissions send nothing, or the trigger works for a while and then stops. Here's what to check first, in order.",
+      "lastmod": "2026-12-07"
+    },
+    {
       "file": "help/email-notifications-multiple-people.html",
       "path": "/help/email-notifications-multiple-people.html",
       "type": "article",

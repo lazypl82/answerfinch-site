@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Google Forms email script works when you click Run, but not when someone submits the form | Answerfinch</title>
+<!-- meta:start -->
+<meta name="description" content="The script sends an email when you press Run, so the code looks fine. But real submissions send nothing, or the trigger works for a while and then stops. Here&#x27;s what to check first, in order.">
+<link rel="canonical" href="https://answerfinch.com/help/fix/works-on-run-not-on-submit.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Answerfinch by Lazy Labs">
+<meta property="og:title" content="Your Google Forms email script works when you click Run, but not when someone submits the form | Answerfinch">
+<meta property="og:description" content="The script sends an email when you press Run, so the code looks fine. But real submissions send nothing, or the trigger works for a while and then stops. Here&#x27;s what to check first, in order.">
+<meta property="og:url" content="https://answerfinch.com/help/fix/works-on-run-not-on-submit.html">
+<meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="icon" type="image/svg+xml" href="/assets/answerfinch-mark.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#FFFFFF">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
+<!-- meta:end -->
+<link rel="preload" href="../../assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="/assets/figtree.css">
+<link rel="stylesheet" href="/assets/guides.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="../../"><img src="../../assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a>
+  <nav><a href="../" aria-current="page">Guides</a><a href="../../index.html#pricing">Pricing</a><a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=fix-works-on-run-not-on-submit">Install</a></nav>
+</header>
+<main>
+<p class="kicker">Guide</p>
+<h1>Your Google Forms email script works when you click Run, but not when someone submits the form</h1>
+<p class="dek">The script sends an email when you press Run, so the code looks fine. But real submissions send nothing, or the trigger works for a while and then stops. Here's what to check first, in order.</p>
+<blockquote class="original-question"><p>Original question: <a href="https://stackoverflow.com/questions/28701382">Stack Overflow #28701382</a> (about 35,000 views, no accepted answer as of December 2026). The most upvoted <a href="https://stackoverflow.com/a/43130269">answer</a> says deleting and recreating the trigger fixed it for that person; whether it fixed the original poster's problem isn't known. These checks help you find the cause before you rebuild anything.</p></blockquote>
+<p class="soft">Last updated: December 7, 2026</p>
+
+<h2>1. Did this submission run the script?</h2>
+<p>Submit a test response through the form, then open <b>Executions</b> in the Apps Script editor. If nothing is recorded for that submission, check, in this order: that you're in the right project, that the trigger's event source is the right form or sheet, that the event is <b>On form submit</b>, that the function name matches, and which account created the trigger. A trigger created by someone else may not appear in your own trigger list, so ask them before you create a new one. If a run is recorded with an error, read that error first.</p>
+<h2>2. Read the new response from the event, not from the "active" sheet</h2>
+<p>Code written for Run often starts with <code>getActiveSheet()</code>. In a submit trigger, read the new response from the event instead. With a spreadsheet trigger, <code>e.range.getSheet()</code> and <code>e.range.getRow()</code> point at the new row. With a form trigger, <code>e.response</code> is the new response. If you need to open a specific sheet from code, use an explicit reference such as <code>SpreadsheetApp.openById('…').getSheetByName('Form Responses 1')</code>.</p>
+<h2>3. Handle only the new response</h2>
+<p>Some scripts copied from older tutorials loop over every row and mark rows as sent. If a script like that misbehaves on submit, rewrite it to handle only the response in the event.</p>
+<h2>4. Check duplicate triggers and repeat processing</h2>
+<p>If people get the same email twice, first check whether two triggers call the same function. Developers have also reported extra submit events for a single submission (<a href="https://stackoverflow.com/questions/54834837">example</a>); that's an observation, not documented behaviour. To avoid sending twice, keep a record of what you've sent, keyed by a stable response ID (for a form trigger, <code>e.response.getId()</code>). Note that <code>e.triggerUid</code> identifies the trigger, not the response. Don't drop events just because an answer looks empty: edited responses can show blank values too.</p>
+<h2>5. The daily recipient limit</h2>
+<p>Apps Script email counts against a daily recipient limit for the account the trigger runs as. Personal Google accounts have a lower limit than Google Workspace accounts; Google lists the current numbers on its <a href="https://developers.google.com/apps-script/guides/services/quotas">quotas page</a>. <code>MailApp.getRemainingDailyQuota()</code> returns the remaining recipient count for the account running this execution.</p>
+<h2>6. The trigger's owner lost access</h2>
+<p>Installable triggers run as the account that created them. If that person lost access to the form or sheet, the trigger can stop working. Confirm who owns it, then recreate it from the account that should own it.</p>
+<blockquote><p>If you'd rather not maintain a script, <a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=fix-works-on-run-not-on-submit">Answerfinch</a> is a Google Forms™ add-on that sends an email when an answer matches your rule. It keeps a Send log and, when available, shows recipients left under Google's daily limit. Free covers one running rule per Google account.</p></blockquote>
+
+  <section class="section" id="related">
+    <h2>Related guides</h2>
+    <ul>
+      <li><a href="namedvalues-undefined.html">Why <code>e</code> or <code>e.namedValues</code> is missing in a Google Forms email script</a></li>
+      <li><a href="../apps-script-email-by-form-answer.html">Send email based on a Google Forms answer with Apps Script</a></li>
+      <li><a href="../email-notifications-not-working.html">Google Forms email notifications not working? What to check</a></li>
+      <li><a href="../">All guides</a></li>
+    </ul>
+  </section>
+
+  </main>
+<footer>
+  Answerfinch is made by Lazy Labs, Republic of Korea. Support: <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> · <a href="../../support.html">Support</a> · <a href="/changelog/">Changelog</a> · <a href="/privacy.html#data-permissions">Data &amp; permissions</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../terms.html">Terms</a><br>
+  Google Forms is a trademark of Google LLC.
+  <!-- business-info:start -->
+  <section class="business-info" id="business-info" aria-labelledby="business-info-title">
+    <h2 id="business-info-title">Business information</h2>
+    <dl>
+      <div><dt>Business name</dt><dd><span lang="ko">레이지 랩스(Lazy Labs)</span></dd></div>
+      <div><dt>Representative</dt><dd><span lang="ko">임승혁</span></dd></div>
+      <div><dt>Business and complaints address</dt><dd><span lang="ko">경기도 부천시 소사구 소삼로10번길 6</span></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+8250219452027">0502-1945-2027</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:support@answerfinch.com">support@answerfinch.com</a></dd></div>
+      <div><dt>Business registration no.</dt><dd>289-24-02816</dd></div>
+      <div><dt>Web hosting</dt><dd>GitHub, Inc. (GitHub Pages)</dd></div>
+      <div><dt>Korean mail-order business registration</dt><dd>Currently exempt</dd></div>
+    </dl>
+    <p><a href="/terms.html" hreflang="en">Terms of Service</a></p>
+  </section>
+  <!-- business-info:end -->
+</footer>
+</body>
+</html>

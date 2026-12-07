@@ -21,6 +21,8 @@ NEW_PAGES = {
     'help/pt/personalized-confirmation-email.html': '2026-12-06',
     'help/ja/personalized-confirmation-email.html': '2026-12-06',
     'help/ko/personalized-confirmation-email.html': '2026-12-06',
+    'help/fix/namedvalues-undefined.html': '2026-12-07',
+    'help/fix/works-on-run-not-on-submit.html': '2026-12-07',
 }
 
 

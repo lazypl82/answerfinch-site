@@ -181,3 +181,25 @@ footer .business-info p{margin-top:var(--s1)}
   .hx-head,.hx-subj,.hx-rows,.hx-rule,.hx-more{padding-inline:var(--s2)}
   .hx-text{padding-inline:var(--s2)}
 }
+
+/* 2026-12-07 night scene (principles v7; Answerfinch's own version of the hub's direction D).
+   Answerfinch: ink night, the response → rule → email card is the one lit object, and the fold sits at the top-right
+   like the corner of a letter. CSS only. Copy, links, ids and order unchanged. */
+@property --af-f{syntax:'<length>';inherits:true;initial-value:0px}
+.hero.night{--F:clamp(60px,8vh,104px);--af-f:var(--F);position:relative;background:#121316;color:#cfccc5;
+ clip-path:polygon(0 0,calc(100% - var(--af-f)) 0,100% var(--af-f),100% 100%,0 100%);animation:af-fold .9s cubic-bezier(.3,.7,.15,1) .6s both}
+@keyframes af-fold{from{--af-f:0px}to{--af-f:var(--F)}}
+@media (prefers-reduced-motion:reduce){.hero.night{animation:none}}
+.hero.night .flap{position:absolute;top:0;right:0;width:var(--af-f);height:var(--af-f);pointer-events:none;
+ background:linear-gradient(225deg,transparent 0 calc(50% - .75px),#4a4a50 calc(50% - .75px) calc(50% + .75px),#232327 calc(50% + .75px))}
+.hero.night h1{color:#f3f1eb}
+.hero.night .kicker,.hero.night .cta-note,.hero.night .hx-trust li{color:#a8a49a}
+.hero.night .lede{color:#d6d3cc}
+.hero.night a:not(.btn-primary){color:#f3f1eb}
+.hero.night .btn-primary{background:#f3f1eb;color:#16161a}
+.hero.night .btn-primary:hover{background:#fff;color:#16161a}
+.hero.night .hx-trust svg{stroke:#a8a49a;fill:none}
+.hero.night .hx-demo svg{fill:#f3f1eb}
+.hero.night .experience-sample-caption{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero.night :focus-visible{outline-color:#f3f1eb}
+.hero.night .hx-card{color:#202124}

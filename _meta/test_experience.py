@@ -34,7 +34,8 @@ class Experience(unittest.TestCase):
                     scene = re.search(r'<figure class="hx-scene">.*?</figure>', text, re.S)[0]
                     self.assertRegex(scene, r'<div class="af-scene run" role="img" aria-label="[^"]*\(sample data\)\.?"')
                     self.assertNotRegex(scene, r'<(?:a|button|form|input)\b')
-                    self.assertIn('Product screens show sample data.', text)
+                    footer = re.search(r'<footer>.*?</footer>', text, re.S)[0]
+                    self.assertIn('Product screens show sample data.', footer)
                     continue
                 sample = re.search(r'<figure class="hx-card experience-sample".*?</figure>', text, re.S)[0]
                 self.assertIn(f'id="sample-preview-caption">{expected[str(path)]}</figcaption>', sample)

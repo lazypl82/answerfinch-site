@@ -28,6 +28,14 @@ class Experience(unittest.TestCase):
         for path in HOMES:
             with self.subTest(path=path):
                 text = path.read_text()
+                if str(path) == "index.html":
+                    # 2026-12-07 (founder + HQ + Acrux): the EN first screen shows a live product scene with no visible sample label.
+                    # Sample data is still disclosed: in the scene's accessible description and in a footer line.
+                    scene = re.search(r'<figure class="hx-scene">.*?</figure>', text, re.S)[0]
+                    self.assertRegex(scene, r'<div class="af-scene run" role="img" aria-label="[^"]*\(sample data\)\.?"')
+                    self.assertNotRegex(scene, r'<(?:a|button|form|input)\b')
+                    self.assertIn('Product screens show sample data.', text)
+                    continue
                 sample = re.search(r'<figure class="hx-card experience-sample".*?</figure>', text, re.S)[0]
                 self.assertIn(f'id="sample-preview-caption">{expected[str(path)]}</figcaption>', sample)
                 self.assertIn('aria-labelledby="sample-preview-caption"', sample)

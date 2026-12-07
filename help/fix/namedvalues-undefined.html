@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why e or e.namedValues is missing in a Google Forms email script | Answerfinch</title>
+<!-- meta:start -->
+<meta name="description" content="You wrote a script to email each Google Forms response, and it stops when it reads `e.namedValues`. Two different things can cause this, and the error message tells you which one to check first.">
+<link rel="canonical" href="https://answerfinch.com/help/fix/namedvalues-undefined.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Answerfinch by Lazy Labs">
+<meta property="og:title" content="Why e or e.namedValues is missing in a Google Forms email script | Answerfinch">
+<meta property="og:description" content="You wrote a script to email each Google Forms response, and it stops when it reads `e.namedValues`. Two different things can cause this, and the error message tells you which one to check first.">
+<meta property="og:url" content="https://answerfinch.com/help/fix/namedvalues-undefined.html">
+<meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="icon" type="image/svg+xml" href="/assets/answerfinch-mark.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#FFFFFF">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
+<!-- meta:end -->
+<link rel="preload" href="../../assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="/assets/figtree.css">
+<link rel="stylesheet" href="/assets/guides.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="../../"><img src="../../assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a>
+  <nav><a href="../" aria-current="page">Guides</a><a href="../../index.html#pricing">Pricing</a><a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=fix-namedvalues-undefined">Install</a></nav>
+</header>
+<main>
+<p class="kicker">Guide</p>
+<h1>Why <code>e</code> or <code>e.namedValues</code> is missing in a Google Forms email script</h1>
+<p class="dek">You wrote a script to email each Google Forms response, and it stops when it reads <code>e.namedValues</code>. Two different things can cause this, and the error message tells you which one to check first.</p>
+<blockquote class="original-question"><p>Original question: <a href="https://stackoverflow.com/questions/28997714">Stack Overflow #28997714</a> (about 15,000 views, no accepted answer as of December 2026)</p></blockquote>
+<p class="soft">Last updated: December 7, 2026</p>
+
+<h2>First check: is <code>e</code> there at all?</h2>
+<p>If the error says it can't read <code>namedValues</code> of <code>undefined</code>, the function got no event object. That happens when you press <b>Run</b> in the Apps Script editor: nothing was submitted, so there's no event to pass in.</p>
+<p><b>What to do:</b> don't judge a form-submit function by pressing Run. Submit a test response through the form itself, then open <b>Executions</b> in the editor and look at that run.</p>
+<h2>Second check: is the trigger on the form or on the sheet?</h2>
+<p>A form-submit trigger can sit on the <b>form</b> or on the <b>spreadsheet linked to it</b>, and they pass different event objects.</p>
+<ul>
+<li>Spreadsheet trigger: <code>e.values</code>, <code>e.namedValues</code>, <code>e.range</code></li>
+<li>Form trigger: <code>e.response</code> (the submitted response) and <code>e.source</code> (the form). <code>e</code> exists, but there is no <code>e.namedValues</code>.</li>
+</ul>
+<p><b>How to tell which one you have:</b> open <b>Triggers</b> (the clock icon) and look at <b>Event source</b>.</p>
+<p><b>What to do:</b> set up one installable <b>On form submit</b> trigger, on either the form or the linked sheet, and use the matching code below. Don't turn both on at once.</p>
+<p>Replace you@example.com with your own address before saving.</p>
+<p>If the trigger is on the form:</p>
+<pre class="script-example"><code>function onSubmitSendEmail(e) {
+  const answers = e.response.getItemResponses()
+    .map(r =&gt; r.getItem().getTitle() + ': ' + r.getResponse())
+    .join('\n');
+  MailApp.sendEmail('you@example.com', 'New form response', answers);
+}</code></pre>
+<p>If the trigger is on the linked spreadsheet:</p>
+<pre class="script-example"><code>function onSubmitSendEmail(e) {
+  const answers = Object.keys(e.namedValues)
+    .map(q =&gt; q + ': ' + e.namedValues[q].join(', '))
+    .join('\n');
+  MailApp.sendEmail('you@example.com', 'New form response', answers);
+}</code></pre>
+<p><b>Good to know:</b> installable triggers run as the account that created them, and the emails count against that account's daily recipient limit.</p>
+<blockquote><p>If you'd rather not maintain a script, <a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=fix-namedvalues-undefined">Answerfinch</a> is a Google Forms™ add-on that sends an email when an answer matches your rule. You can preview the email using a recent response. Free covers one running rule per Google account.</p></blockquote>
+<p>---</p>
+
+  <section class="section" id="related">
+    <h2>Related guides</h2>
+    <ul>
+      <li><a href="works-on-run-not-on-submit.html">Your Google Forms email script works when you click Run, but not when someone submits the form</a></li>
+      <li><a href="../apps-script-email-by-form-answer.html">Send email based on a Google Forms answer with Apps Script</a></li>
+      <li><a href="../email-notifications-not-working.html">Google Forms email notifications not working? What to check</a></li>
+      <li><a href="../">All guides</a></li>
+    </ul>
+  </section>
+
+  </main>
+<footer>
+  Answerfinch is made by Lazy Labs, Republic of Korea. Support: <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> · <a href="../../support.html">Support</a> · <a href="/changelog/">Changelog</a> · <a href="/privacy.html#data-permissions">Data &amp; permissions</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../terms.html">Terms</a><br>
+  Google Forms is a trademark of Google LLC.
+  <!-- business-info:start -->
+  <section class="business-info" id="business-info" aria-labelledby="business-info-title">
+    <h2 id="business-info-title">Business information</h2>
+    <dl>
+      <div><dt>Business name</dt><dd><span lang="ko">레이지 랩스(Lazy Labs)</span></dd></div>
+      <div><dt>Representative</dt><dd><span lang="ko">임승혁</span></dd></div>
+      <div><dt>Business and complaints address</dt><dd><span lang="ko">경기도 부천시 소사구 소삼로10번길 6</span></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+8250219452027">0502-1945-2027</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:support@answerfinch.com">support@answerfinch.com</a></dd></div>
+      <div><dt>Business registration no.</dt><dd>289-24-02816</dd></div>
+      <div><dt>Web hosting</dt><dd>GitHub, Inc. (GitHub Pages)</dd></div>
+      <div><dt>Korean mail-order business registration</dt><dd>Currently exempt</dd></div>
+    </dl>
+    <p><a href="/terms.html" hreflang="en">Terms of Service</a></p>
+  </section>
+  <!-- business-info:end -->
+</footer>
+</body>
+</html>

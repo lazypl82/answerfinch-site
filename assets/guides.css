@@ -38,3 +38,4 @@ footer{max-width:calc(68ch + 2 * var(--guide-gutter));padding:var(--s4) var(--gu
   .top nav{gap:var(--s1);font-size:14px;text-align:end}
   .section{margin-top:var(--s6);padding-top:var(--s3)}
 }
+h1 code,h2 code,h3 code{font:inherit;padding:0 .12em;background:none}

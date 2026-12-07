@@ -127,6 +127,9 @@ DATED = [
     # 2026-12-06 ES·PT button label 'Create rule on Free' matched to the v10.13 app locale (Shaula, backlog P2)
     ('2026-12-06', 'help/es/email-notifications-with-responses.html', '<b>Crear regla en Free</b>', '<b>Crear regla en el plan gratuito</b>'),
     ('2026-12-06', 'help/pt/email-notifications-with-responses.html', '<b>Criar regra no Free</b>', '<b>Criar regra no plano gratuito</b>'),
+    # 2026-12-07 v10.14 sending-limit label (Shaula copy gate, Acrux PASS on exact ce52a1e labels; merge after the v10.14 public readback)
+    ('2026-12-07', 'help/email-notifications-not-working.html', "Under Sending limits, check Google's remaining recipients and the observation time.", 'Under Sending limits, look for Recipients left under Google’s daily limit. If available, As of shows when the limit was checked.'),
+    ('2026-12-07', 'help/email-notifications-not-working.html', '<p class="soft">Last updated: November 17, 2026</p>', '<p class="soft">Last updated: December 7, 2026</p>'),
 ]
 
 

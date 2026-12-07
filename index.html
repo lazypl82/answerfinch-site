@@ -68,14 +68,14 @@
         <p class="business-info-link"><a href="#business-info">Business information</a></p>
       </div>
 
-      <figure class="hx-scene"><div class="stage" data-scene="af" data-length="7.5"><div class="af-scene run" role="img" aria-label="Sample: a Contact us response with Request type Refund matches the rule Refund requests. The email preview shows Refund request for ORD-1042 to billing@example.test, and the Send log records it as Sent (sample data).">
+      <figure class="hx-scene"><div class="stage" data-scene="af" data-length="4.8"><div class="af-scene run" role="img" aria-label="A Contact us response with Request type Refund matches the rule Refund requests. The email preview shows Refund request for ORD-1042 to billing@example.test, and the Send log records it as Sent (sample data).">
  <div class="af-form" aria-hidden="true">
   <p class="ttl">Contact us</p>
-  <div class="f f-type"><p class="lab">Request type</p><p class="val sel"><span class="v-refund">Refund</span><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></p></div>
-  <div class="f f-order"><p class="lab">Order number</p><p class="val"><i class="ch" style="--d:0.650s">O</i><i class="ch" style="--d:0.690s">R</i><i class="ch" style="--d:0.730s">D</i><i class="ch" style="--d:0.770s">-</i><i class="ch" style="--d:0.810s">1</i><i class="ch" style="--d:0.850s">0</i><i class="ch" style="--d:0.890s">4</i><i class="ch" style="--d:0.930s">2</i></p></div>
-  <div class="f f-name"><p class="lab">Name</p><p class="val"><i class="ch" style="--d:1.090s">A</i><i class="ch" style="--d:1.130s">l</i><i class="ch" style="--d:1.170s">e</i><i class="ch" style="--d:1.210s">x</i><i class="ch" style="--d:1.250s">&nbsp;</i><i class="ch" style="--d:1.290s">M</i><i class="ch" style="--d:1.330s">o</i><i class="ch" style="--d:1.370s">r</i><i class="ch" style="--d:1.410s">g</i><i class="ch" style="--d:1.450s">a</i><i class="ch" style="--d:1.490s">n</i></p></div>
-  <div class="f f-msg"><p class="lab">Message</p><p class="val"><i class="ch" style="--d:1.650s">P</i><i class="ch" style="--d:1.675s">l</i><i class="ch" style="--d:1.700s">e</i><i class="ch" style="--d:1.725s">a</i><i class="ch" style="--d:1.750s">s</i><i class="ch" style="--d:1.775s">e</i><i class="ch" style="--d:1.800s">&nbsp;</i><i class="ch" style="--d:1.825s">r</i><i class="ch" style="--d:1.850s">e</i><i class="ch" style="--d:1.875s">f</i><i class="ch" style="--d:1.900s">u</i><i class="ch" style="--d:1.925s">n</i><i class="ch" style="--d:1.950s">d</i><i class="ch" style="--d:1.975s">&nbsp;</i><i class="ch" style="--d:2.000s">m</i><i class="ch" style="--d:2.025s">y</i><i class="ch" style="--d:2.050s">&nbsp;</i><i class="ch" style="--d:2.075s">d</i><i class="ch" style="--d:2.100s">u</i><i class="ch" style="--d:2.125s">p</i><i class="ch" style="--d:2.150s">l</i><i class="ch" style="--d:2.175s">i</i><i class="ch" style="--d:2.200s">c</i><i class="ch" style="--d:2.225s">a</i><i class="ch" style="--d:2.250s">t</i><i class="ch" style="--d:2.275s">e</i><i class="ch" style="--d:2.300s">&nbsp;</i><i class="ch" style="--d:2.325s">o</i><i class="ch" style="--d:2.350s">r</i><i class="ch" style="--d:2.375s">d</i><i class="ch" style="--d:2.400s">e</i><i class="ch" style="--d:2.425s">r</i><i class="ch" style="--d:2.450s">.</i></p></div>
-  <p class="submit-row"><span class="submit">Submit</span><span class="pointer"><svg viewBox="0 0 16 20"><path d="M1 1l13 9.5-6 .8 3.6 6.9-2.4 1.2-3.6-6.9L1 16z"/></svg></span></p>
+  <div class="f f-type"><p class="lab">Request type</p><p class="val sel"><span>Refund</span><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></p></div>
+  <div class="f"><p class="lab">Order number</p><p class="val"><span>ORD-1042</span></p></div>
+  <div class="f"><p class="lab">Name</p><p class="val"><span>Alex Morgan</span></p></div>
+  <div class="f"><p class="lab">Message</p><p class="val"><span>Please refund my duplicate order.</span></p></div>
+  <p class="submit-row"><span class="submit">Submit</span></p>
  </div>
  <div class="af-side" aria-hidden="true">
   <div class="af-card af-rule"><p class="name">Refund requests</p>
@@ -83,20 +83,28 @@
    <p class="match"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Matches the condition</p></div>
   <div class="af-card pv"><p class="h">Email preview</p>
    <p class="from"><img src="assets/answerfinch-mark.svg" alt=""><span><b>From: Answerfinch</b><br>via your Google account</span></p>
-   <p class="to">To: billing@example.test</p>
-   <p class="subj">Refund request for <span class="tok">ORD-1042</span></p>
-   <p class="b1"><span class="tok">Alex Morgan</span> requests a refund for <span class="tok">ORD-1042</span>.</p>
-   <p class="b2"><span class="tok">Please refund my duplicate order.</span></p>
-   <span class="carrier"><span class="lift"><img src="assets/answerfinch-mark.svg" alt=""><span class="note">Refund request for ORD-1042</span></span></span>
+   <div class="fill"><p class="to">To: billing@example.test</p>
+   <p class="subj">Refund request for ORD-1042</p>
+   <p class="b1">Alex Morgan requests a refund for ORD-1042.</p>
+   <p class="b2">Please refund my duplicate order.</p></div>
   </div>
   <div class="af-card log"><p class="h">Send log</p>
-   <div class="new"><div class="row"><span class="tm">10:44 AM</span><span class="rn">Refund requests</span><span class="sent">Sent</span><span class="rc">billing@example.test</span></div></div>
+   <span class="carrier"><img src="assets/answerfinch-mark.svg" alt=""></span>
+   <div class="row new"><span class="tm">10:44 AM</span><span class="rn">Refund requests</span><span class="sent">Sent</span><span class="rc">billing@example.test</span></div>
    <div class="row"><span class="tm">9:58 AM</span><span class="rn">Support questions</span><span class="sent">Sent</span><span class="rc">help@example.test</span></div>
-   <div class="old"><div class="row"><span class="tm">9:31 AM</span><span class="rn">Quote requests</span><span class="sent">Sent</span><span class="rc">sales@example.test</span></div></div>
   </div>
  </div>
 </div></div>
-      <script>(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const st=document.querySelector('.stage[data-scene]');if(!st)return;const sc=st.querySelector('.af-scene');sc.classList.remove('run');let plays=0,left=true;const play=()=>{plays++;left=false;st.style.transition='opacity .15s';st.style.opacity=0;setTimeout(()=>{sc.classList.remove('run');void sc.offsetWidth;sc.classList.add('run');st.style.opacity=1},160)};new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio<.15){left=true;return}if(e.intersectionRatio>=.45&&left&&plays<2)play()}),{threshold:[0,.15,.45]}).observe(st)})();</script></figure>
+      <script>(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const stages=[...document.querySelectorAll('.stage[data-scene]')];if(!stages.length)return;let busy=false;const queue=[];
+for(const st of stages){st.sc=st.querySelector('.pf-scene,.af-scene');st.sc.classList.remove('run');st.plays=0;st.ready=false;st.left=true;st.playing=false}
+const ready=st=>{st.sc.classList.remove('run');void st.sc.offsetWidth;st.sc.classList.add('run','hold');st.ready=true;st.left=false};
+const play=st=>{if(!st.ready)ready(st);busy=true;st.playing=true;st.plays++;st.sc.classList.remove('hold');setTimeout(()=>{st.playing=false;st.ready=false;busy=false;const n=queue.shift();if(n)play(n)},st.dataset.length*1000+300)};
+const io=new IntersectionObserver(es=>{for(const e of es){const st=e.target,r=e.intersectionRatio;
+if(r===0){st.left=true;const i=queue.indexOf(st);if(i>=0)queue.splice(i,1);continue}
+if(st.playing||st.plays>=2||(!st.ready&&!st.left))continue;
+if(!st.ready&&!busy)ready(st);   // prepare the first frame only when nothing else is playing; a waiting scene keeps its finished picture
+if(r>=.45&&!queue.includes(st))busy?queue.push(st):play(st)}},{threshold:[0,.01,.45]});
+stages.forEach(st=>io.observe(st))})();</script></figure>
     </div>
   </section>
 

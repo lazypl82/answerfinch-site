@@ -203,3 +203,5 @@ footer .business-info p{margin-top:var(--s1)}
 .hero.night .experience-sample-caption{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .hero.night :focus-visible{outline-color:#f3f1eb}
 .hero.night .hx-card{color:#202124}
+.hero.night .hx-ex{color:#a8a49a}
+@media (max-width:760px){.hero.night h1{padding-right:calc(var(--F) * .9)}}

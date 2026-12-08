@@ -168,6 +168,8 @@ DATED = [
     ('2026-12-08', 'pt/index.html', '<p class="sub">Comece grátis com uma regra. Mude para o Pro quando precisar de mais.</p>', '<p class="sub">Comece grátis com uma regra. Mude para o Pro quando precisar de mais. Grátis: um endereço por regra. Pro: até 10 destinatários por e-mail no total entre Para, Cc e Cco.</p>'),
     ('2026-12-08', 'pt/index.html', '<li>Respostas no e-mail, qualquer destinatário</li>', '<li>Respostas no e-mail, um endereço por regra</li>'),
     ('2026-12-08', 'pt/index.html', '<li>Tudo do plano gratuito</li>', '<li>Até 10 destinatários por e-mail entre Para, Cc e Cco</li>\n            <li>Tudo do plano gratuito</li>'),
+    # 2026-12-08 privacy description: the manifest declares six scopes and the Marketplace listing also shows a Google profile permission (Acrux wording, HQ approved)
+    ('2026-12-08', 'privacy.html', 'Where Answerfinch processes Google Forms responses, why the add-on requests six Google permissions, and how it handles billing and diagnostics.', "Where Answerfinch processes Google Forms responses, the six scopes declared in the add-on Apps Script manifest and the Google profile permission also shown on the Marketplace listing, and how it handles billing and diagnostics."),
 ]
 
 

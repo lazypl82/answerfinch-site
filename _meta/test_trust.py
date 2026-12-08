@@ -7,6 +7,8 @@ import unittest
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
+from delivery_copy_corrections import corrected_pages
+
 ROOT = Path(__file__).resolve().parent.parent
 META = ROOT / '_meta'
 CONFIG = json.loads((META / 'pages.json').read_text())
@@ -54,7 +56,8 @@ class SiteTrust(unittest.TestCase):
                   for item in ET.parse(ROOT / 'sitemap.xml').findall('s:url', ns)}
         for path in ('/privacy.html', '/terms.html'):
             with self.subTest(path=path):
-                self.assertEqual(PAGES[path]['lastmod'], '2026-12-04')
+                # The legal update date, or a later approved dated correction (delivery_copy_corrections.DATED).
+                self.assertEqual(PAGES[path]['lastmod'], max('2026-12-04', corrected_pages().get(path.lstrip('/'), '')))
                 self.assertEqual(routes[SITE + path].findtext('s:lastmod', namespaces=ns), PAGES[path]['lastmod'])
 
     def test_home_links_and_pr23_metadata(self):

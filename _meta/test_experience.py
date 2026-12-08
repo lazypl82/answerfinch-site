@@ -65,7 +65,7 @@ class Experience(unittest.TestCase):
                     current = line.sub('', current)
                 self.assertEqual(current, expected, name)
                 continue
-            self.assertEqual(Path(name).read_text(), expected, name)
+            self.assertEqual(Path(name).read_text(), corrected(name, expected), name)
 
     def test_changelog_has_one_link_per_record_and_existing_detail(self):
         current = Path('changelog/index.html').read_text()

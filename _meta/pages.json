@@ -394,8 +394,8 @@
       "path": "/privacy.html",
       "type": "website",
       "priority": "0.3",
-      "description": "Where Answerfinch processes Google Forms responses, why the add-on requests six Google permissions, and how it handles billing and diagnostics.",
-      "lastmod": "2026-12-04",
+      "description": "Where Answerfinch processes Google Forms responses, the six scopes declared in the add-on Apps Script manifest and the Google profile permission also shown on the Marketplace listing, and how it handles billing and diagnostics.",
+      "lastmod": "2026-12-08",
       "lang": "en",
       "translation_group": "privacy",
       "x_default": true

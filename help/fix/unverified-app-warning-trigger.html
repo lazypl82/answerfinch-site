@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>&quot;Google hasn&#x27;t verified this app&quot; when you save a Google Forms trigger: what it means and what to check | Answerfinch</title>
+<!-- meta:start -->
+<meta name="description" content="You wrote a script that emails form responses, and saving its trigger shows a warning that Google hasn&#x27;t verified the app. Here&#x27;s why it can appear, what to check before you continue, and how to ask for less access.">
+<link rel="canonical" href="https://answerfinch.com/help/fix/unverified-app-warning-trigger.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Answerfinch by Lazy Labs">
+<meta property="og:title" content="&quot;Google hasn&#x27;t verified this app&quot; when you save a Google Forms trigger: what it means and what to check | Answerfinch">
+<meta property="og:description" content="You wrote a script that emails form responses, and saving its trigger shows a warning that Google hasn&#x27;t verified the app. Here&#x27;s why it can appear, what to check before you continue, and how to ask for less access.">
+<meta property="og:url" content="https://answerfinch.com/help/fix/unverified-app-warning-trigger.html">
+<meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="icon" type="image/svg+xml" href="/assets/answerfinch-mark.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#FFFFFF">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
+<!-- meta:end -->
+<link rel="preload" href="../../assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="/assets/figtree.css">
+<link rel="stylesheet" href="/assets/guides.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="../../"><img src="../../assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a>
+  <nav><a href="../" aria-current="page">Guides</a><a href="../../index.html#pricing">Pricing</a><a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=fix-unverified-app-warning-trigger">Install</a></nav>
+</header>
+<main>
+<p class="kicker">Guide</p>
+<h1>"Google hasn't verified this app" when you save a Google Forms trigger: what it means and what to check</h1>
+<p class="dek">You wrote a script that emails form responses, and saving its trigger shows a warning that Google hasn't verified the app. Here's why it can appear, what to check before you continue, and how to ask for less access.</p>
+<blockquote class="original-question"><p>Original question: <a href="https://stackoverflow.com/questions/67348509">Stack Overflow #67348509</a> (about 35,000 views as of December 2026). The accepted <a href="https://stackoverflow.com/a/67348751">answer</a> says there's no reason not to authorize the app if you wrote the script yourself or trust its developer. The checks below help you decide that.</p></blockquote>
+<p class="soft">Last updated: December 8, 2026</p>
+
+<h2>Why you may see it</h2>
+<p>Google can show this screen when a script asks for access that Google treats as sensitive or restricted and the app hasn't been through Google's verification. It can appear for a script you wrote yourself. Not every personal or internal Google Workspace script needs verification. Google explains when verification applies in <a href="https://developers.google.com/apps-script/guides/client-verification">OAuth client verification</a>.</p>
+
+<h2>Before you continue, check three things</h2>
+<ol>
+<li><b>Who wrote the script.</b> Continue only if it's your own code or code you've read and trust.</li>
+<li><b>Which account you're signed in with.</b> An installable trigger runs as the account that created it, and the emails count against that account's <a href="https://developers.google.com/apps-script/guides/services/quotas">daily recipient limit</a>.</li>
+<li><b>What the next screen asks for.</b> For a script that emails form responses, you may see permissions such as "View and manage forms that this application has been installed in" and "Send email as you". If you see access you don't expect, such as all of your Google Drive, stop and look at the code.</li>
+</ol>
+<p>If you've checked those and Google shows <b>Advanced</b>, choose it, then <b>Go to (your project name) (unsafe)</b>. Review the permissions, and choose <b>Allow</b> only if they match what the script needs. Google describes this screen in <a href="https://developers.google.com/apps-script/api/troubleshoot-authentication-authorization">its troubleshooting guide</a>.</p>
+
+<h2>Ask for less access</h2>
+<p>In a script attached to a form, add <code>/** @OnlyCurrentDoc */</code> at the top of a script file. It limits the script's access to the form it's attached to, instead of every form you own. It doesn't remove other permissions, such as sending email, and it doesn't guarantee the warning goes away. See <a href="https://developers.google.com/apps-script/guides/services/authorization#limit_scope_to_the_current_document">limiting scope to the current document</a>.</p>
+<p>You can also list the exact scopes yourself. In the editor's <b>Project Settings</b>, turn on <b>Show "appsscript.json" manifest file in editor</b>, then add only the scopes your code needs under <code>oauthScopes</code>. Google's <a href="https://developers.google.com/apps-script/concepts/scopes#set_explicit_scopes">scopes guide</a> shows the format.</p>
+
+<h2>In a work or school account</h2>
+<p>If you use a Google Workspace account, your administrator controls which apps can access your account's data. If the screen says the app is blocked, ask your administrator instead of switching to another account. Google's <a href="https://knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data">admin help</a> explains these controls.</p>
+
+<blockquote><p>If you'd rather not maintain a script, <a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=fix-unverified-app-warning">Answerfinch</a> is a Google Forms™ add-on listed on the Google Workspace Marketplace. It sends an email when a response matches your rule. Free runs one rule at a time per Google account.</p></blockquote>
+
+  <section class="section" id="related">
+    <h2>Related guides</h2>
+    <ul>
+      <li><a href="works-on-run-not-on-submit.html">Your Google Forms email script works when you click Run, but not when someone submits the form</a></li>
+      <li><a href="namedvalues-undefined.html">Why <code>e</code> or <code>e.namedValues</code> is missing in a Google Forms email script</a></li>
+      <li><a href="../apps-script-email-by-form-answer.html">Send email based on a Google Forms answer with Apps Script</a></li>
+      <li><a href="../">All guides</a></li>
+    </ul>
+  </section>
+
+  </main>
+<footer>
+  Answerfinch is made by Lazy Labs, Republic of Korea. Support: <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> · <a href="../../support.html">Support</a> · <a href="/changelog/">Changelog</a> · <a href="/privacy.html#data-permissions">Data &amp; permissions</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../terms.html">Terms</a><br>
+  Google Forms is a trademark of Google LLC.
+  <!-- business-info:start -->
+  <section class="business-info" id="business-info" aria-labelledby="business-info-title">
+    <h2 id="business-info-title">Business information</h2>
+    <dl>
+      <div><dt>Business name</dt><dd><span lang="ko">레이지 랩스(Lazy Labs)</span></dd></div>
+      <div><dt>Representative</dt><dd><span lang="ko">임승혁</span></dd></div>
+      <div><dt>Business and complaints address</dt><dd><span lang="ko">경기도 부천시 소사구 소삼로10번길 6</span></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+8250219452027">0502-1945-2027</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:support@answerfinch.com">support@answerfinch.com</a></dd></div>
+      <div><dt>Business registration no.</dt><dd>289-24-02816</dd></div>
+      <div><dt>Web hosting</dt><dd>GitHub, Inc. (GitHub Pages)</dd></div>
+      <div><dt>Korean mail-order business registration</dt><dd>Currently exempt</dd></div>
+    </dl>
+    <p><a href="/terms.html" hreflang="en">Terms of Service</a></p>
+  </section>
+  <!-- business-info:end -->
+</footer>
+</body>
+</html>

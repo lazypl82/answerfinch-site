@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 from test_visual_rhythm import HOMES
-from delivery_copy_corrections import corrected_pages
+from delivery_copy_corrections import corrected, corrected_pages
 from new_pages import NEW_PAGES, sitemap_url
 
 
@@ -41,7 +41,8 @@ class Experience(unittest.TestCase):
             with self.subTest(path=path):
                 zone = r'<section id="pricing".*?</section>'
                 current = re.search(zone, path.read_text(), re.S)[0]
-                old = re.search(zone, before(path), re.S)[0]
+                # Approved, dated corrections (delivery_copy_corrections.DATED) are the only allowed changes.
+                old = re.search(zone, corrected(str(path), before(path)), re.S)[0]
                 self.assertEqual(current, old)
                 self.assertNotIn('change-notice', current)  # No customer's effective date is known to the public site.
         for name in ('install/index.html', 'thank-you.html', 'terms.html', 'ko/terms.html',

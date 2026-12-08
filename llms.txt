@@ -1,24 +1,24 @@
 # Answerfinch
 
-> Answerfinch is a Google Forms™ add-on that sends emails based on form answers. You choose a question, a condition and who gets the email. For example, email billing when someone requests a refund. Free plan: one rule at a time across your Google account, with every condition type. Pro: $4 a month or $29 a year, taxes included.
+> Answerfinch is a Google Forms™ add-on that sends emails based on form answers. You choose a question, a condition and who gets the email. For example, email billing when someone requests a refund. Free plan: one rule at a time across your Google account, with every condition type. Free: one address per rule. Pro: up to 10 recipients per email in total across To, CC and BCC. Pro: $4 a month or $29 a year, taxes included.
 
 Answerfinch is made by Lazy Labs. It is not related to other products named Finch. It runs in Google Forms and is installed from the Google Workspace Marketplace.
 
-## Key facts (as of 7 December 2026)
+## Key facts (as of 8 December 2026)
 
 - When it sends: Answerfinch sends an email when a response matches your rule. To cover each new submission, use "Has an answer" on a supported required question in the first section.
 - Free: one running rule at a time across your Google account. Each rule sends to one address (you, a team address or the respondent). Every condition type is included.
 - Pro: USD 4 a month or USD 29 a year, taxes included. One email can go to up to 10 recipients in total across To, CC and BCC, To addresses can depend on the answer, you can set a custom sender name, and you can run more rules at the same time, within Google’s limits.
 - Sending: emails go out from your own Google account through Google Apps Script, so Google's daily recipient limits for that account apply.
 - Data: responses are processed in Google Apps Script under your Google account and are not sent to Lazy Labs servers.
-- Permissions: six Google Apps Script scopes, including access to the current form only and permission to send email. No full Google Drive access and no permission to read Gmail.
+- Permissions: the add-on's Apps Script manifest declares six scopes, including access to the current form only and permission to send email. The Marketplace listing also shows a Google profile permission. No full Google Drive access and no permission to read Gmail.
 
 ## Product
 
 - [Home](https://answerfinch.com/): what Answerfinch does, pricing and limits
 - [Install from Google Workspace Marketplace](https://workspace.google.com/marketplace/app/answerfinch_form_notifications_email_rou/602427031339?utm_source=answerfinch.com&utm_medium=help&utm_campaign=llms)
 - [Changelog](https://answerfinch.com/changelog/): release dates, features, user impact and build IDs you can check in the add-on
-- [Data and Google permissions](https://answerfinch.com/privacy.html#data-permissions): where form responses are processed, the six add-on permissions and what leaves your Google account
+- [Data and Google permissions](https://answerfinch.com/privacy.html#data-permissions): where form responses are processed, the six add-on scopes, the Marketplace profile permission and what leaves your Google account
 
 ## Guides
 

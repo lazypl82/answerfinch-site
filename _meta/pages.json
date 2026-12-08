@@ -273,6 +273,15 @@
       "lastmod": "2026-12-07"
     },
     {
+      "file": "help/fix/unverified-app-warning-trigger.html",
+      "path": "/help/fix/unverified-app-warning-trigger.html",
+      "type": "article",
+      "priority": "0.7",
+      "title": "\"Google hasn't verified this app\" when you save a Google Forms trigger: what it means and what to check | Answerfinch",
+      "description": "You wrote a script that emails form responses, and saving its trigger shows a warning that Google hasn't verified the app. Here's why it can appear, what to check before you continue, and how to ask for less access.",
+      "lastmod": "2026-12-08"
+    },
+    {
       "file": "help/email-notifications-multiple-people.html",
       "path": "/help/email-notifications-multiple-people.html",
       "type": "article",

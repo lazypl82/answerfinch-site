@@ -203,5 +203,10 @@ footer .business-info p{margin-top:var(--s1)}
 .hero.night .experience-sample-caption{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .hero.night :focus-visible{outline-color:#f3f1eb}
 .hero.night .hx-card{color:#202124}
+/* 2026-12-08: the card is the one lit object in both colour schemes. In dark mode the page tokens turn dark, so the
+   card re-scopes the light tokens; otherwise its #202124 text sat on a dark --paper and disappeared (founder report). */
+.hero.night .hx-card{--paper:#fff;--ground:#fafaf8;--ink:#1c1c1e;--soft:#444746;--mute:#5f6368;--rule:#e3e5e8;--label:#706d64;color-scheme:light}
+/* In dark mode the folded corner reveals a near-identical dark page and reads as a smudge, so the fold is off there. */
+@media(prefers-color-scheme:dark){.hero.night{clip-path:none;animation:none}.hero.night .flap{display:none}}
 .hero.night .hx-ex{color:#a8a49a}
 @media (max-width:760px){.hero.night h1{padding-right:calc(var(--F) * .9)}}

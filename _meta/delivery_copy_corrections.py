@@ -152,6 +152,22 @@ DATED = [
     ('2026-12-07', 'help/email-notifications-with-responses.html', 'The demo shows a sample response, the Send to my email button, turning on the rule, a test preview, and the sample test email with the form answers.', 'The demo shows a sample response, the Save a rule for my email button, a first test that turns on alerts, the Test sent result, and the sample test email with the form answers.'),
     # 2026-12-07 changelog: v10.15 (Marketplace script 24, f5716bbaa5c9) record, added after the v24 public readback (Shaula; Mimosa scope, Acrux copy check).
     ('2026-12-07', 'changelog/index.html', '    <li><a class="dated-record" href="#v10-14"><time datetime="2026-12-07">7 Dec 2026</time><span class="record-subject">v10.14</span><span class="record-change">Clearer sending limits and matching previews</span><span class="record-arrow" aria-hidden="true">→</span></a></li>\n', '    <li><a class="dated-record" href="#v10-15"><time datetime="2026-12-07">7 Dec 2026</time><span class="record-subject">v10.15</span><span class="record-change">A clearer first test and Free status</span><span class="record-arrow" aria-hidden="true">→</span></a></li>\n    <li><a class="dated-record" href="#v10-14"><time datetime="2026-12-07">7 Dec 2026</time><span class="record-subject">v10.14</span><span class="record-change">Clearer sending limits and matching previews</span><span class="record-arrow" aria-hidden="true">→</span></a></li>\n'),
+    # 2026-12-08 pricing: recipient limits (Acrux PASS wording, HQ approved after the Gemini remeasure FAIL)
+    ('2026-12-08', 'index.html', '<p class="sub">Start free with one rule. Upgrade when you need more.</p>', '<p class="sub">Start free with one rule. Upgrade when you need more. Free: one address per rule. Pro: up to 10 recipients per email in total across To, CC and BCC.</p>'),
+    ('2026-12-08', 'index.html', '<li>Answers in the email, any recipient</li>', '<li>Answers in the email, one address per rule</li>'),
+    ('2026-12-08', 'index.html', '<li>Everything in Free</li>', '<li>Up to 10 recipients per email across To, CC and BCC</li>\n            <li>Everything in Free</li>'),
+    ('2026-12-08', 'ja/index.html', '<p class="sub">1件のルールから無料で始められます。必要になったら Pro に変更できます。</p>', '<p class="sub">1件のルールから無料で始められます。必要になったら Pro に変更できます。無料プランの宛先はルールごとに1件、Pro は1通あたり To・CC・BCC の合計で最大10件です。</p>'),
+    ('2026-12-08', 'ja/index.html', '<li>メール本文に回答内容を記載、宛先も自由に指定</li>', '<li>メール本文に回答内容を記載、宛先はルールごとに1件</li>'),
+    ('2026-12-08', 'ja/index.html', '<li>無料プランの機能をすべて含む</li>', '<li>1通あたり To・CC・BCC の合計で最大10件</li>\n            <li>無料プランの機能をすべて含む</li>'),
+    ('2026-12-08', 'ko/index.html', '<p class="sub">규칙 1개로 무료로 시작하고, 더 필요할 때 Pro로 업그레이드하세요.</p>', '<p class="sub">규칙 1개로 무료로 시작하고, 더 필요할 때 Pro로 업그레이드하세요. 무료는 규칙마다 받는 주소 1개, Pro는 메일 1통에 To·CC·BCC를 합쳐 최대 10명입니다.</p>'),
+    ('2026-12-08', 'ko/index.html', '<li>응답 내용을 담은 메일, 받는 사람 자유 지정</li>', '<li>응답 내용을 담은 메일, 규칙마다 받는 주소 1개</li>'),
+    ('2026-12-08', 'ko/index.html', '<li>무료 플랜 기능 모두 포함</li>', '<li>메일 1통에 To·CC·BCC 합쳐 최대 10명</li>\n            <li>무료 플랜 기능 모두 포함</li>'),
+    ('2026-12-08', 'es/index.html', '<p class="sub">Empieza gratis con una regla. Cambia a Pro cuando necesites más.</p>', '<p class="sub">Empieza gratis con una regla. Cambia a Pro cuando necesites más. Gratis: una dirección por regla. Pro: hasta 10 destinatarios por correo en total entre Para, CC y CCO.</p>'),
+    ('2026-12-08', 'es/index.html', '<li>Respuestas en el correo, cualquier destinatario</li>', '<li>Respuestas en el correo, una dirección por regla</li>'),
+    ('2026-12-08', 'es/index.html', '<li>Todo lo del plan gratuito</li>', '<li>Hasta 10 destinatarios por correo entre Para, CC y CCO</li>\n            <li>Todo lo del plan gratuito</li>'),
+    ('2026-12-08', 'pt/index.html', '<p class="sub">Comece grátis com uma regra. Mude para o Pro quando precisar de mais.</p>', '<p class="sub">Comece grátis com uma regra. Mude para o Pro quando precisar de mais. Grátis: um endereço por regra. Pro: até 10 destinatários por e-mail no total entre Para, Cc e Cco.</p>'),
+    ('2026-12-08', 'pt/index.html', '<li>Respostas no e-mail, qualquer destinatário</li>', '<li>Respostas no e-mail, um endereço por regra</li>'),
+    ('2026-12-08', 'pt/index.html', '<li>Tudo do plano gratuito</li>', '<li>Até 10 destinatários por e-mail entre Para, Cc e Cco</li>\n            <li>Tudo do plano gratuito</li>'),
 ]
 
 

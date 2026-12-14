@@ -46,10 +46,7 @@
 <p>In the form, open <b>Settings</b> → <b>Responses</b> → <b>Collect email addresses</b>. If it's set to <b>Do not collect</b>, the script has no respondent address to read. <b>Verified</b> uses the address of the Google account that submitted; <b>Responder input</b> uses whatever address the person typed.</p>
 
 <h2>2. Read the address from this submission, not from all responses</h2>
-<p>Code that loops over <code>form.getResponses()</code> reads every response ever submitted, often starting with your own test entries. In a form submit trigger, read only the new one:</p>
-<pre><code>function onFormSubmit(e) {
-  const to = e.response.getRespondentEmail();
-}</code></pre>
+<p>Code that loops over <code>form.getResponses()</code> reads every response ever submitted, often starting with your own test entries. In a form submit trigger, read only the new one: inside <code>function onFormSubmit(e)</code>, use <code>e.response.getRespondentEmail()</code>.</p>
 <p>If you run this from the editor instead of a real submission, <code>e</code> is undefined; see <a href="namedvalues-undefined.html">why e is missing</a>.</p>
 
 <h2>3. Don't use the account running the script</h2>

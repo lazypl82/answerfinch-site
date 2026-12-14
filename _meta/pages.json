@@ -282,6 +282,15 @@
       "lastmod": "2026-12-08"
     },
     {
+      "file": "help/fix/daily-email-limit-reached.html",
+      "path": "/help/fix/daily-email-limit-reached.html",
+      "type": "article",
+      "priority": "0.7",
+      "title": "\"Service invoked too many times for one day: email\" in a Google Forms script: what counts and what to do | Answerfinch",
+      "description": "Your form script stopped sending and the execution log says the service was invoked too many times for one day. It's Google's daily email limit for the account running the script. Here's what counts toward it and how to send less.",
+      "lastmod": "2026-12-14"
+    },
+    {
       "file": "help/email-notifications-multiple-people.html",
       "path": "/help/email-notifications-multiple-people.html",
       "type": "article",

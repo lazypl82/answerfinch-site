@@ -24,6 +24,7 @@ NEW_PAGES = {
     'help/fix/namedvalues-undefined.html': '2026-12-07',
     'help/fix/works-on-run-not-on-submit.html': '2026-12-07',
     'help/fix/unverified-app-warning-trigger.html': '2026-12-08',
+    'help/fix/daily-email-limit-reached.html': '2026-12-14',
 }
 
 

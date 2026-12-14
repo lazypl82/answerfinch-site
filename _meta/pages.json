@@ -282,6 +282,15 @@
       "lastmod": "2026-12-08"
     },
     {
+      "file": "help/fix/script-emails-you-not-respondent.html",
+      "path": "/help/fix/script-emails-you-not-respondent.html",
+      "type": "article",
+      "priority": "0.7",
+      "title": "Your Google Forms script emails you instead of the person who filled in the form | Answerfinch",
+      "description": "You wrote a script to send each respondent a confirmation, but the email keeps going to your own address, or to nobody. Here's where the respondent's address comes from and the usual reasons the script reads the wrong one.",
+      "lastmod": "2026-12-14"
+    },
+    {
       "file": "help/email-notifications-multiple-people.html",
       "path": "/help/email-notifications-multiple-people.html",
       "type": "article",

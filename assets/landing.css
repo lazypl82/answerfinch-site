@@ -42,8 +42,8 @@ main section+section{border-top:1px solid var(--rule)}
 .hero,.tint{background:var(--ground)}
 main .hero{padding-block:var(--s6)}
 .hero .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s3);align-items:center}
-.hx-copy{grid-column:1/7}
-.hx-card{grid-column:7/13}
+.hx-copy{grid-column:1/8}
+.hx-card{grid-column:8/13}
 .kicker{font-size:15px;font-weight:500;color:var(--mute);margin-bottom:var(--s1)}
 h1{font-size:clamp(36px,4.2vw,54px);line-height:1.08;letter-spacing:-.022em;font-weight:600;text-wrap:balance}
 h1:lang(ja),h1:lang(ko){line-height:1.25;letter-spacing:-.02em}
@@ -210,3 +210,7 @@ footer .business-info p{margin-top:var(--s1)}
 @media(prefers-color-scheme:dark){.hero.night{clip-path:none;animation:none}.hero.night .flap{display:none}}
 .hero.night .hx-ex{color:#a8a49a}
 @media (max-width:760px){.hero.night h1{padding-right:calc(var(--F) * .9)}}
+
+/* 2026-12-14 lazylabs-ops#48: real rule card in the first screen on phones (the sample card sits below the fold there). */
+.hx-real{display:none}
+@media(max-width:600px){.hx-real{display:block;margin:var(--s3) 0 0;max-width:340px}.hx-real img{display:block;width:100%;height:auto;border-radius:12px}.hx-real figcaption{margin-top:var(--s1);font-size:13px;color:#a8a49a}}

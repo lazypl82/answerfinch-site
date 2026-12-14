@@ -1,4 +1,4 @@
-/* Loaded only by /help/ documents. Install and legal pages keep site.css. */
+/* Loaded by /help/, the changelog, and (since 2026-12-14) support and 404. Install and the pinned legal pages keep site.css only. */
 :root{
   color-scheme:light dark;
   --sans:var(--family),system-ui,-apple-system,"Segoe UI",var(--local-fallback,sans-serif),sans-serif;

@@ -81,4 +81,10 @@ LINK_CHANGES = [
      'href="./"'),
     ('support.html', 'href="index.html"',
      'href="./"'),
+    # 2026-12-14 home footers link Lazy Labs to the hub (lazylabs-ops#44, Shaula; Adhara placement, Acrux legal footer)
+    ('index.html', '        <li><a href="support.html">Support</a></li>', '        <li><a href="https://lazylabshq.com/">Lazy Labs</a></li>\n        <li><a href="support.html">Support</a></li>'),
+    ('ja/index.html', '        <li><a href="/support.html" hreflang="en">サポート（英語）</a></li>', '        <li><a href="https://lazylabshq.com/">Lazy Labs</a></li>\n        <li><a href="/support.html" hreflang="en">サポート（英語）</a></li>'),
+    ('ko/index.html', '        <li><a href="/support.html" hreflang="en">지원(영어)</a></li>', '        <li><a href="https://lazylabshq.com/">Lazy Labs</a></li>\n        <li><a href="/support.html" hreflang="en">지원(영어)</a></li>'),
+    ('es/index.html', '        <li><a href="/support.html" hreflang="en">Soporte (en inglés)</a></li>', '        <li><a href="https://lazylabshq.com/">Lazy Labs</a></li>\n        <li><a href="/support.html" hreflang="en">Soporte (en inglés)</a></li>'),
+    ('pt/index.html', '        <li><a href="/support.html" hreflang="en">Suporte (em inglês)</a></li>', '        <li><a href="https://lazylabshq.com/">Lazy Labs</a></li>\n        <li><a href="/support.html" hreflang="en">Suporte (em inglês)</a></li>'),
 ]

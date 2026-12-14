@@ -7,6 +7,7 @@ from pathlib import Path
 from test_visual_rhythm import HOMES
 from delivery_copy_corrections import corrected, corrected_pages
 from new_pages import NEW_PAGES, sitemap_url
+from style_approvals import styled
 
 
 BASE = "9cbd721fd225dd69f11c6d44f9b02a732851397f"
@@ -65,12 +66,13 @@ class Experience(unittest.TestCase):
                     current = line.sub('', current)
                 self.assertEqual(current, expected, name)
                 continue
-            self.assertEqual(Path(name).read_text(), corrected(name, expected), name)
+            self.assertEqual(Path(name).read_text(), styled(name, corrected(name, expected)), name)
 
     def test_changelog_has_one_link_per_record_and_existing_detail(self):
         current = Path('changelog/index.html').read_text()
         rows = re.findall(r'<a class="dated-record" href="#([\w-]+)"><time datetime="([\d-]+)">([^<]+)</time>', current)
-        self.assertEqual(rows, [('v10-15', '2026-12-07', '7 Dec 2026'),
+        self.assertEqual(rows, [('v10-16', '2026-12-14', '14 Dec 2026'),
+                                ('v10-15', '2026-12-07', '7 Dec 2026'),
                                 ('v10-14', '2026-12-07', '7 Dec 2026'),
                                 ('v10-13', '2026-12-05', '5 Dec 2026'),
                                 ('v10-12', '2026-12-05', '5 Dec 2026'),
@@ -82,7 +84,7 @@ class Experience(unittest.TestCase):
         for target, _, _ in rows:
             self.assertEqual(current.count(f'id="{target}"'), 1)
             if f'id="{target}"' not in old:
-                self.assertIn(target, ('v10-15', 'v10-14', 'v10-13', 'v10-12', 'v10-11'))  # added 2026-12-05/06/07; no earlier text to pin
+                self.assertIn(target, ('v10-16', 'v10-15', 'v10-14', 'v10-13', 'v10-12', 'v10-11'))  # added 2026-12-05/06/07/14; no earlier text to pin
                 continue
             detail = lambda text: re.search(rf'<section[^>]+id="{target}".*?(<ul>.*?</ul>)', text, re.S)[1]
             self.assertEqual(detail(current), detail(old))

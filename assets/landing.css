@@ -194,6 +194,9 @@ footer .business-info p{margin-top:var(--s1)}
  background:linear-gradient(225deg,transparent 0 calc(50% - .75px),#4a4a50 calc(50% - .75px) calc(50% + .75px),#232327 calc(50% + .75px))}
 .hero.night h1{color:#f3f1eb}
 .hero.night .kicker,.hero.night .cta-note,.hero.night .hx-trust li{color:#a8a49a}
+/* 2026-12-14 one-second test: the "what / for whom" line (Add-on for Google Forms) reads at a glance; layout only, no copy change. */
+.hero.night .hx-copy .kicker{font-size:20px;color:#dcd9d1;letter-spacing:-.005em}
+@media(max-width:600px){.hero.night .hx-copy .kicker{font-size:17px}}
 .hero.night .lede{color:#d6d3cc}
 .hero.night a:not(.btn-primary){color:#f3f1eb}
 .hero.night .btn-primary{background:#f3f1eb;color:#16161a}

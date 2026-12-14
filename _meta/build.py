@@ -45,6 +45,10 @@ def jsonld(kind, page):
                         {"@type": "Offer", "name": "Pro, monthly", "price": "4", "priceCurrency": "USD"},
                         {"@type": "Offer", "name": "Pro, yearly", "price": "29", "priceCurrency": "USD"}],
              "publisher": dict(ORG)}]
+        # 2026-12-14 lazylabs-ops#52: language homes carry the same graph (same @id) with their language.
+        if page.get('lang') and page['lang'] != 'en':
+            for node in graph:
+                if node.get("@type") in ("WebSite", "SoftwareApplication"): node["inLanguage"] = {"pt": "pt-BR"}.get(page['lang'], page['lang'])  # match <html lang>
         d = {"@context": "https://schema.org", "@graph": graph}
         return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + '</script>\n'
     if kind == 'faq':
@@ -57,7 +61,7 @@ def jsonld(kind, page):
             a = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', a))).strip()
             a = re.sub(r' ([,.])', r'\1', a)
             qa.append({"@type": "Question", "name": html.unescape(q.group(1).strip()), "acceptedAnswer": {"@type": "Answer", "text": a}})
-        d = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": qa}
+        d = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": qa, "publisher": dict(ORG)}  # publisher: lazylabs-ops#52
         return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + '</script>\n'
     if kind == 'organization':
         d = {"@context": "https://schema.org", **ORG}

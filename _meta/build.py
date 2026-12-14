@@ -48,7 +48,7 @@ def jsonld(kind, page):
         # 2026-12-14 lazylabs-ops#52: language homes carry the same graph (same @id) with their language.
         if page.get('lang') and page['lang'] != 'en':
             for node in graph:
-                if node.get("@type") in ("WebSite", "SoftwareApplication"): node["inLanguage"] = page['lang']
+                if node.get("@type") in ("WebSite", "SoftwareApplication"): node["inLanguage"] = {"pt": "pt-BR"}.get(page['lang'], page['lang'])  # match <html lang>
         d = {"@context": "https://schema.org", "@graph": graph}
         return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + '</script>\n'
     if kind == 'faq':

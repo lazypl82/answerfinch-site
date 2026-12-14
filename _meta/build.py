@@ -64,6 +64,7 @@ def jsonld(kind, page):
         d = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": qa, "publisher": dict(ORG)}  # publisher: lazylabs-ops#52
         return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + '</script>\n'
     if kind in ('article', 'webpage'):
+        TZ = 'T09:00:00+09:00'  # ISO 8601 with offset (Rich Results: dates need a time zone); pages carry dates only
         # 2026-12-14 lazylabs-ops#52: help, repair-log, changelog and support pages name Lazy Labs as publisher/author and
         # say which product they are about. Headline = the page's own <h1>; language = its <html lang>.
         body = open(page['file'], encoding='utf-8').read()
@@ -76,7 +77,7 @@ def jsonld(kind, page):
              "publisher": org, "about": {"@id": SITE + "/#app"}}
         if kind == 'article':
             first = subprocess.run(['git', 'log', '--diff-filter=A', '--follow', '--format=%cs', '--', page['file']], capture_output=True, text=True).stdout.split()
-            d.update({"author": org, "image": IMG, **({"datePublished": first[-1]} if first else {}), **({"dateModified": page['lastmod']} if page.get('lastmod') else {})})
+            d.update({"author": org, "image": IMG, **({"datePublished": first[-1] + TZ} if first else {}), **({"dateModified": page['lastmod'] + TZ} if page.get('lastmod') else {})})
         return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + '</script>\n'
     if kind == 'organization':
         d = {"@context": "https://schema.org", **ORG}

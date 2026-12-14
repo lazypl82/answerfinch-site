@@ -63,6 +63,22 @@ def jsonld(kind, page):
             qa.append({"@type": "Question", "name": html.unescape(q.group(1).strip()), "acceptedAnswer": {"@type": "Answer", "text": a}})
         d = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": qa, "publisher": dict(ORG)}  # publisher: lazylabs-ops#52
         return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + '</script>\n'
+    if kind in ('article', 'webpage'):
+        TZ = 'T09:00:00+09:00'  # ISO 8601 with offset (Rich Results: dates need a time zone); pages carry dates only
+        # 2026-12-14 lazylabs-ops#52: help, repair-log, changelog and support pages name Lazy Labs as publisher/author and
+        # say which product they are about. Headline = the page's own <h1>; language = its <html lang>.
+        body = open(page['file'], encoding='utf-8').read()
+        h1 = re.search(r'<h1[^>]*>(.*?)</h1>', body, re.S)
+        lang = re.search(r'<html[^>]*\blang="([^"]+)"', body)
+        org = {"@type": "Organization", "@id": ORG["@id"], "name": "Lazy Labs", "url": "https://lazylabshq.com/"}
+        d = {"@context": "https://schema.org", "@type": "Article" if kind == 'article' else "WebPage",
+             "headline" if kind == 'article' else "name": html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', h1.group(1)))).strip() if h1 else page['title'],
+             "inLanguage": lang.group(1) if lang else "en", "url": SITE + page['path'],
+             "publisher": org, "about": {"@id": SITE + "/#app"}}
+        if kind == 'article':
+            first = subprocess.run(['git', 'log', '--diff-filter=A', '--follow', '--format=%cs', '--', page['file']], capture_output=True, text=True).stdout.split()
+            d.update({"author": org, "image": IMG, **({"datePublished": first[-1] + TZ} if first else {}), **({"dateModified": page['lastmod'] + TZ} if page.get('lastmod') else {})})
+        return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + '</script>\n'
     if kind == 'organization':
         d = {"@context": "https://schema.org", **ORG}
     else:

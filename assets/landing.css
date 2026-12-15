@@ -23,7 +23,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px;box-shadow:0 0 0
 .wrap.narrow>:is(.table-wrap,.plans,.fine,.withdrawal-notice){grid-column:1/9}
 section[id]{scroll-margin-top:84px}
 
-.top{position:sticky;top:0;z-index:10;background:var(--ground);border-bottom:1px solid var(--rule)}
+.top{position:sticky;top:0;z-index:10;background:var(--ground);border-bottom:1px solid var(--rule-strong)}
 .top .wrap{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:var(--s5)}
 .mark{display:inline-flex;align-items:center;gap:var(--s2);font-size:var(--t-lead);font-weight:600;letter-spacing:0;text-decoration:none}
 .mark img{width:28px;height:28px;flex:none}
@@ -229,3 +229,5 @@ footer .business-info p{margin-top:var(--s2)}
 .hero.hx .hx-copy .kicker{margin:var(--s3) 0 var(--s2)}
 
 @media (prefers-color-scheme:dark){.top .mark img{border-radius:var(--r-control);box-shadow:0 0 0 1px var(--rule)}}
+/* #54: the same header items on every page at every width (Guides · Pricing · Install on narrow screens) */
+@media (max-width:960px){.top nav a.hide-sm[href*="help"]{display:inline}}

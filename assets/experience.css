@@ -58,7 +58,7 @@ h2 { font-size: var(--experience-heading); }
   grid-template-columns: 12ch 7ch minmax(0, 1fr) 1.25em;
   gap: var(--s3);
   align-items: baseline;
-  padding: var(--s3) var(--s2);
+  padding: var(--s3) 0;   /* #54: rows start on the text column */
   font-size: var(--experience-secondary);
   text-decoration: none;
   transition: background-color var(--experience-hover);

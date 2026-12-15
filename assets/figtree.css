@@ -14,6 +14,7 @@
   --body:#3b3a37;     /* running text (10.9:1 on ground) */
   --soft:#64615a;     /* captions, dates, meta, footer (5.9:1) */
   --rule:#e2ded4;     /* every 1px line: rows, cards, frames, inputs */
+  --rule-strong:#d9d5cb; /* the header's bottom edge only (1.4:1), so header and page part clearly */
   --gold:#ffb800;     /* wordmark dot, hover underline, focus ring, hub footer line, one key-row bar. Never text on light. */
   --action:#18181b;   /* primary button ground */
   --on-action:#ffffff;
@@ -72,6 +73,7 @@
     --body:#cbc8c1;   /* 11.3:1 on ground, 10.5:1 on paper (night-body #d6d3cc stays for night surfaces) */
     --soft:#a8a49a;
     --rule:#2c2c31;
+    --rule-strong:#3a3a40;
     --action:#f3f1eb;
     --on-action:#18181b;
   }

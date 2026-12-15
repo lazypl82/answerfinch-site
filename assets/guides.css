@@ -54,3 +54,20 @@ footer{font-size:var(--t-small)}
 @media (prefers-color-scheme:dark){.top .mark img{border-radius:var(--r-control);box-shadow:0 0 0 1px var(--rule)}}
 /* #54: one header nav on every page (Shaula 12/15); "How it works" hides on narrow screens as on the home */
 @media (max-width:960px){.top nav .hide-sm{display:none}}
+/* #54 header rule (one rule on all three sites): the header sits on the page ground with one full-width 1px rule-strong line */
+.top{position:relative;background:transparent}
+.top::after{content:"";position:absolute;left:50%;bottom:0;width:100vw;margin-left:-50vw;border-bottom:1px solid var(--rule-strong);pointer-events:none}
+.top .mark{font-size:var(--t-lead);font-weight:600;gap:var(--s2)}
+.top .mark img{width:28px;height:28px}
+/* #54 footer: the guides, legal pages and changelog use the home footer's frame - full width ground, one rule, the
+   home wrap and left edge, small soft type, the same business-information grid. Content stays per page (copy round next). */
+footer{max-width:none;margin:0;background:var(--ground);border-top:1px solid var(--rule);color:var(--soft);font-size:var(--t-small);line-height:var(--lh-small);
+  padding:var(--s5) calc(max(0px,(100% - 1200px) / 2) + max(var(--s4),4vw)) var(--s6)}
+footer a{color:var(--body)}
+footer .business-info{max-width:none;margin-top:var(--s4);padding-top:var(--s3);border-top:1px solid var(--rule);color:var(--ink)}
+footer .business-info h2{margin:0 0 var(--s2);font:inherit;font-weight:700}
+footer .business-info dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:4px var(--s3)}
+footer .business-info dt,footer .business-info dd{display:inline;margin:0}
+footer .business-info dt{margin-inline-end:.45em;font-weight:600}
+footer .business-info p{margin-top:var(--s2)}
+

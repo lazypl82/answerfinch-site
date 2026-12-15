@@ -243,6 +243,14 @@ DATED = [
     ('2026-12-14', 'pt/index.html', '<h1 id="hero-title">Envie um e-mail quando uma resposta dos Formulários Google™ atender à sua regra</h1>', '<h1 id="hero-title">Avise a pessoa certa conforme a resposta</h1>'),
     # 2026-12-15 support page: neutral Marketplace reviews link (Acrux policy PASS #8 comment 12/14 05:13; same for everyone, no request wording)
     ('2026-12-15', 'support.html', '<li><strong>Deleting your data:</strong> see section 7 of the <a href="privacy.html">Privacy Policy</a>.</li>', '<li><strong>Deleting your data:</strong> see section 7 of the <a href="privacy.html">Privacy Policy</a>.</li>\n    <li><strong>Reviews:</strong> read or write reviews of Answerfinch on the <a href="https://workspace.google.com/marketplace/app/answerfinch_form_notifications_email_rou/602427031339?utm_source=answerfinch.com&amp;utm_medium=support&amp;utm_campaign=reviews">Google Workspace Marketplace</a>.</li>'),
+    # 2026-12-15 v10.17: up to three conditions per rule, Match all / Match any, Free and Pro (Mimosa facts 3/3 PASS on 06cf052d652e; publish only after v26 Help matches the merge ID)
+    ('2026-12-15', 'help/conditional-email-notifications.html', 'Each rule has one condition and sends one email. ', 'A rule can have up to three conditions. Choose Add condition, then Match all conditions or Match any condition. For example, one rule can email your sales teammate only when Inquiry type is Sales and Message contains quote. With Match any condition, it sends when at least one condition matches. This works on Free and Pro. Each rule can send one automatic email per matching response, even if several conditions match.</p>\n<p>'),
+    ('2026-12-15', 'help/personalized-confirmation-email.html', 'A rule has one condition.</p>', 'You can add up to three conditions with Add condition, but one condition is enough to confirm every registration.</p>'),
+    ('2026-12-15', 'help/faq.html', 'You can use Is equal to, Contains, Is one of and Has an answer. Each rule has one condition.', 'You can use Is equal to, Contains, Is one of and Has an answer. A rule can have up to three conditions, and you choose whether all of them or at least one must match. This works on Free and Pro.'),
+    ('2026-12-15', 'help/faq.html', 'On Free you run one rule at a time across your Google account, and you can use every condition type.', 'On Free you run one rule at a time across your Google account, and you can use every condition type, with up to three conditions in a rule.'),
+    # Keep the pinned Article dateModified in sync with the regenerated v10.17 guide metadata.
+    ('2026-12-15', 'help/conditional-email-notifications.html', '"dateModified": "2026-12-14T09:00:00+09:00"', '"dateModified": "2026-12-15T09:00:00+09:00"'),
+    ('2026-12-15', 'help/personalized-confirmation-email.html', '"dateModified": "2026-12-14T09:00:00+09:00"', '"dateModified": "2026-12-15T09:00:00+09:00"'),
 ]
 
 

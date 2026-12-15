@@ -21,6 +21,7 @@ SCOPE_IDS = {
 HOMES = {'/', '/es/', '/pt/', '/ja/', '/ko/'}
 TRUST_LINKS = ('/changelog/', '/privacy.html#data-permissions')
 VERSION_ROWS = (
+    ('2026-12-15', 'v10.17', '2c33af966983'),
     ('2026-12-14', 'v10.16', 'ec8962620b60'),
     ('2026-12-07', 'v10.15', 'f5716bbaa5c9'),
     ('2026-12-07', 'v10.14', '426ea450e114'),

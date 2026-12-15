@@ -4,7 +4,7 @@
 
 Answerfinch is made by Lazy Labs. It is not related to other products named Finch. It runs in Google Forms and is installed from the Google Workspace Marketplace.
 
-## Key facts (as of 8 December 2026)
+## Key facts (as of 15 December 2026)
 
 - When it sends: Answerfinch sends an email when a response matches your rule. To cover each new submission, use "Has an answer" on a supported required question in the first section. A rule can have up to three conditions; choose whether all of them or at least one must match. This works on Free and Pro.
 - Free: one running rule at a time across your Google account. Each rule sends to one address (you, a team address or the respondent). Every condition type is included.

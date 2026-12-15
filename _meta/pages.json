@@ -72,7 +72,7 @@
       "priority": "0.7",
       "title": "Answerfinch Changelog",
       "description": "See dated Answerfinch releases, including Pro delivery options, editor changes and how to check the build running in Google Forms.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "webpage"
     },
     {
@@ -94,7 +94,7 @@
       "type": "article",
       "priority": "0.8",
       "description": "Google Forms email notifications not arriving? Check Google's own notification settings first, then the Answerfinch send log, rules and daily sending limit.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -218,7 +218,7 @@
       "path": "/help/conditional-email-recipes.html",
       "type": "article",
       "priority": "0.8",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -226,7 +226,7 @@
       "path": "/help/conference-signup-confirmation.html",
       "type": "article",
       "priority": "0.8",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -235,7 +235,7 @@
       "type": "article",
       "priority": "0.8",
       "description": "What to check when you pick a Google Forms email add-on. Compare plan limits, conditions and recipients, with dates and product sources.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -245,7 +245,7 @@
       "priority": "0.8",
       "title": "Email different people based on Google Forms checkbox answers | Answerfinch",
       "description": "Route Google Forms checkbox answers with one Pro rule. Combine matching To addresses within the limit of 10 recipients across To, CC and BCC.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -255,7 +255,7 @@
       "priority": "0.8",
       "title": "Send different Google Forms confirmation emails based on an answer | Answerfinch",
       "description": "Send different confirmation emails to Google Forms respondents. Write one message for each answer and check both messages before you share the form.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -265,7 +265,7 @@
       "priority": "0.8",
       "title": "Free ways to send conditional emails from Google Forms | Answerfinch",
       "description": "Compare ways to send email when a Google Forms answer matches. Check built-in settings, Apps Script, Workspace Studio, workflow tools and add-ons.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -275,7 +275,7 @@
       "priority": "0.8",
       "title": "Send email based on a Google Forms answer with Apps Script | Answerfinch",
       "description": "Write a form-bound Apps Script that sends an email when a Google Forms answer matches. Test a form submit trigger and decide when to use an add-on.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -285,7 +285,7 @@
       "priority": "0.7",
       "title": "Why e or e.namedValues is missing in a Google Forms email script | Answerfinch",
       "description": "You wrote a script to email each Google Forms response, and it stops when it reads `e.namedValues`. Two different things can cause this, and the error message tells you which one to check first.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -295,7 +295,7 @@
       "priority": "0.7",
       "title": "Your Google Forms email script works when you click Run, but not when someone submits the form | Answerfinch",
       "description": "The script sends an email when you press Run, so the code looks fine. But real submissions send nothing, or the trigger works for a while and then stops. Here's what to check first, in order.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -305,7 +305,7 @@
       "priority": "0.7",
       "title": "\"Google hasn't verified this app\" when you save a Google Forms trigger: what it means and what to check | Answerfinch",
       "description": "You wrote a script that emails form responses, and saving its trigger shows a warning that Google hasn't verified the app. Here's why it can appear, what to check before you continue, and how to ask for less access.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -315,7 +315,7 @@
       "priority": "0.7",
       "title": "\"Service invoked too many times for one day: email\" in a Google Forms script: what counts and what to do | Answerfinch",
       "description": "Your form script stopped sending and the execution log says the service was invoked too many times for one day. It's Google's daily email limit for the account running the script. Here's what counts toward it and how to send less.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -325,7 +325,7 @@
       "priority": "0.8",
       "title": "Send Google Forms email notifications to multiple people | Answerfinch",
       "description": "Send the same Google Forms response notification to multiple people. Use a Google Group address on Free or send one email to up to 10 people with To, CC and BCC on Pro.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "translation_group": "email-notifications-multiple-people",
       "lang": "en",
       "jsonld": "article"
@@ -339,7 +339,7 @@
       "priority": "0.8",
       "title": "Envía notificaciones por correo de Formularios de Google a varias personas | Answerfinch",
       "description": "Envía la misma notificación de respuestas de Formularios de Google a varias personas. Usa la dirección de un grupo de Google en el plan gratuito o envía un correo a hasta 10 personas con Para, CC y CCO en Pro.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -351,7 +351,7 @@
       "priority": "0.8",
       "title": "Como enviar notificações por e-mail dos Formulários Google para várias pessoas | Answerfinch",
       "description": "Envie a mesma notificação de resposta dos Formulários Google para várias pessoas. Use o endereço de um Grupo do Google no plano gratuito ou envie um e-mail para até 10 pessoas com Para, Cc e Cco no Pro.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -363,7 +363,7 @@
       "priority": "0.8",
       "title": "Google フォームのメール通知を複数の人に送る方法 | Answerfinch",
       "description": "Google フォームの同じ回答通知を複数の人に送る方法。無料プランでは Google グループのアドレスを使い、Pro では To・CC・BCC で 1 通のメールを最大 10 人に送れます。",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -375,7 +375,7 @@
       "priority": "0.8",
       "title": "Google Forms 이메일 알림을 여러 사람에게 보내기 | Answerfinch",
       "description": "같은 Google Forms 응답 알림을 여러 사람에게 보내세요. 무료 플랜에서는 Google 그룹 주소를 쓰고, Pro에서는 받는 사람·참조·숨은 참조를 합쳐 최대 10명에게 메일 한 통을 보낼 수 있습니다.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -387,7 +387,7 @@
       "priority": "0.8",
       "title": "Get Google Forms email notifications with responses included | Answerfinch",
       "description": "Get Google Forms answers by email. Use Save a rule for my email for your first rule or choose which answers to include.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -399,7 +399,7 @@
       "priority": "0.8",
       "title": "Cómo recibir por correo las respuestas de Formularios de Google | Answerfinch",
       "description": "Recibe las respuestas de Formularios de Google en tu propio correo. Crea tu primera regla en Answerfinch y envíate un correo de prueba.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -411,7 +411,7 @@
       "priority": "0.8",
       "title": "Como receber respostas dos Formulários Google por e-mail | Answerfinch",
       "description": "Receba as respostas dos Formulários Google no seu e-mail. Crie a primeira regra no Answerfinch e envie um e-mail de teste para você.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -423,7 +423,7 @@
       "priority": "0.8",
       "title": "Google フォームの回答内容をメールで受け取る方法 | Answerfinch",
       "description": "Google フォームの回答内容を自分宛てにメールで受け取る設定方法。Answerfinch で最初のルールを作り、自分にテストメールを送信する手順を紹介します。",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -435,7 +435,7 @@
       "priority": "0.8",
       "title": "Google Forms 응답 내용을 내 이메일로 받기 | Answerfinch",
       "description": "Google Forms 응답 내용을 내 이메일로 받는 방법입니다. Answerfinch에서 첫 규칙을 만들고 내 주소로 테스트 메일을 보내 보세요.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -504,7 +504,7 @@
       "priority": "0.8",
       "title": "Get an email only for urgent Google Forms responses | Answerfinch",
       "description": "Google Forms can email you about every response. To get an email only when someone marks a request urgent, ask with fixed choices and filter on that answer.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -514,7 +514,7 @@
       "priority": "0.8",
       "title": "Send a Google Forms follow-up email only to people who ask | Answerfinch",
       "description": "Email slides, a link or next steps only to the Google Forms respondents who ask for them. Check Google's response receipts first, then filter on a yes answer.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     },
     {
@@ -524,7 +524,7 @@
       "priority": "0.8",
       "title": "Get an email when someone answers an optional Google Forms question | Answerfinch",
       "description": "Most people skip optional questions. Get an email only when someone writes in one, such as a comment or a callback request, instead of reading every response.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "jsonld": "article"
     }
   ],

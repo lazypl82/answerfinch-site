@@ -241,6 +241,8 @@ DATED = [
     ('2026-12-14', 'index.html', '<h1 id="hero-title">Send an email when a Google&nbsp;Forms™ response matches your rule</h1>', '<h1 id="hero-title">Email the right person based on Google&nbsp;Forms™ answers</h1>'),
     ('2026-12-14', 'es/index.html', '<h1 id="hero-title">Manda un correo cuando una respuesta de Formularios de Google™ cumple tu regla</h1>', '<h1 id="hero-title">Avisa a la persona indicada según la respuesta</h1>'),
     ('2026-12-14', 'pt/index.html', '<h1 id="hero-title">Envie um e-mail quando uma resposta dos Formulários Google™ atender à sua regra</h1>', '<h1 id="hero-title">Avise a pessoa certa conforme a resposta</h1>'),
+    # 2026-12-15 support page: neutral Marketplace reviews link (Acrux policy PASS #8 comment 12/14 05:13; same for everyone, no request wording)
+    ('2026-12-15', 'support.html', '<li><strong>Deleting your data:</strong> see section 7 of the <a href="privacy.html">Privacy Policy</a>.</li>', '<li><strong>Deleting your data:</strong> see section 7 of the <a href="privacy.html">Privacy Policy</a>.</li>\n    <li><strong>Reviews:</strong> read or write reviews of Answerfinch on the <a href="https://workspace.google.com/marketplace/app/answerfinch_form_notifications_email_rou/602427031339?utm_source=answerfinch.com&amp;utm_medium=support&amp;utm_campaign=reviews">Google Workspace Marketplace</a>.</li>'),
 ]
 
 

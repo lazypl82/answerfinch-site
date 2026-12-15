@@ -46,15 +46,12 @@
 <p>In the form, open <b>Settings</b>, then <b>Responses</b>, and turn on <b>Allow response editing</b>. Without it, respondents can't change what they sent, even with a link.</p>
 
 <h2>2. Get the link from this submission</h2>
-<p>In a form submit trigger, the new response is <code>e.response</code>, and <code>e.response.getEditResponseUrl()</code> returns the link for that response. Put it in the email body you send to the respondent.</p>
+<p>In a form submit trigger, the new response is <code>e.response</code>, and <code>e.response.getEditResponseUrl()</code> returns the link for that response. Put it in the email body you send to the respondent. If response editing is off, the link opens a notice that editing is turned off.</p>
 
 <h2>3. Send it only to the person who responded</h2>
 <p>The link lets anyone who has it change that response. Send it only to the respondent's own address, not to a team inbox or a shared list. For collecting a reliable address, see <a href="../personalized-confirmation-email.html">how to send a confirmation email to the respondent</a>.</p>
 
-<h2>4. Edited responses can run your trigger again</h2>
-<p>When someone edits a response, a form submit trigger can run again for that response. If your script sends an email on every run, people may get a second confirmation. Keep a record keyed by the response ID (<code>e.response.getId()</code>) if you want to send only once.</p>
-
-<h2>5. Older links from the spreadsheet</h2>
+<h2>4. Older links from the spreadsheet</h2>
 <p>The spreadsheet linked to the form doesn't store edit links by itself. To get links for responses that came in before your script, read them from the form with <code>FormApp</code> and each response's <code>getEditResponseUrl()</code>, then write them where you need them.</p>
 
 <blockquote><p>If you'd rather not maintain a script for your confirmations, <a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=fix-edit-response-link-in-email">Answerfinch</a> is a Google Forms™ add-on listed on the Google Workspace Marketplace. It sends your own confirmation message with the answers you choose to the respondent. Free runs one rule at a time per Google account.</p></blockquote>

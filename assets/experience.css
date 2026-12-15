@@ -1,15 +1,15 @@
 /* Answerfinch mapping of the Lazy Labs experience system. Scoped to the
    five landing pages, guide index and changelog that load this stylesheet. */
 :root {
-  --experience-display: clamp(36px, 4.2vw, 54px);
-  --experience-hero: clamp(36px, 3.6vw, 48px);
-  --experience-heading: clamp(28px, 2.8vw, 36px);
-  --experience-value: clamp(19px, 1.55vw, 22px);
-  --experience-body: 17px;
-  --experience-secondary: 15px;
-  --experience-caption: 13px;
+  --experience-display: var(--t-display);
+  --experience-hero: var(--t-display);
+  --experience-heading: var(--t-title);
+  --experience-value: var(--t-lead);
+  --experience-body: var(--t-body);
+  --experience-secondary: var(--t-ui);
+  --experience-caption: var(--t-small);
   --experience-n2: #f3f2ed;
-  --experience-subdued: #5f6368;
+  --experience-subdued: var(--soft);
   --experience-fold-open: 200ms;
   --experience-fold-close: 140ms;
   --experience-fold-ease: cubic-bezier(.2,.7,.2,1);
@@ -17,7 +17,7 @@
   --experience-anchor-offset: 96px;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --experience-n2: #252528; --experience-subdued: #b8b7b1; }
+  :root { --experience-n2: #252528; --experience-subdued: var(--soft); }
 }
 body { font-size: var(--experience-body); }
 h1 { font-size: var(--experience-display); }
@@ -29,7 +29,7 @@ h2 { font-size: var(--experience-heading); }
 :is(a, button, summary):focus-visible {
   outline: 2px solid var(--ink);
   outline-offset: 2px;
-  box-shadow: 0 0 0 6px var(--marigold);
+  box-shadow: 0 0 0 6px var(--gold);
   border-radius: 3px;
 }
 :is(a, button, summary) { scroll-margin-block-start: var(--experience-anchor-offset); }
@@ -40,7 +40,7 @@ h2 { font-size: var(--experience-heading); }
 
 .experience-sample-caption {
   display: block;
-  padding: var(--s1) var(--s3);
+  padding: var(--s2) var(--s4);
   border-bottom: 1px solid var(--rule);
   color: var(--experience-subdued);
   font-size: var(--experience-caption);
@@ -48,47 +48,47 @@ h2 { font-size: var(--experience-heading); }
 }
 .experience-sample .hx-time { font-variant-numeric: tabular-nums; }
 
-.experience-changelog main { max-width: min(100%, 960px); }
+.experience-changelog main { max-width: calc(68ch + 2 * var(--guide-gutter)); }  /* #54: same text column as the guides */
 .experience-changelog main > :is(.dek,p) { max-width: 68ch; }
-.dated-records { margin: var(--s4) 0 0; padding: 0; list-style: none; }
+.dated-records { margin: var(--s5) 0 0; padding: 0; list-style: none; }
 .dated-records li { border-block-start: 1px solid var(--rule); }
 .dated-records li:last-child { border-block-end: 1px solid var(--rule); }
 .dated-record {
   display: grid;
   grid-template-columns: 12ch 7ch minmax(0, 1fr) 1.25em;
-  gap: var(--s2);
+  gap: var(--s3);
   align-items: baseline;
-  padding: var(--s2) var(--s1);
+  padding: var(--s3) 0;   /* #54: rows start on the text column */
   font-size: var(--experience-secondary);
   text-decoration: none;
   transition: background-color var(--experience-hover);
 }
 .dated-record time {
-  color: var(--soft);
+  color: var(--body);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
 .record-subject { font-weight: 600; font-variant-numeric: tabular-nums; }
-.record-change { color: var(--soft); }
+.record-change { color: var(--body); }
 .record-arrow { justify-self: end; }
 .dated-record:is(:hover,:focus-visible) { background: var(--experience-n2); text-decoration: none; }
 .dated-record:is(:hover,:focus-visible) .record-change {
   text-decoration: underline;
-  text-decoration-color: var(--marigold);
+  text-decoration-color: var(--gold);
   text-decoration-thickness: 2px;
   text-underline-offset: 4px;
 }
-.record-detail { scroll-margin-block-start: var(--s3); }
+.record-detail { scroll-margin-block-start: var(--s4); }
 .record-detail :is(p,li) { max-width: 68ch; }
 
-.experience-fold.section { margin-block-start: var(--s3); padding-block-start: 0; }
-.experience-fold:first-of-type { margin-block-start: var(--s4); }
+.experience-fold.section { margin-block-start: var(--s4); padding-block-start: 0; }
+.experience-fold:first-of-type { margin-block-start: var(--s5); }
 .experience-fold > summary {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--s2);
-  padding: var(--s2) var(--s1);
+  gap: var(--s3);
+  padding: var(--s3) var(--s2);
   border-radius: 3px;
   cursor: pointer;
   list-style: none;
@@ -110,7 +110,7 @@ h2 { font-size: var(--experience-heading); }
 }
 .experience-fold[open] > summary::after { rotate: 45deg; }
 .experience-fold:not([open]) > summary::after { transition-duration: var(--experience-fold-close); transition-timing-function: ease-in; }
-.experience-fold-body { padding: var(--s1) var(--s1) 0; }
+.experience-fold-body { padding: var(--s2) var(--s2) 0; }
 @supports (interpolate-size: allow-keywords) and (interactivity: inert) and selector(details::details-content) {
   .experience-fold { interpolate-size: allow-keywords; }
   /* A closing panel can still paint for 140ms, but its links must leave the tab order immediately. */
@@ -132,9 +132,9 @@ h2 { font-size: var(--experience-heading); }
   }
 }
 @media (max-width: 480px) {
-  .top nav { font-size: 14px; }
-  .experience-sample-caption { padding-inline: var(--s2); }
-  .dated-record { grid-template-columns: 12ch minmax(0, 1fr) 1.25em; gap: 4px var(--s1); }
+  .top nav { font-size:var(--t-small); }
+  .experience-sample-caption { padding-inline: var(--s3); }
+  .dated-record { grid-template-columns: 12ch minmax(0, 1fr) 1.25em; gap: 4px var(--s2); }
   .record-change { grid-area: 2 / 1 / auto / 3; }
   .record-arrow { grid-area: 1 / 3 / 3; align-self: center; }
 }

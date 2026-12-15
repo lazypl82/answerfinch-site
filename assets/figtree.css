@@ -1,3 +1,88 @@
+/* lazy-tokens:start */
+/* Lazy Labs shared tokens v1 (2026-12-15, Adhara, lazylabs-ops#54).
+   One source for answerfinch.com, pollfold.com and the hub. Sites copy this block between the lazy-tokens start/end
+   marker comments with company/design/system/sync-tokens.py (PF's CSP allows inline styles only, so nothing is linked).
+   Site CSS uses only these variables for colour, type, space and radius; tools/lint-site.mjs fails on any other value.
+   A product may override only --action / --on-action / --night (see the bottom of this file). */
+:root{
+  color-scheme:light dark;
+  /* Colour · light (principles v7 §6: warm neutrals, body 9–12:1, rules 1.2–1.5:1) */
+  --ground:#fbfaf8;   /* page */
+  --band:#f4f2ee;     /* alternate section band */
+  --paper:#ffffff;    /* cards, header */
+  --ink:#18181b;      /* headings, strong text, icons */
+  --body:#3b3a37;     /* running text (10.9:1 on ground) */
+  --soft:#64615a;     /* captions, dates, meta, footer (5.9:1) */
+  --rule:#e2ded4;     /* every 1px line: rows, cards, frames, inputs */
+  --rule-strong:#d9d5cb; /* the header's bottom edge only (1.4:1), so header and page part clearly */
+  --gold:#ffb800;     /* wordmark dot, hover underline, focus ring, hub footer line, one key-row bar. Never text on light. */
+  --action:#18181b;   /* primary button ground */
+  --on-action:#ffffff;
+  /* Night surfaces (hub first screen and footer, PF hero): dark in both schemes */
+  --night:#111113;
+  --night-2:#19191c;
+  --night-ink:#f3f1eb;
+  --night-body:#d6d3cc;
+  --night-soft:#a8a49a;
+  --night-rule:#2c2c31;
+
+  /* Type · Figtree 400/500/600 (700 only for the fixed wordmark, principles §6). Two points only (desktop ≥ 900px, mobile below); no clamp, no fractional sizes. */
+  --font:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+  --t-display:64px;  --lh-display:1.05; --w-display:500; --ls-display:-0.03em;   /* every page H1, home and inner the same */
+  --t-title:36px;    --lh-title:1.15;   --w-title:500;   --ls-title:-0.015em;    /* H2 section titles */
+  --t-heading:22px;  --lh-heading:1.3;  --w-heading:600; --ls-heading:0;         /* H3, card titles, changelog titles */
+  --t-lead:19px;     --lh-lead:1.6;                                               /* lead paragraph, 400 */
+  --t-body:17px;     --lh-body:1.6;                                               /* running text, 400; links 400 */
+  --t-small:14px;    --lh-small:1.55;                                             /* captions, dates, footer, meta; 400 or 500 */
+  --t-ui:15px;                                                                    /* header links, buttons' secondary text; 500 */
+
+  /* Space · 8px base */
+  --s1:4px; --s2:8px; --s3:16px; --s4:24px; --s5:32px; --s6:48px; --s7:64px; --s8:96px;
+  --section-y:var(--s8);   /* section top/bottom */
+  --wrap:1240px;           /* outer width (v7 §6) */
+  --gutter:24px;
+  --measure:68ch;          /* text width (v7 comfort ≤68ch) */
+
+  /* Radius */
+  --r-0:0;
+  --r-control:8px;   /* buttons, inputs, menu button, chips, summary focus */
+  --r-card:14px;     /* cards, notice boxes, price cards, product screen frames */
+
+  /* Lines and links */
+  --line:1px;
+  --link-thickness:1.5px;
+  --link-offset:4px;
+  --link-color:color-mix(in srgb,currentColor 45%,transparent);
+  --focus:2px solid var(--gold);
+  --focus-offset:3px;
+}
+@media (max-width:899px){
+  :root{
+    --t-display:40px; --t-title:28px; --t-heading:20px; --t-lead:17px;
+    --section-y:var(--s7);
+    --gutter:20px;
+  }
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-lz-scheme="light"]){   /* a page can stay light on purpose (the hub: its night scene is already dark) */
+    --ground:#111113;
+    --band:#161618;
+    --paper:#19191c;
+    --ink:#f3f1eb;
+    --body:#cbc8c1;   /* 11.3:1 on ground, 10.5:1 on paper (night-body #d6d3cc stays for night surfaces) */
+    --soft:#a8a49a;
+    --rule:#2c2c31;
+    --rule-strong:#3a3a40;
+    --action:#f3f1eb;
+    --on-action:#18181b;
+  }
+}
+/* Product overrides (set after this block, on :root, in the product site only):
+   pollfold.com   --action:#14233f; --night:#0e1a2f;  dark: --action:#f3f1eb; --on-action:#14233f
+   answerfinch.com none (ink action)
+   hub            none */
+/* lazy-tokens:end */
 /* Source: lazypl82/lazylabs-site e701744, files distributed under OFL-Figtree.txt. */
 @font-face{font-family:"Figtree";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/Figtree-Regular.woff2") format("woff2")}
 @font-face{font-family:"Figtree";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/Figtree-Medium.woff2") format("woff2")}
@@ -6,8 +91,7 @@
 :root{
   --family:"Figtree";
   --sans:var(--family),system-ui,-apple-system,"Segoe UI",var(--local-fallback,sans-serif),sans-serif;
-  --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--s6:64px;--s7:96px;
-  --card-radius:14px;--cta-radius:8px;
+  --card-radius:var(--r-card);--cta-radius:var(--r-control);
 }
 :lang(ja){--local-fallback:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic",Meiryo,"Noto Sans JP"}
 :lang(ko){--local-fallback:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR"}

@@ -319,6 +319,15 @@
       "jsonld": "article"
     },
     {
+      "file": "help/fix/edit-response-link-in-email.html",
+      "path": "/help/fix/edit-response-link-in-email.html",
+      "type": "article",
+      "priority": "0.7",
+      "title": "Add an \"edit your response\" link to a Google Forms confirmation email | Answerfinch",
+      "description": "After someone submits your form, Google can show them a link to edit their response, but your script's email doesn't include it. Here's where that link comes from and what has to be on for it to work.",
+      "lastmod": "2026-12-15"
+    },
+    {
       "file": "help/email-notifications-multiple-people.html",
       "path": "/help/email-notifications-multiple-people.html",
       "type": "article",

@@ -52,4 +52,5 @@ footer{font-size:var(--t-small)}
 .experience-changelog main>p:not(.dek){color:var(--body)}
 /* the mark's ink tile has the same value as the dark header; a 1px rule keeps its edge */
 @media (prefers-color-scheme:dark){.top .mark img{border-radius:var(--r-control);box-shadow:0 0 0 1px var(--rule)}}
-
+/* #54: one header nav on every page (Shaula 12/15); "How it works" hides on narrow screens as on the home */
+@media (max-width:960px){.top nav .hide-sm{display:none}}

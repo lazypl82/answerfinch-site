@@ -48,7 +48,7 @@ h2 { font-size: var(--experience-heading); }
 }
 .experience-sample .hx-time { font-variant-numeric: tabular-nums; }
 
-.experience-changelog main { max-width: min(100%, 960px); }
+.experience-changelog main { max-width: calc(68ch + 2 * var(--guide-gutter)); }  /* #54: same text column as the guides */
 .experience-changelog main > :is(.dek,p) { max-width: 68ch; }
 .dated-records { margin: var(--s5) 0 0; padding: 0; list-style: none; }
 .dated-records li { border-block-start: 1px solid var(--rule); }

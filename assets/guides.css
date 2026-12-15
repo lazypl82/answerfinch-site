@@ -48,4 +48,8 @@ code{border-radius:var(--r-control);background:var(--band)}
 .scope-table tbody th code{font-size:var(--t-small)}
 footer{font-size:var(--t-small)}
 .cta a{border-radius:var(--r-control);color:var(--on-action);background:var(--action)}
+/* #54 blind review: the changelog uses the same text column as the guides; body text in the body colour. */
+.experience-changelog main>p:not(.dek){color:var(--body)}
+/* the mark's ink tile has the same value as the dark header; a 1px rule keeps its edge */
+@media (prefers-color-scheme:dark){.top .mark img{border-radius:var(--r-control);box-shadow:0 0 0 1px var(--rule)}}
 

@@ -216,3 +216,16 @@ footer .business-info p{margin-top:var(--s2)}
 /* 2026-12-14 lazylabs-ops#48: real rule card in the first screen on phones (the sample card sits below the fold there). */
 .hx-real{display:none}
 @media(max-width:600px){.hx-real{display:block;margin:var(--s4) 0 0;max-width:340px}.hx-real img{display:block;width:100%;height:auto;border-radius:var(--r-card)}.hx-real figcaption{margin-top:var(--s2);font-size:var(--t-small);color:var(--night-soft)}}
+
+/* lazylabs-ops#54 blind review: on desktop the H1 runs the full width (2 lines at 64px) and the rest of the copy sits
+   beside the sample card, so the first screen still reaches "How it works". CSS only; DOM order unchanged. */
+@media (min-width:961px){
+  .hero.hx .wrap{row-gap:0;align-items:start}
+  .hero.hx .hx-copy{display:contents}
+  .hero.hx .hx-copy>*{grid-column:1/8}
+  .hero.hx .hx-copy>h1{grid-column:1/-1;grid-row:1;max-width:none;margin-bottom:var(--s3)}
+  .hero.hx .hx-card{grid-column:8/13;grid-row:2/span 9}
+}
+.hero.hx .hx-copy .kicker{margin:var(--s3) 0 var(--s2)}
+
+@media (prefers-color-scheme:dark){.top .mark img{border-radius:var(--r-control);box-shadow:0 0 0 1px var(--rule)}}

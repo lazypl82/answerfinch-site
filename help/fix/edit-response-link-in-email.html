@@ -46,7 +46,7 @@
 <p>In the form, open <b>Settings</b>, then <b>Responses</b>, and turn on <b>Allow response editing</b>. Without it, respondents can't change what they sent, even with a link.</p>
 
 <h2>2. Get the link from this submission</h2>
-<p>In a form submit trigger, the new response is <code>e.response</code>, and <code>e.response.getEditResponseUrl()</code> returns the link for that response. Put it in the email body you send to the respondent. If response editing is off, the link opens a notice that editing is turned off.</p>
+<p>In a form submit trigger installed on the Google Form, the new response is <code>e.response</code>, and <code>e.response.getEditResponseUrl()</code> returns the link for that response. Put it in the email body you send to the respondent. If response editing is off, the link opens a notice that editing is turned off.</p>
 
 <h2>3. Send it only to the person who responded</h2>
 <p>The link lets anyone who has it change that response. Send it only to the respondent's own address, not to a team inbox or a shared list. For collecting a reliable address, see <a href="../personalized-confirmation-email.html">how to send a confirmation email to the respondent</a>.</p>

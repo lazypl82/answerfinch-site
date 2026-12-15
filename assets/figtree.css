@@ -64,7 +64,7 @@
   }
 }
 @media (prefers-color-scheme:dark){
-  :root{
+  :root:not([data-lz-scheme="light"]){   /* a page can stay light on purpose (the hub: its night scene is already dark) */
     --ground:#111113;
     --band:#161618;
     --paper:#19191c;

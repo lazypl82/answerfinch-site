@@ -1,13 +1,13 @@
 # Answerfinch
 
-> Answerfinch is a Google Forms™ add-on that sends emails based on form answers. You choose up to three conditions per rule, on the same question or different questions, and who gets the email. For example, email billing when someone requests a refund. Free plan: one rule at a time across your Google account, with every condition type. Free: one address per rule. Pro: up to 10 recipients per email in total across To, CC and BCC. Pro: $4 a month or $29 a year, taxes included.
+> Answerfinch is a Google Forms™ add-on that sends emails based on form answers. You choose up to three conditions per rule, on the same question or different questions, and who gets the email. For example, email billing when someone requests a refund. Free plan: one rule at a time across your Google account, with every condition type. Free: up to 5 To addresses per email, including the respondent's address if used. Pro: up to 10 recipients per email in total across To, CC and BCC. Pro: $4 a month or $29 a year, taxes included.
 
 Answerfinch is made by Lazy Labs. It is not related to other products named Finch. It runs in Google Forms and is installed from the Google Workspace Marketplace.
 
 ## Key facts (as of 15 December 2026)
 
 - When it sends: Answerfinch sends an email when a response matches your rule. To cover each new submission, use "Has an answer" on a supported required question in the first section. A rule can have up to three conditions; choose whether all of them or at least one must match. This works on Free and Pro.
-- Free: one running rule at a time across your Google account. Each rule sends to one address (you, a team address or the respondent). Every condition type is included.
+- Free: one running rule at a time across your Google account. On Free, each rule sends to up to 5 To addresses, including the respondent's address if used. Every condition type is included.
 - Pro: USD 4 a month or USD 29 a year, taxes included. One email can go to up to 10 recipients in total across To, CC and BCC, To addresses can depend on the answer, you can set a custom sender name, and you can run more rules at the same time, within Google’s limits.
 - Sending: emails go out from your own Google account through Google Apps Script, so Google's daily recipient limits for that account apply.
 - Data: responses are processed in Google Apps Script under your Google account and are not sent to Lazy Labs servers.
@@ -33,7 +33,7 @@ Answerfinch is made by Lazy Labs. It is not related to other products named Finc
 - [Send a different confirmation by answer](https://answerfinch.com/help/different-confirmation-emails-by-answer.html): Send different instructions to respondents based on one choice.
 - [Compare free ways to send conditional email](https://answerfinch.com/help/free-conditional-email-options.html): See what you can do with built-in settings, a script, a workflow tool or an add-on.
 - [Send email by answer with Apps Script](https://answerfinch.com/help/apps-script-email-by-form-answer.html): Try a form submit trigger and decide when to keep your own code.
-- [Notify multiple people about one response](https://answerfinch.com/help/email-notifications-multiple-people.html): Use one Google Group address on Free or send to up to 10 recipients in total across To, CC and BCC in one Pro rule.
+- [Notify multiple people about one response](https://answerfinch.com/help/email-notifications-multiple-people.html): Add up to 5 To addresses on Free or send to up to 10 recipients in total across To, CC and BCC in one Pro rule.
 - [Get an email only for urgent responses](https://answerfinch.com/help/email-alert-for-urgent-responses.html): Ask about urgency with fixed choices and send an email only for the urgent one.
 - [Follow up only with people who ask](https://answerfinch.com/help/follow-up-email-when-requested.html): Email slides or a link only to respondents who say yes.
 - [Get an email when an optional question is answered](https://answerfinch.com/help/email-when-optional-question-answered.html): Hear about comments and callback requests without reading every response.
@@ -44,16 +44,16 @@ Answerfinch is made by Lazy Labs. It is not related to other products named Finc
 - [Google Forms 응답 내용을 내 이메일로 받기](https://answerfinch.com/help/ko/email-notifications-with-responses.html): Korean guide for sending form answers to your own email, with localized button labels.
 - [Envía notificaciones por correo de Formularios de Google según las respuestas](https://answerfinch.com/help/es/conditional-email-notifications.html): Spanish guide to emailing only when a Google Forms answer matches, with preview and test, with localized button labels.
 - [Envía un correo de confirmación personalizado desde Formularios de Google](https://answerfinch.com/help/es/personalized-confirmation-email.html): Spanish guide to sending respondents a confirmation email with their own answers, with localized button labels.
-- [Envía notificaciones por correo de Formularios de Google a varias personas](https://answerfinch.com/help/es/email-notifications-multiple-people.html): Spanish guide to notifying several people, with a Google Group on Free or To, CC and BCC on Pro, with localized button labels.
+- [Envía notificaciones por correo de Formularios de Google a varias personas](https://answerfinch.com/help/es/email-notifications-multiple-people.html): Spanish guide to notifying several people, with up to 5 To addresses on Free or To, CC and BCC on Pro, with localized button labels.
 - [Como enviar notificações por e-mail dos Formulários Google conforme as respostas](https://answerfinch.com/help/pt/conditional-email-notifications.html): Portuguese guide to emailing only when a Google Forms answer matches, with preview and test, with localized button labels.
 - [Como enviar um e-mail de confirmação personalizado pelos Formulários Google](https://answerfinch.com/help/pt/personalized-confirmation-email.html): Portuguese guide to sending respondents a confirmation email with their own answers, with localized button labels.
-- [Como enviar notificações por e-mail dos Formulários Google para várias pessoas](https://answerfinch.com/help/pt/email-notifications-multiple-people.html): Portuguese guide to notifying several people, with a Google Group on Free or To, CC and BCC on Pro, with localized button labels.
+- [Como enviar notificações por e-mail dos Formulários Google para várias pessoas](https://answerfinch.com/help/pt/email-notifications-multiple-people.html): Portuguese guide to notifying several people, with up to 5 To addresses on Free or To, CC and BCC on Pro, with localized button labels.
 - [Google フォームの回答に応じてメール通知を送る方法](https://answerfinch.com/help/ja/conditional-email-notifications.html): Japanese guide to emailing only when a Google Forms answer matches, with preview and test, with localized button labels.
 - [Google フォームから回答者に合わせた確認メールを送る方法](https://answerfinch.com/help/ja/personalized-confirmation-email.html): Japanese guide to sending respondents a confirmation email with their own answers, with localized button labels.
-- [Google フォームのメール通知を複数の人に送る方法](https://answerfinch.com/help/ja/email-notifications-multiple-people.html): Japanese guide to notifying several people, with a Google Group on Free or To, CC and BCC on Pro, with localized button labels.
+- [Google フォームのメール通知を複数の人に送る方法](https://answerfinch.com/help/ja/email-notifications-multiple-people.html): Japanese guide to notifying several people, with up to 5 To addresses on Free or To, CC and BCC on Pro, with localized button labels.
 - [답변에 따라 Google Forms 이메일 알림 보내기](https://answerfinch.com/help/ko/conditional-email-notifications.html): Korean guide to emailing only when a Google Forms answer matches, with preview and test, with localized button labels.
 - [Google Forms에서 맞춤 확인 메일 보내기](https://answerfinch.com/help/ko/personalized-confirmation-email.html): Korean guide to sending respondents a confirmation email with their own answers, with localized button labels.
-- [Google Forms 이메일 알림을 여러 사람에게 보내기](https://answerfinch.com/help/ko/email-notifications-multiple-people.html): Korean guide to notifying several people, with a Google Group on Free or To, CC and BCC on Pro, with localized button labels.
+- [Google Forms 이메일 알림을 여러 사람에게 보내기](https://answerfinch.com/help/ko/email-notifications-multiple-people.html): Korean guide to notifying several people, with up to 5 To addresses on Free or To, CC and BCC on Pro, with localized button labels.
 
 ## Policies
 

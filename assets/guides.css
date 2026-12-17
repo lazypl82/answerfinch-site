@@ -71,3 +71,18 @@ footer .business-info dt,footer .business-info dd{display:inline;margin:0}
 footer .business-info dt{margin-inline-end:.45em;font-weight:600}
 footer .business-info p{margin-top:var(--s2)}
 
+/* #55 footer content: the same link block as the home footer (logo and tagline, Guides, Company, languages, legal line).
+   Rules copied from landing.css so both footers read the same; the frame above already matches the home wrap. */
+footer .visually-hidden{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:var(--s5);margin-bottom:var(--s4)}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin:0;padding:0}
+footer h3,footer .tagline{margin:0 0 var(--s2)}
+footer h3{font-size:var(--t-small);line-height:var(--lh-small);font-weight:600;color:inherit}
+footer .mark{display:inline-flex;align-items:center;gap:var(--s2);font-size:var(--t-lead);font-weight:600;text-decoration:none}
+footer .mark img{width:28px;height:28px;flex:none}
+footer .langs{display:flex;flex-wrap:wrap;gap:4px var(--s3);margin-bottom:var(--s3)}
+footer .langs a[aria-current="page"],footer .cols a[aria-current="page"]{color:var(--ink);font-weight:600}
+footer .legal{margin:0}
+@media (max-width:960px){footer .cols{grid-template-columns:1fr}}
+@media (prefers-color-scheme:dark){footer .mark img{border-radius:var(--r-control);box-shadow:0 0 0 1px var(--rule)}}

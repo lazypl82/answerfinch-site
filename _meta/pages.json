@@ -102,7 +102,7 @@
       "path": "/help/conditional-email-notifications.html",
       "type": "article",
       "priority": "0.8",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "translation_group": "conditional-email-notifications",
       "lang": "en",
       "jsonld": "article"
@@ -116,7 +116,7 @@
       "priority": "0.8",
       "title": "Envía notificaciones por correo de Formularios de Google según las respuestas | Answerfinch",
       "description": "Envía cada consulta de Formularios de Google a la persona adecuada de tu equipo con una regla de correo condicional. Revisa la vista previa con una respuesta, haz una prueba y consulta el registro de envíos.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -128,7 +128,7 @@
       "priority": "0.8",
       "title": "Como enviar notificações por e-mail dos Formulários Google conforme as respostas | Answerfinch",
       "description": "Encaminhe as solicitações recebidas pelos Formulários Google para a pessoa certa da equipe com uma regra de e-mail condicional. Veja a prévia de uma resposta, faça um teste e confira o histórico de envios.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -140,7 +140,7 @@
       "priority": "0.8",
       "title": "Google フォームの回答に応じてメール通知を送る方法 | Answerfinch",
       "description": "条件付きのメールルールで、Google フォームに届いた問い合わせを担当者に振り分ける方法。回答をもとにプレビューし、テストして、送信履歴を確認します。",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -152,7 +152,7 @@
       "priority": "0.8",
       "title": "답변에 따라 Google Forms 이메일 알림 보내기 | Answerfinch",
       "description": "조건부 이메일 규칙으로 Google Forms 문의를 알맞은 팀원에게 보내는 방법입니다. 응답으로 메일을 미리 보고, 테스트하고, 발송 기록을 확인하세요.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -174,7 +174,7 @@
       "priority": "0.8",
       "title": "Envía un correo de confirmación personalizado desde Formularios de Google | Answerfinch",
       "description": "Descubre cuándo basta con la copia de respuestas de Formularios de Google y cómo preparar una confirmación personalizada con Answerfinch.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -186,7 +186,7 @@
       "priority": "0.8",
       "title": "Como enviar um e-mail de confirmação personalizado pelos Formulários Google | Answerfinch",
       "description": "Saiba quando a cópia das respostas enviada pelos Formulários Google é suficiente e como preparar uma confirmação personalizada com o Answerfinch.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -198,7 +198,7 @@
       "priority": "0.8",
       "title": "Google フォームから回答者に合わせた確認メールを送る方法 | Answerfinch",
       "description": "Google フォームの回答のコピー送信で十分な場合と、Answerfinch で回答者に合わせた確認メールを用意する方法を説明します。",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -210,7 +210,7 @@
       "priority": "0.8",
       "title": "Google Forms에서 맞춤 확인 메일 보내기 | Answerfinch",
       "description": "Google Forms의 응답 사본만으로 충분한 경우를 확인하고, Answerfinch로 맞춤 확인 메일을 준비하는 방법을 알아보세요.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -395,8 +395,8 @@
       "type": "article",
       "priority": "0.8",
       "title": "Get Google Forms email notifications with responses included | Answerfinch",
-      "description": "Get Google Forms answers by email. Use Save a rule for my email for your first rule or choose which answers to include.",
-      "lastmod": "2026-12-16",
+      "description": "Get Google Forms answers by email. Start with Notify me or my team, or choose which answers to include with Insert answer.",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -408,7 +408,7 @@
       "priority": "0.8",
       "title": "Cómo recibir por correo las respuestas de Formularios de Google | Answerfinch",
       "description": "Recibe las respuestas de Formularios de Google en tu propio correo. Crea tu primera regla en Answerfinch y envíate un correo de prueba.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -420,7 +420,7 @@
       "priority": "0.8",
       "title": "Como receber respostas dos Formulários Google por e-mail | Answerfinch",
       "description": "Receba as respostas dos Formulários Google no seu e-mail. Crie a primeira regra no Answerfinch e envie um e-mail de teste para você.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -432,7 +432,7 @@
       "priority": "0.8",
       "title": "Google フォームの回答内容をメールで受け取る方法 | Answerfinch",
       "description": "Google フォームの回答内容を自分宛てにメールで受け取る設定方法。Answerfinch で最初のルールを作り、自分にテストメールを送信する手順を紹介します。",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -444,7 +444,7 @@
       "priority": "0.8",
       "title": "Google Forms 응답 내용을 내 이메일로 받기 | Answerfinch",
       "description": "Google Forms 응답 내용을 내 이메일로 받는 방법입니다. Answerfinch에서 첫 규칙을 만들고 내 주소로 테스트 메일을 보내 보세요.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {

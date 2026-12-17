@@ -9,18 +9,18 @@ An unregistered new page under help/ still fails the guards.
 
 # path (repo-relative) -> lastmod (YYYY-MM-DD)
 NEW_PAGES = {
-    'help/es/conditional-email-notifications.html': '2026-12-16',  # #54 nav
-    'help/pt/conditional-email-notifications.html': '2026-12-16',  # #54 nav
-    'help/ja/conditional-email-notifications.html': '2026-12-16',  # #54 nav
-    'help/ko/conditional-email-notifications.html': '2026-12-16',  # #54 nav
+    'help/es/conditional-email-notifications.html': '2026-12-17',  # #54 nav
+    'help/pt/conditional-email-notifications.html': '2026-12-17',  # #54 nav
+    'help/ja/conditional-email-notifications.html': '2026-12-17',  # #54 nav
+    'help/ko/conditional-email-notifications.html': '2026-12-17',  # #54 nav
     'help/es/email-notifications-multiple-people.html': '2026-12-17',  # #54 nav
     'help/pt/email-notifications-multiple-people.html': '2026-12-17',  # #54 nav
     'help/ja/email-notifications-multiple-people.html': '2026-12-17',  # #54 nav
     'help/ko/email-notifications-multiple-people.html': '2026-12-17',  # #54 nav
-    'help/es/personalized-confirmation-email.html': '2026-12-16',  # #54 nav
-    'help/pt/personalized-confirmation-email.html': '2026-12-16',  # #54 nav
-    'help/ja/personalized-confirmation-email.html': '2026-12-16',  # #54 nav
-    'help/ko/personalized-confirmation-email.html': '2026-12-16',  # #54 nav
+    'help/es/personalized-confirmation-email.html': '2026-12-17',  # #54 nav
+    'help/pt/personalized-confirmation-email.html': '2026-12-17',  # #54 nav
+    'help/ja/personalized-confirmation-email.html': '2026-12-17',  # #54 nav
+    'help/ko/personalized-confirmation-email.html': '2026-12-17',  # #54 nav
     'help/fix/namedvalues-undefined.html': '2026-12-15',  # #54 nav
     'help/fix/works-on-run-not-on-submit.html': '2026-12-15',  # #54 nav
     'help/fix/unverified-app-warning-trigger.html': '2026-12-15',  # #54 nav

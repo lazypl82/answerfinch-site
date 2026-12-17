@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Send Google Forms email notifications to multiple people | Answerfinch</title>
 <!-- meta:start -->
-<meta name="description" content="Send the same Google Forms response notification to multiple people. Use a Google Group address on Free or send one email to up to 10 people with To, CC and BCC on Pro.">
+<meta name="description" content="Send the same Google Forms response notification to multiple people. Add up to 5 To addresses on Free or send one email to up to 10 people with To, CC and BCC on Pro.">
 <link rel="canonical" href="https://answerfinch.com/help/email-notifications-multiple-people.html">
 <link rel="alternate" hreflang="en" href="https://answerfinch.com/help/email-notifications-multiple-people.html">
 <link rel="alternate" hreflang="es" href="https://answerfinch.com/help/es/email-notifications-multiple-people.html">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Answerfinch by Lazy Labs">
 <meta property="og:title" content="Send Google Forms email notifications to multiple people | Answerfinch">
-<meta property="og:description" content="Send the same Google Forms response notification to multiple people. Use a Google Group address on Free or send one email to up to 10 people with To, CC and BCC on Pro.">
+<meta property="og:description" content="Send the same Google Forms response notification to multiple people. Add up to 5 To addresses on Free or send one email to up to 10 people with To, CC and BCC on Pro.">
 <meta property="og:url" content="https://answerfinch.com/help/email-notifications-multiple-people.html">
 <meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -28,7 +28,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#FFFFFF">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Send Google Forms email notifications to multiple people", "inLanguage": "en", "url": "https://answerfinch.com/help/email-notifications-multiple-people.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-11-20T09:00:00+09:00", "dateModified": "2026-12-16T09:00:00+09:00"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Send Google Forms email notifications to multiple people", "inLanguage": "en", "url": "https://answerfinch.com/help/email-notifications-multiple-people.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-11-20T09:00:00+09:00", "dateModified": "2026-12-17T09:00:00+09:00"}</script>
 <!-- meta:end -->
 <link rel="preload" href="../assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
@@ -43,9 +43,9 @@
 </header>
 <main>
   <h1>Send Google Forms email notifications to multiple people</h1>
-  <p class="dek">In Google Forms™, you get built-in response alerts at your own address when you turn them on. Each form editor can turn on their own alerts. To notify people who don't edit the form, use one Google Group address on Free or send one email to up to 10 recipients across To, CC and BCC on Pro.</p>
+  <p class="dek">In Google Forms™, you get built-in response alerts at your own address when you turn them on. Each form editor can turn on their own alerts. To notify people who don't edit the form, add up to 5 To addresses on Free, or up to 10 recipients across To, CC and BCC on Pro. For a larger internal team list, you can use a Google Group address.</p>
   <p class="soft">By Lazy Labs. <time datetime="2026-11-30">November 30, 2026</time>. Steps checked against Answerfinch v10.</p>
-  <p>Free sends to one address per rule and can run one rule at a time across your Google account. In Pro, the 10-recipient limit counts To, CC and BCC together. Answer-based routing replaces the To list and keeps CC and BCC. When no route matches, set a default To address if you still want the email sent.</p>
+  <p>On Free, one email can go to up to 5 To addresses, including the respondent's address if you use it, and you can run one rule at a time across your Google account. In Pro, the 10-recipient limit counts To, CC and BCC together. Answer-based routing replaces the To list and keeps CC and BCC. When no route matches, set a default To address if you still want the email sent.</p>
 
   <section class="section">
     <h2>When everyone already edits the form</h2>
@@ -53,20 +53,23 @@
   </section>
 
   <section class="section">
-    <h2>Send one email to a Google Group on Free</h2>
-    <p>Use the group's email address if everyone should get the same message. You can do this with one rule on Free. On Free you can run one rule at a time across your Google account.</p>
-    <p>Ask the group owner to allow email posting and check <b>Who can post</b> for the Google account you use to send alerts. If that account is outside the group or its organization, make sure the group allows it to post from outside. See <a href="https://support.google.com/groups/answer/2464926?hl=en">Google's group settings</a>.</p>
-    <p>Ask members to choose <b>Each email</b> if they want every message in their own inbox. See <a href="https://support.google.com/groups/answer/9792489?hl=en">Google's subscription settings</a>.</p>
+    <h2>Set up the notification</h2>
+    <ol>
+      <li>Open Answerfinch from the form's add-on menu. If prompted, choose <b>Start in this form</b>. Choose <b>Notify me or my team</b>, or <b>New rule</b> if you already have rules here. If you see <b>Create rule on Free</b>, choose it to open the editor.</li>
+      <li>Enter a <b>Rule name</b>. For every new response, under <b>Condition</b>, pick a required question in the first section that everyone answers and choose <b>Has an answer</b>. If the form has a required question, <b>Notify me or my team</b> fills this in for you. To send for a specific answer, choose <b>Is equal to</b> and pick the answer instead.</li>
+      <li>Under <b>Recipient</b>, choose <b>This address</b> and type each address in the <b>Recipient address</b> box. On Free, you can add up to 5 To addresses. <b>Notify me or my team</b> starts with your own address, which counts toward the 5. To include the person who responded, choose <b>Respondent</b> and add up to 4 more addresses under <b>Additional To addresses</b>.</li>
+      <li>Write the subject and message. Use <b>Preview</b> to check the message. Before saving, review the subject and recipients.</li>
+      <li>Choose <b>Save</b> and review the summary. If you see <b>Save and start</b>, choose it to turn on alerts for new matching responses, or choose <b>Save only</b> to save without turning alerts on. Otherwise, choose <b>Save rule</b>. None of these options sends a test email.</li>
+    </ol>
+    <p>Everyone in the To list can see the other To addresses on the same email. For a private confirmation, set the respondent as the only recipient and leave CC and BCC empty.</p>
+    <p>On Pro, one email can go to up to 10 recipients in total across To, CC and BCC. Under <b>Pro delivery options</b>, add CC or BCC addresses. Every To address counts toward the 10.</p>
   </section>
 
   <section class="section">
-    <h2>Set up the notification</h2>
-    <ol>
-      <li>Open Answerfinch from the form's add-on menu. If prompted, choose <b>Start in this form</b>. Choose <b>Route emails by answer</b> or <b>New rule</b>. If you see <b>Create rule on Free</b>, choose it to open the editor.</li>
-      <li>Enter a <b>Rule name</b>. For every new response, under <b>Condition</b>, pick a required question in the first section that everyone answers. Choose <b>Has an answer</b>. To send for a specific answer, choose <b>Is equal to</b> and pick the answer instead.</li>
-      <li>Under <b>Recipient</b>, choose <b>This address</b> and enter the group address. Write the subject and message. Choose <b>Save</b> and review the summary. If you see <b>Save and start</b>, choose it to turn on alerts for new matching responses, or choose <b>Save only</b> to save without turning alerts on. Otherwise, choose <b>Save rule</b>. None of these options sends a test email.</li>
-    </ol>
-    <p>The steps above use one Google Group address on Free. On Pro, set up one rule for the same email. Under Pro delivery options, add extra To, CC or BCC addresses. The primary To address counts toward the limit of 10 recipients in total.</p>
+    <h2>Use a Google Group for a larger team list</h2>
+    <p>For a larger internal team list, enter one Google Group address under <b>This address</b>. Everyone in the group gets the same message, and the group address counts as one To address.</p>
+    <p>Ask the group owner to allow email posting and check <b>Who can post</b> for the Google account you use to send alerts. If that account is outside the group or its organization, make sure the group allows it to post from outside. See <a href="https://support.google.com/groups/answer/2464926?hl=en">Google's group settings</a>.</p>
+    <p>Ask members to choose <b>Each email</b> if they want every message in their own inbox. See <a href="https://support.google.com/groups/answer/9792489?hl=en">Google's subscription settings</a>.</p>
   </section>
 
   <section class="section">
@@ -79,7 +82,7 @@
   </section>
   <section class="section">
     <h2>Check who gets the email</h2>
-    <p>Make sure the rules you want to check are on and running. On Free, one rule runs at a time: to test the group rule, turn it on and choose <b>Switch rule</b> if Answerfinch asks.</p>
+    <p>Make sure the rules you want to check are on and running. On Free, one rule runs at a time: to test this rule, turn it on and choose <b>Switch rule</b> if Answerfinch asks.</p>
     <p>A test from <b>Send me a test</b> goes to you. To check the group or the individual addresses, submit a fresh sample response to a test form after you turn alerts on. Ask the recipients to check their inboxes. In <b>Send log</b>, <b>Sent</b> means Google accepted the email for sending.</p>
   </section>
 

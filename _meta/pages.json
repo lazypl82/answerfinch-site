@@ -14,7 +14,7 @@
       "title": "Answerfinch: Form Notifications & Email Routing for Google Forms",
       "description": "Answerfinch emails Google Forms™ responses based on answers to you, your team or the respondent. Free runs one rule at a time; Pro is $4 a month or $29 a year.",
       "jsonld": "software",
-      "lastmod": "2026-12-16"
+      "lastmod": "2026-12-17"
     },
     {
       "file": "es/index.html",
@@ -25,7 +25,7 @@
       "priority": "0.9",
       "title": "Answerfinch: notificaciones y correos según la respuesta en Formularios de Google",
       "description": "Answerfinch manda correos de Formularios de Google™ según las respuestas: a ti, a tu equipo o a quien respondió. Una regla gratis a la vez; Pro, 4 USD al mes.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-17",
       "jsonld": "software"
     },
     {
@@ -37,7 +37,7 @@
       "priority": "0.9",
       "title": "Answerfinch: notificações e e-mails conforme a resposta nos Formulários Google",
       "description": "O Answerfinch envia e-mails dos Formulários Google™ conforme as respostas: para você, sua equipe ou quem respondeu. Uma regra grátis por vez; Pro, US$ 4/mês.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-17",
       "jsonld": "software"
     },
     {
@@ -49,7 +49,7 @@
       "priority": "0.9",
       "title": "Answerfinch：Google フォームの回答通知とメール振り分け",
       "description": "Answerfinch は、Google フォーム™ の回答内容に応じて、ご自身、チーム、回答者本人へ自動でメールを送るアドオンです。無料プランは同時に1件のルール、Pro は月額 US$4 または年額 US$29 です。",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-17",
       "jsonld": "software"
     },
     {
@@ -61,7 +61,7 @@
       "priority": "0.9",
       "title": "Answerfinch: 구글 폼(Google 설문지) 응답 자동 메일 알림",
       "description": "Answerfinch는 구글 폼(Google 설문지) 답변에 따라 나, 팀원, 응답자에게 메일을 자동으로 보내는 부가기능입니다. 무료 플랜은 규칙을 한 번에 1개, Pro는 월 US$4 또는 연 US$29입니다.",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-17",
       "jsonld": "software"
     },
     {
@@ -72,7 +72,7 @@
       "priority": "0.7",
       "title": "Answerfinch Changelog",
       "description": "See dated Answerfinch releases, including Pro delivery options, editor changes and how to check the build running in Google Forms.",
-      "lastmod": "2026-12-15",
+      "lastmod": "2026-12-17",
       "jsonld": "webpage"
     },
     {
@@ -86,7 +86,7 @@
       "path": "/help/faq.html",
       "priority": "0.8",
       "jsonld": "faq",
-      "lastmod": "2026-12-16"
+      "lastmod": "2026-12-17"
     },
     {
       "file": "help/email-notifications-not-working.html",
@@ -160,7 +160,7 @@
       "path": "/help/personalized-confirmation-email.html",
       "type": "article",
       "priority": "0.8",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "translation_group": "personalized-confirmation-email",
       "lang": "en",
       "jsonld": "article"
@@ -218,7 +218,7 @@
       "path": "/help/conditional-email-recipes.html",
       "type": "article",
       "priority": "0.8",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -235,7 +235,7 @@
       "type": "article",
       "priority": "0.8",
       "description": "What to check when you pick a Google Forms email add-on. Compare plan limits, conditions and recipients, with dates and product sources.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -245,7 +245,7 @@
       "priority": "0.8",
       "title": "Email different people based on Google Forms checkbox answers | Answerfinch",
       "description": "Route Google Forms checkbox answers with one Pro rule. Combine matching To addresses within the limit of 10 recipients across To, CC and BCC.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -265,7 +265,7 @@
       "priority": "0.8",
       "title": "Free ways to send conditional emails from Google Forms | Answerfinch",
       "description": "Compare ways to send email when a Google Forms answer matches. Check built-in settings, Apps Script, Workspace Studio, workflow tools and add-ons.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -275,7 +275,7 @@
       "priority": "0.8",
       "title": "Send email based on a Google Forms answer with Apps Script | Answerfinch",
       "description": "Write a form-bound Apps Script that sends an email when a Google Forms answer matches. Test a form submit trigger and decide when to use an add-on.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -333,8 +333,8 @@
       "type": "article",
       "priority": "0.8",
       "title": "Send Google Forms email notifications to multiple people | Answerfinch",
-      "description": "Send the same Google Forms response notification to multiple people. Use a Google Group address on Free or send one email to up to 10 people with To, CC and BCC on Pro.",
-      "lastmod": "2026-12-16",
+      "description": "Send the same Google Forms response notification to multiple people. Add up to 5 To addresses on Free or send one email to up to 10 people with To, CC and BCC on Pro.",
+      "lastmod": "2026-12-17",
       "translation_group": "email-notifications-multiple-people",
       "lang": "en",
       "jsonld": "article"
@@ -347,8 +347,8 @@
       "type": "article",
       "priority": "0.8",
       "title": "Envía notificaciones por correo de Formularios de Google a varias personas | Answerfinch",
-      "description": "Envía la misma notificación de respuestas de Formularios de Google a varias personas. Usa la dirección de un grupo de Google en el plan gratuito o envía un correo a hasta 10 personas con Para, CC y CCO en Pro.",
-      "lastmod": "2026-12-16",
+      "description": "Envía la misma notificación de respuestas de Formularios de Google a varias personas. Añade hasta 5 direcciones en Para en el plan gratuito o envía un correo a hasta 10 personas con Para, CC y CCO en Pro.",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -359,8 +359,8 @@
       "type": "article",
       "priority": "0.8",
       "title": "Como enviar notificações por e-mail dos Formulários Google para várias pessoas | Answerfinch",
-      "description": "Envie a mesma notificação de resposta dos Formulários Google para várias pessoas. Use o endereço de um Grupo do Google no plano gratuito ou envie um e-mail para até 10 pessoas com Para, Cc e Cco no Pro.",
-      "lastmod": "2026-12-16",
+      "description": "Envie a mesma notificação de resposta dos Formulários Google para várias pessoas. Adicione até 5 endereços em Para no plano gratuito ou envie um e-mail para até 10 pessoas com Para, Cc e Cco no Pro.",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -371,8 +371,8 @@
       "type": "article",
       "priority": "0.8",
       "title": "Google フォームのメール通知を複数の人に送る方法 | Answerfinch",
-      "description": "Google フォームの同じ回答通知を複数の人に送る方法。無料プランでは Google グループのアドレスを使い、Pro では To・CC・BCC で 1 通のメールを最大 10 人に送れます。",
-      "lastmod": "2026-12-16",
+      "description": "Google フォームの同じ回答通知を複数の人に送る方法。無料プランでは宛先（To）を最大 5 件、Pro では To・CC・BCC で 1 通のメールを最大 10 人に送れます。",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -383,8 +383,8 @@
       "type": "article",
       "priority": "0.8",
       "title": "Google Forms 이메일 알림을 여러 사람에게 보내기 | Answerfinch",
-      "description": "같은 Google Forms 응답 알림을 여러 사람에게 보내세요. 무료 플랜에서는 Google 그룹 주소를 쓰고, Pro에서는 받는 사람·참조·숨은 참조를 합쳐 최대 10명에게 메일 한 통을 보낼 수 있습니다.",
-      "lastmod": "2026-12-16",
+      "description": "같은 Google Forms 응답 알림을 여러 사람에게 보내세요. 무료 플랜에서는 받는 사람(To)을 최대 5명까지, Pro에서는 받는 사람·참조·숨은 참조를 합쳐 최대 10명에게 메일 한 통을 보낼 수 있습니다.",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {

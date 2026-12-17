@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Google Forms script emails you instead of the person who filled in the form | Answerfinch</title>
+<!-- meta:start -->
+<meta name="description" content="You wrote a script to send each respondent a confirmation, but the email keeps going to your own address, or to nobody. Here&#x27;s where the respondent&#x27;s address comes from and the usual reasons the script reads the wrong one.">
+<link rel="canonical" href="https://answerfinch.com/help/fix/script-emails-you-not-respondent.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Answerfinch by Lazy Labs">
+<meta property="og:title" content="Your Google Forms script emails you instead of the person who filled in the form | Answerfinch">
+<meta property="og:description" content="You wrote a script to send each respondent a confirmation, but the email keeps going to your own address, or to nobody. Here&#x27;s where the respondent&#x27;s address comes from and the usual reasons the script reads the wrong one.">
+<meta property="og:url" content="https://answerfinch.com/help/fix/script-emails-you-not-respondent.html">
+<meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="icon" type="image/svg+xml" href="/assets/answerfinch-mark.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#FFFFFF">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
+<!-- meta:end -->
+<link rel="preload" href="../../assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="/assets/figtree.css">
+<link rel="stylesheet" href="/assets/guides.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="../../"><img src="../../assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a>
+  <nav><a href="../" aria-current="page">Guides</a><a href="../../index.html#pricing">Pricing</a><a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=fix-script-emails-you-not-respondent">Install</a></nav>
+</header>
+<main>
+<p class="kicker">Guide</p>
+<h1>Your Google Forms script emails you instead of the person who filled in the form</h1>
+<p class="dek">You wrote a script to send each respondent a confirmation, but the email keeps going to your own address, or to nobody. Here's where the respondent's address comes from and the usual reasons the script reads the wrong one.</p>
+<blockquote class="original-question"><p>Original question: <a href="https://stackoverflow.com/questions/33472437">Stack Overflow #33472437</a> (about 7,000 views as of December 2026). The accepted <a href="https://stackoverflow.com/a/33477789">answer</a> points at the form's email collection setting; the asker later found that reading the address from the submit event fixed it.</p></blockquote>
+<p class="soft">Last updated: December 14, 2026</p>
+
+<h2>1. Is the form collecting email addresses?</h2>
+<p>In the form, open <b>Settings</b> → <b>Responses</b> → <b>Collect email addresses</b>. If it's set to <b>Do not collect</b>, the script has no respondent address to read. <b>Verified</b> uses the address of the Google account that submitted; <b>Responder input</b> uses whatever address the person typed.</p>
+
+<h2>2. Read the address from this submission, not from all responses</h2>
+<p>Code that loops over <code>form.getResponses()</code> reads every response ever submitted, often starting with your own test entries. In a form submit trigger, read only the new one: inside <code>function onFormSubmit(e)</code>, use <code>e.response.getRespondentEmail()</code>.</p>
+<p>If you run this from the editor instead of a real submission, <code>e</code> is undefined; see <a href="namedvalues-undefined.html">why e is missing</a>.</p>
+
+<h2>3. Don't use the account running the script</h2>
+<p>An installable trigger runs as the account that created it. Calls that describe the script's user, such as <code>Session.getEffectiveUser()</code>, give you that account, not the respondent.</p>
+
+<h2>4. If the email is a question in your form</h2>
+<p>If you ask for the address in a short-answer question instead, read that question's answer from <code>e.response.getItemResponses()</code>. Typed addresses aren't verified, so check the format before sending.</p>
+
+<h2>5. Responses go to a spreadsheet?</h2>
+<p>With a spreadsheet trigger, the address is in the row's email column, for example <code>e.namedValues['Email Address']</code>. The column name follows the form's language, so check the header in your sheet.</p>
+
+<blockquote><p>If you'd rather not maintain a script, <a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=fix-script-emails-you-not-respondent">Answerfinch</a> is a Google Forms™ add-on listed on the Google Workspace Marketplace. It can send a confirmation to the address the form collected or to the address entered in an email question. Free runs one rule at a time per Google account.</p></blockquote>
+
+  <section class="section" id="related">
+    <h2>Related guides</h2>
+    <ul>
+      <li><a href="namedvalues-undefined.html">Why <code>e</code> or <code>e.namedValues</code> is missing in a Google Forms email script</a></li>
+      <li><a href="works-on-run-not-on-submit.html">Your Google Forms email script works when you click Run, but not when someone submits the form</a></li>
+      <li><a href="../personalized-confirmation-email.html">Personalized confirmation emails</a></li>
+      <li><a href="../">All guides</a></li>
+    </ul>
+  </section>
+
+  </main>
+<footer>
+  Answerfinch is made by Lazy Labs, Republic of Korea. Support: <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> · <a href="../../support.html">Support</a> · <a href="/changelog/">Changelog</a> · <a href="/privacy.html#data-permissions">Data &amp; permissions</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../terms.html">Terms</a><br>
+  Google Forms is a trademark of Google LLC.
+  <!-- business-info:start -->
+  <section class="business-info" id="business-info" aria-labelledby="business-info-title">
+    <h2 id="business-info-title">Business information</h2>
+    <dl>
+      <div><dt>Business name</dt><dd><span lang="ko">레이지 랩스(Lazy Labs)</span></dd></div>
+      <div><dt>Representative</dt><dd><span lang="ko">임승혁</span></dd></div>
+      <div><dt>Business and complaints address</dt><dd><span lang="ko">경기도 부천시 소사구 소삼로10번길 6</span></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+8250219452027">0502-1945-2027</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:support@answerfinch.com">support@answerfinch.com</a></dd></div>
+      <div><dt>Business registration no.</dt><dd>289-24-02816</dd></div>
+      <div><dt>Web hosting</dt><dd>GitHub, Inc. (GitHub Pages)</dd></div>
+      <div><dt>Korean mail-order business registration</dt><dd>Currently exempt</dd></div>
+    </dl>
+    <p><a href="/terms.html" hreflang="en">Terms of Service</a></p>
+  </section>
+  <!-- business-info:end -->
+</footer>
+</body>
+</html>

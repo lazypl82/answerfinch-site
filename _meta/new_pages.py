@@ -26,6 +26,7 @@ NEW_PAGES = {
     'help/fix/unverified-app-warning-trigger.html': '2026-12-15',  # #54 nav
     'help/fix/daily-email-limit-reached.html': '2026-12-15',  # #54 nav
     'help/fix/edit-response-link-in-email.html': '2026-12-15',
+    'help/fix/script-emails-you-not-respondent.html': '2026-12-14',
 }
 
 

@@ -513,7 +513,7 @@
       "priority": "0.8",
       "title": "Get an email only for urgent Google Forms responses | Answerfinch",
       "description": "Google Forms can email you about every response. To get an email only when someone marks a request urgent, ask with fixed choices and filter on that answer.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -523,7 +523,7 @@
       "priority": "0.8",
       "title": "Send a Google Forms follow-up email only to people who ask | Answerfinch",
       "description": "Email slides, a link or next steps only to the Google Forms respondents who ask for them. Check Google's response receipts first, then filter on a yes answer.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {

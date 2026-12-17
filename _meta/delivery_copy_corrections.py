@@ -480,6 +480,13 @@ DATED = [
     ('2026-12-17', 'help/ja/email-notifications-with-responses.html', '<li>通知をオンにせずに保存した場合は、「<b>ルールの操作</b>」（⋮）から「<b>プレビューとテスト</b>」を選び、', '<li>ルールがオフで、「<b>ルールの操作</b>」（⋮）に「<b>プレビューとテスト</b>」が表示されている場合は、それを選び、'),
     ('2026-12-17', 'help/ko/email-notifications-with-responses.html', '<li>알림을 켜지 않고 저장했다면 규칙 오른쪽의 <b>규칙 메뉴</b>(⋮)에서 <b>미리 보고 테스트하기</b>를 선택해', '<li>규칙이 꺼져 있고 규칙 오른쪽의 <b>규칙 메뉴</b>(⋮)에 <b>미리 보고 테스트하기</b>가 보이면 선택해'),
     ('2026-12-17', 'help/personalized-confirmation-email.html', 'When it looks right, choose Save, check the summary, and choose Save rule.', 'When it looks right, choose Save and check the summary. If you see Save and start, choose it to turn on alerts, or choose Save only to save the rule without starting alerts. Otherwise, choose Save rule.'),
+    # 2026-12-17 YouTube guide videos (P5uxcwD7CV0 73s, ZiajdcGkUcY, vW-AAs5bnbw, X5YZLKzAdwk 66s) unlinked: all show the v26 first screen (HQ 12/17: no screens that differ from the app).
+    ('2026-12-17', 'help/conditional-email-notifications.html', '<p class="soft">Prefer to watch? <a href="https://www.youtube.com/watch?v=P5uxcwD7CV0">Watch the 73-second video on YouTube</a>, with captions in English, Korean, Japanese, Spanish and Portuguese. It uses a refund example. The steps are the same for sales.</p>\n', ''),
+    ('2026-12-17', 'help/email-alert-for-urgent-responses.html', '  <p class="soft">Prefer to watch? <a href="https://www.youtube.com/watch?v=vW-AAs5bnbw">Watch the 66-second video on YouTube</a>, with captions in English, Korean, Japanese, Spanish and Portuguese.</p>\n', ''),
+    ('2026-12-17', 'help/follow-up-email-when-requested.html', '  <p class="soft">Prefer to watch? <a href="https://www.youtube.com/watch?v=X5YZLKzAdwk">Watch the 66-second video on YouTube</a>, with captions in English, Korean, Japanese, Spanish and Portuguese.</p>\n', ''),
+    ('2026-12-17', 'help/personalized-confirmation-email.html', '<p class="soft">Prefer to watch? <a href="https://www.youtube.com/watch?v=ZiajdcGkUcY">Watch the 66-second video on YouTube</a>, with captions in English, Korean, Japanese, Spanish and Portuguese.</p>\n', ''),
+    ('2026-12-17', 'help/email-alert-for-urgent-responses.html', '"dateModified": "2026-12-16T09:00:00+09:00"', '"dateModified": "2026-12-17T09:00:00+09:00"'),
+    ('2026-12-17', 'help/follow-up-email-when-requested.html', '"dateModified": "2026-12-16T09:00:00+09:00"', '"dateModified": "2026-12-17T09:00:00+09:00"'),
 ]
 
 

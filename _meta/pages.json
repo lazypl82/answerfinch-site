@@ -255,7 +255,7 @@
       "priority": "0.8",
       "title": "Send different Google Forms confirmation emails based on an answer | Answerfinch",
       "description": "Send different confirmation emails to Google Forms respondents. Write one message for each answer and check both messages before you share the form.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     },
     {
@@ -533,7 +533,7 @@
       "priority": "0.8",
       "title": "Get an email when someone answers an optional Google Forms question | Answerfinch",
       "description": "Most people skip optional questions. Get an email only when someone writes in one, such as a comment or a callback request, instead of reading every response.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "jsonld": "article"
     }
   ],

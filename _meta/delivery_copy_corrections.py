@@ -487,6 +487,15 @@ DATED = [
     ('2026-12-17', 'help/personalized-confirmation-email.html', '<p class="soft">Prefer to watch? <a href="https://www.youtube.com/watch?v=ZiajdcGkUcY">Watch the 66-second video on YouTube</a>, with captions in English, Korean, Japanese, Spanish and Portuguese.</p>\n', ''),
     ('2026-12-17', 'help/email-alert-for-urgent-responses.html', '"dateModified": "2026-12-16T09:00:00+09:00"', '"dateModified": "2026-12-17T09:00:00+09:00"'),
     ('2026-12-17', 'help/follow-up-email-when-requested.html', '"dateModified": "2026-12-16T09:00:00+09:00"', '"dateModified": "2026-12-17T09:00:00+09:00"'),
+    # v28 #60 A′ third start button label in guides (copy-source-af-route-label.md, Acrux PASS). Merge only when v28 is public; re-date then.
+    ('2026-12-17', 'help/different-confirmation-emails-by-answer.html', 'Choose <b>Route emails by answer</b>', 'Choose <b>Email if an answer matches</b>'),
+    ('2026-12-17', 'help/email-alert-for-urgent-responses.html', 'Choose <b>Route emails by answer</b>', 'Choose <b>Email if an answer matches</b>'),
+    ('2026-12-17', 'help/email-recipients-by-checkbox-answer.html', 'Choose <b>Route emails by answer</b>', 'Choose <b>Email if an answer matches</b>'),
+    ('2026-12-17', 'help/email-when-optional-question-answered.html', 'Choose <b>Route emails by answer</b>', 'Choose <b>Email if an answer matches</b>'),
+    ('2026-12-17', 'help/follow-up-email-when-requested.html', 'Choose <b>Route emails by answer</b>', 'Choose <b>Email if an answer matches</b>'),
+    ('2026-12-17', 'help/conditional-email-notifications.html', 'choose Route emails by answer or New rule', 'choose Email if an answer matches or New rule'),
+    ('2026-12-17', 'help/different-confirmation-emails-by-answer.html', '"dateModified": "2026-12-16T09:00:00+09:00"', '"dateModified": "2026-12-17T09:00:00+09:00"'),
+    ('2026-12-17', 'help/email-when-optional-question-answered.html', '"dateModified": "2026-12-16T09:00:00+09:00"', '"dateModified": "2026-12-17T09:00:00+09:00"'),
 ]
 
 

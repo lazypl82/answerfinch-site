@@ -6,7 +6,7 @@ Answerfinch is made by Lazy Labs. It is not related to other products named Finc
 
 ## Key facts (as of 15 December 2026)
 
-- When it sends: Answerfinch sends an email when a response matches your rule. To cover each new submission, use "Has an answer" on a supported required question in the first section. A rule can have up to three conditions; choose whether all of them or at least one must match. This works on Free and Pro.
+- When it sends: Answerfinch sends an email when a response matches your rule. To cover each new submission, choose Every response. A rule can have up to three conditions; choose whether all of them or at least one must match. This works on Free and Pro.
 - Free: one running rule at a time across your Google account. On Free, each rule sends to up to 5 To addresses, including the respondent's address if used. Every condition type is included.
 - Pro: USD 4 a month or USD 29 a year, taxes included. One email can go to up to 10 recipients in total across To, CC and BCC, To addresses can depend on the answer, you can set a custom sender name, and you can run more rules at the same time, within Google’s limits.
 - Sending: emails go out from your own Google account through Google Apps Script, so Google's daily recipient limits for that account apply.

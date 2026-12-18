@@ -57,16 +57,12 @@
       <div class="hx-copy">
         <h1 id="hero-title">Google&nbsp;フォーム™ の回答がルールに合うと、メールを送ります</h1>
         <p class="kicker">Google フォームのアドオン</p>
-        <p class="lede">回答がルールに合うと、回答内容を記載したメールを送ります。無料プランでは、1件のルールでご自身、チームのアドレス、回答者本人のいずれか1つに送信できます。Pro では、To・CC・BCC を合わせて最大10件の宛先に送信できます。</p>
+        <p class="lede">回答がルールに合うと、回答内容を記載したメールを送ります。無料プランでは、1件のルールで宛先（To）を最大5件まで指定できます（回答者のアドレスを使う場合はそれも含む）。Pro では、To・CC・BCC を合わせて最大10件の宛先に送信できます。</p>
         <div class="cta">
           <a class="btn-primary" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-ja" hreflang="en">無料でインストール</a>
           <a class="text-action" href="#how">使い方を見る</a>
         </div>
         <figure class="hx-real"><img src="/assets/rule-card-ja.webp" width="536" height="262" alt="Answerfinch サイドバーのルールカード：お問い合わせの種類が返金なら billing@example.test に送信（サンプルデータ）。"><figcaption>Answerfinch サイドバーのルール。例のデータです。</figcaption></figure>
-        <a class="hx-demo" href="https://youtu.be/nmmAfdP8hsQ?cc_load_policy=1&amp;cc_lang_pref=ja" target="_blank" rel="noopener" hreflang="en" aria-label="YouTube で30秒のデモを見る（日本語字幕、新しいタブで開きます）">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>
-          <span>30秒のデモを見る（日本語字幕）</span>
-        </a>
         <p class="cta-note">無料プラン：同時に実行できるルールは1件。Pro：月額 US$4 または年額 US$29。</p>
         <p class="business-info-link"><a href="/ja/tokushoho.html">特定商取引法に基づく表記</a></p>
         <ul class="hx-trust">
@@ -109,12 +105,12 @@
       <div class="section-head"><h2 id="how-title">1分でルールを設定</h2>
       <p class="sub">フォームのアドオンメニューから Answerfinch を開きます。スプレッドシートもコードも不要です。</p></div>
       <ol class="steps" role="list">
-        <li><h3>送る条件を選ぶ</h3><p>質問と、一致させる回答を選びます（例：「お問い合わせの種類」が「返金」）。新しい回答をすべて対象にするには、最初のセクションにある対応している種類の必須質問で「回答がある」を選びます。</p></li>
+        <li><h3>送る条件を選ぶ</h3><p>特定の回答のときに送るには、「条件に合うとき」を選んでから、質問と一致させる回答を選びます（例：「お問い合わせの種類」が「返金」）。新しい回答ごとに送るには、「すべての回答」を選びます。</p></li>
         <li><h3>宛先を選ぶ</h3><p>指定したアドレス、ご自身、またはフォームに回答した人に送れます。</p></li>
         <li><h3>保存・有効化・テスト</h3><p>メールをプレビューしてルールを保存します。ルールを有効にしたら、「ルールの操作」（⋮）の「自分にテストを送る」でテストします。</p></li>
       </ol>
       <figure class="editor narrow">
-        <div class="shot"><img src="/assets/v10/editor-ja.png" width="1520" height="1240" loading="lazy" alt="Answerfinch のルール編集画面。条件：「お問い合わせの種類」が「返金」に一致する。宛先：指定したアドレス billing@example.test。下に件名と本文があり、右側のプレビューにはこの回答で送られるメールが表示されています。"></div>
+        <div class="shot"><img src="/assets/v10/editor-ja.png" width="1520" height="1480" loading="lazy" alt="Answerfinch のルール編集画面。条件：「お問い合わせの種類」が「返金」に一致する。宛先：指定したアドレス billing@example.test。下に件名と本文があり、右側のプレビューにはこの回答で送られるメールが表示されています。"></div>
         <figcaption class="shot-caption">ルール編集画面では、保存する前にメールの内容を確認できます。サンプルのフォームです。</figcaption>
       </figure>
     </div>
@@ -129,7 +125,7 @@
           <thead><tr><th scope="col"><span class="visually-hidden">機能</span></th><th scope="col">Google フォームの通知</th><th scope="col" class="us">Answerfinch</th></tr></thead>
           <tbody>
             <tr><th scope="row">メール本文に回答内容を記載</th><td class="them"><span class="m-label">Google フォーム：</span>新しい回答があったという通知</td><td class="us"><span class="m-label">Answerfinch：</span>選んだ質問への回答</td></tr>
-            <tr><th scope="row">メールの受信者</th><td class="them"><span class="m-label">Google フォーム：</span>通知をオンにしたフォームの編集者</td><td class="us"><span class="m-label">Answerfinch：</span>無料：1件の宛先。Pro：To・CC・BCC を合わせて最大10件</td></tr>
+            <tr><th scope="row">メールの受信者</th><td class="them"><span class="m-label">Google フォーム：</span>通知をオンにしたフォームの編集者</td><td class="us"><span class="m-label">Answerfinch：</span>無料：宛先（To）は最大5件（回答者のアドレスを使う場合はそれも含む）。Pro：To・CC・BCC を合わせて最大10件</td></tr>
             <tr><th scope="row">回答ごとに別の宛先</th><td class="them"><span class="m-label">Google フォーム：</span>非対応</td><td class="us"><span class="m-label">Answerfinch：</span>Pro：1件のルールで回答ごとに To の宛先を指定</td></tr>
             <tr><th scope="row">独自の件名と本文</th><td class="them"><span class="m-label">Google フォーム：</span>非対応</td><td class="us"><span class="m-label">Answerfinch：</span>対応</td></tr>
             <tr><th scope="row">回答者への確認メール</th><td class="them"><span class="m-label">Google フォーム：</span>メールアドレスを収集している場合は、回答のコピー</td><td class="us"><span class="m-label">Answerfinch：</span>自分で書いたメッセージと回答内容</td></tr>
@@ -154,7 +150,7 @@
 
   <section id="pricing" class="tint" aria-labelledby="pricing-title">
     <div class="wrap narrow">
-      <div class="section-head"><h2 id="pricing-title">料金</h2><p class="sub">1件のルールから無料で始められます。必要になったら Pro に変更できます。無料プランの宛先はルールごとに1件、Pro は1通あたり To・CC・BCC の合計で最大10件です。</p></div>
+      <div class="section-head"><h2 id="pricing-title">料金</h2><p class="sub">1件のルールから無料で始められます。必要になったら Pro に変更できます。無料プランの宛先（To）は1通あたり最大5件（回答者のアドレスを含む）、Pro は1通あたり To・CC・BCC の合計で最大10件です。</p></div>
       <div class="plans">
         <div class="card plan">
           <h3>無料プラン</h3>
@@ -162,7 +158,7 @@
           <p class="price-note">カード登録不要</p>
           <ul>
             <li>同時に実行できるルールは1件</li>
-            <li>メール本文に回答内容を記載、宛先はルールごとに1件</li>
+            <li>メール本文に回答内容を記載、宛先（To）は最大5件</li>
             <li>プレビュー、テストメール、送信履歴</li>
           </ul>
           <a class="btn-primary" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-ja" hreflang="en">無料でインストール</a>

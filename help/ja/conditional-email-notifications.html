@@ -28,7 +28,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#FFFFFF">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Google フォームの回答に応じてメール通知を送る方法", "inLanguage": "ja", "url": "https://answerfinch.com/help/ja/conditional-email-notifications.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-12-06T09:00:00+09:00", "dateModified": "2026-12-14T09:00:00+09:00"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Google フォームの回答に応じてメール通知を送る方法", "inLanguage": "ja", "url": "https://answerfinch.com/help/ja/conditional-email-notifications.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-12-06T09:00:00+09:00", "dateModified": "2026-12-18T09:00:00+09:00"}</script>
 <!-- meta:end -->
 <link rel="preload" href="/assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
@@ -39,7 +39,7 @@
 <body>
 <header class="top">
   <a class="mark" href="/"><img src="/assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a>
-  <nav><a href="/help/" hreflang="en" aria-current="page">ガイド</a><a href="/index.html#pricing">料金</a><a href="/install">インストール</a></nav>
+  <nav><a class="hide-sm" href="/ja/#how">使い方</a><a href="/help/" hreflang="en" aria-current="page">ガイド</a><a href="/index.html#pricing">料金</a><a href="/install">インストール</a></nav>
 </header>
 <main>
 <p class="kicker">ガイド</p>
@@ -55,11 +55,10 @@
 <p>この例では、<b>お問い合わせの種類</b>という必須のラジオボタンの質問を追加し、選択肢を「営業」と「サポート」にします。メールに回答を載せたい場合は、<b>お名前</b>と<b>お問い合わせ内容</b>の質問も追加します。次に、自分でサンプルの回答を 1 件送信します。「営業」を選び、名前は「佐藤」、お問い合わせ内容は「見積もりをお願いします」とします。この回答をメールのプレビューに使います。</p>
 <p class="soft">回答があるたびにメールを受け取るだけでよければ、Google フォームの「回答」→「その他」→「新しい回答についてのメール通知を受け取る」で設定できます。詳しくは <a href="https://support.google.com/docs/answer/139706?hl=ja">Google のヘルプページ</a>をご覧ください。Answerfinch は、回答によってメールを送るかどうかを変えたい場合や、メールに回答を載せたい場合に使います。</p>
 
-<p class="soft">動画で確認したい方は、<a href="https://www.youtube.com/watch?v=P5uxcwD7CV0">YouTube の 73 秒の動画</a>をご覧ください。英語、韓国語、日本語、スペイン語、ポルトガル語の字幕があります。動画は返金の例ですが、営業の場合も手順は同じです。</p>
 
 <h2>1. ルールを作る</h2>
-<p>フォームのアドオンメニューから Answerfinch を開きます。「このフォームを接続」が表示されたら、「このフォームで始める」を選びます。このガイドの営業向けのルールを作るには、「回答に合う担当者に送る」または「新しいルール」を選びます。「無料でルールを作成」が表示されたら、それを選んで編集画面を開きます。変更したいルールがすでにある場合は、そのルールの「ルールの操作」（⋮）を開き、「ルールを編集」を選びます。</p>
-<p>最初のルールを設定していて、回答を自分宛てにメールで受け取りたい場合は、「<b>自分宛てのルールを保存</b>」が表示されていればそれを選びます。通知はオンにならず、ルールだけが保存されます。次に「<b>プレビューとテスト</b>」が表示されていればそれを選び、メールを確認してから「<b>通知をオンにしてテスト送信</b>」を選びます。詳しくは<a href="email-notifications-with-responses.html#email-me-every-response">回答内容をメールで受け取る設定方法</a>をご覧ください。</p>
+<p>フォームのアドオンメニューから Answerfinch を開きます。「このフォームを接続」が表示されたら、「このフォームで始める」を選びます。このガイドの営業向けのルールを作るには、「回答が条件に合えばメールを送る」または「新しいルール」を選びます。「無料でルールを作成」が表示されたら、それを選んで編集画面を開きます。変更したいルールがすでにある場合は、そのルールの「ルールの操作」（⋮）を開き、「ルールを編集」を選びます。</p>
+<p>回答を自分やチームにメールで受け取るだけでよい場合は、代わりに「<b>自分やチームに通知する</b>」を選びます。自分のアドレスと、対応している質問の回答があらかじめ入った本文で編集画面が開きます。詳しくは<a href="email-notifications-with-responses.html#email-me-every-response">回答内容をメールで受け取る設定方法</a>をご覧ください。</p>
 <ul class="ruled">
   <li><span class="k">ルール名</span><span class="v">営業問い合わせの通知</span></li>
   <li><span class="k">条件</span><span class="v">お問い合わせの種類、一致する、営業</span></li>
@@ -98,14 +97,15 @@
 <p><em>送信履歴（記録は例です）。</em></p>
 
 <h2>別の送り先を追加する</h2>
-<p>1 件のルールには条件が 1 つあり、メールを 1 通送ります。「サポート」の問い合わせを別の宛先に送るには、「新しいルール」を選んでサポート用のルールを作ります。フォームに回答した本人にメールを送るには、確認メールのルールを作ります。Google フォームのメールアドレス収集がオフになっている場合や、Answerfinch がその設定を確認できない場合は、保存する前に、回答者のメールアドレスが入る質問を選ぶ必要があります。</p>
+<p>1 件のルールには条件を 3 つまで設定できます。「条件を追加」を選び、「すべての条件に一致」か「いずれかの条件に一致」を選びます。たとえば、お問い合わせの種類が「営業」で、かつお問い合わせ内容に「見積もり」を含むときだけ、営業担当にメールを送れます。「いずれかの条件に一致」を選ぶと、少なくとも 1 つの条件が一致すれば送ります。Free と Pro のどちらでも使えます。複数の条件が一致しても、各ルールが一致した回答 1 件につき自動で送るメールは 1 通です。</p>
+<p>「サポート」の問い合わせを別の宛先に送るには、「新しいルール」を選んでサポート用のルールを作ります。フォームに回答した本人にメールを送るには、確認メールのルールを作ります。Google フォームのメールアドレス収集がオフになっている場合や、Answerfinch がその設定を確認できない場合は、保存する前に、回答者のメールアドレスが入る質問を選ぶ必要があります。</p>
 <p>無料プランでは、同時に実行されるルールは 1 件です。Pro は月額 US$4 または年額 US$29（税込）で、Google の上限と Answerfinch の保存容量の上限の範囲内で、アカウント内のフォーム全体でより多くのルールを実行できます。</p>
 
 <h2>メールが届かない場合</h2>
 <p>正しい Google アカウントでログインしているか、フォームの通知がオンになっているか、ルールが有効か（無料プランの場合は、実行するルールとして選択されているかも）、回答がルールの値と本当に一致しているかを確認してください。サイドバーに通知の再接続が必要と表示されたら、「通知を再接続」を選びます。再接続しても、それまでの回答がさかのぼって処理されることはありません。送信履歴で、まだ再送信できる記録を探してください。</p>
 <p>再送信する前に、送信履歴の内容を確認してください。「不明」は、最初のメールが実際には送信されていた可能性があることを示します。そのため、再送信すると 2 通届くことがあります。再送信では、元のメールを保存したコピーではなく、現在の回答とルールが使われます。</p>
 <p>送信履歴は各フォームで最新 200 件まで保存され、表示や再送信ができるのは過去 30 日以内の記録です。どちらか先に達した上限が適用されます。回答の送信から 48 時間を超えてから Answerfinch がその回答を検知した場合、自動では送信されません。</p>
-<p>お困りの場合は <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> までメールでご連絡ください。どの手順か、アプリのバージョン、エラーコード（表示された場合）、UTC での時刻をお知らせください。フォームの回答、宛先のアドレス、ライセンスキーは送らないでください。2営業日以内に返信します。</p>
+<p>お困りの場合は <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> までメールでご連絡ください。どの手順か、アプリのバージョン、エラーコード（表示された場合）、UTC での時刻をお知らせください。フォームの回答、宛先のアドレス、ライセンスキーは送らないでください。1営業日以内にメールで返信します。</p>
   <section class="section" id="related">
     <h2>関連ガイド</h2>
     <ul>

@@ -64,10 +64,6 @@
           <a class="text-action" href="#how">See how it works</a>
         </div>
         <figure class="hx-real"><img src="/assets/rule-card-en.webp" width="536" height="262" alt="Rule card in the Answerfinch sidebar: when Request type is Refund, send to billing@example.test (example data)."><figcaption>Your rule in the Answerfinch sidebar. Example data.</figcaption></figure>
-        <a class="hx-demo" href="https://youtu.be/nmmAfdP8hsQ" target="_blank" rel="noopener" aria-label="Watch the 30-second demo on YouTube (opens in a new tab)">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>
-          <span>Watch the 30-second demo</span>
-        </a>
         <p class="cta-note">Free: one rule at a time. Pro: $4/month or $29/year.</p>
         <p class="business-info-link"><a href="#business-info">Business information</a></p>
         <ul class="hx-trust">
@@ -110,12 +106,12 @@
       <div class="section-head"><h2 id="how-title">Set up a rule in a minute</h2>
       <p class="sub">Open Answerfinch from the Add-ons menu in your form. No spreadsheet, no code.</p></div>
       <ol class="steps" role="list">
-        <li><h3>Choose when to send</h3><p>Pick a question and the answer to match, such as “Request type is Refund.” To match each new submission, set “Has an answer” on a supported required question in the first section.</p></li>
+        <li><h3>Choose when to send</h3><p>For specific answers, choose “When answers match”, then pick a question and the answer to match, such as “Request type is Refund.” To match each new submission, choose “Every response”.</p></li>
         <li><h3>Choose who gets it</h3><p>Send to a fixed address, to yourself, or to the person who filled in the form.</p></li>
         <li><h3>Save, turn on, test</h3><p>Preview and save the rule. Turn it on, then send yourself a test from the rule menu.</p></li>
       </ol>
       <figure class="editor narrow">
-        <div class="shot"><img src="assets/v10/editor-en.png" width="1520" height="1240" loading="lazy" alt="The Answerfinch rule editor. Condition: Request type is equal to Refund. Recipient: this address, billing@example.test. The email subject and message are below, and a preview on the right shows the email this response would send."></div>
+        <div class="shot"><img src="assets/v10/editor-en.png" width="1520" height="1480" loading="lazy" alt="The Answerfinch rule editor. Condition: Request type is equal to Refund. Recipient: this address, billing@example.test. The email subject and message are below, and a preview on the right shows the email this response would send."></div>
         <figcaption class="shot-caption">The rule editor shows the email before you save it. Sample form.</figcaption>
       </figure>
     </div>
@@ -130,7 +126,7 @@
           <thead><tr><th scope="col"><span class="visually-hidden">Feature</span></th><th scope="col">Google Forms notifications</th><th scope="col" class="us">Answerfinch</th></tr></thead>
           <tbody>
             <tr><th scope="row">Answers in the email</th><td class="them"><span class="m-label">Google Forms: </span>A new-response alert</td><td class="us"><span class="m-label">Answerfinch: </span>The answers you choose</td></tr>
-            <tr><th scope="row">Who gets the email</th><td class="them"><span class="m-label">Google Forms: </span>Form editors who turn notifications on</td><td class="us"><span class="m-label">Answerfinch: </span>Free: one recipient. Pro: up to 10 across To, CC and BCC</td></tr>
+            <tr><th scope="row">Who gets the email</th><td class="them"><span class="m-label">Google Forms: </span>Form editors who turn notifications on</td><td class="us"><span class="m-label">Answerfinch: </span>Free: up to 5 To addresses, including the respondent's if used. Pro: up to 10 across To, CC and BCC</td></tr>
             <tr><th scope="row">Different people for different answers</th><td class="them"><span class="m-label">Google Forms: </span>No</td><td class="us"><span class="m-label">Answerfinch: </span>Pro: choose To addresses by answer within one rule</td></tr>
             <tr><th scope="row">Your own subject and message</th><td class="them"><span class="m-label">Google Forms: </span>No</td><td class="us"><span class="m-label">Answerfinch: </span>Yes</td></tr>
             <tr><th scope="row">Confirmation to the person who answered</th><td class="them"><span class="m-label">Google Forms: </span>A copy of their responses, if you collect email addresses</td><td class="us"><span class="m-label">Answerfinch: </span>Your message, with their answers</td></tr>
@@ -138,6 +134,7 @@
           </tbody>
         </table>
       </div>
+      <p class="fine">With Failure emails on, Answerfinch can email a summary of recorded sending problems, up to one per account in 24 hours, when Google's sending quota allows. If the sidebar detects disconnected alerts, it warns you and offers Reconnect alerts.</p>
     </div>
   </section>
 
@@ -155,7 +152,7 @@
 
   <section id="pricing" class="tint" aria-labelledby="pricing-title">
     <div class="wrap narrow">
-      <div class="section-head"><h2 id="pricing-title">Pricing</h2><p class="sub">Start free with one rule. Upgrade when you need more. Free: one address per rule. Pro: up to 10 recipients per email in total across To, CC and BCC.</p></div>
+      <div class="section-head"><h2 id="pricing-title">Pricing</h2><p class="sub">Start free with one rule. Upgrade when you need more. Free: up to 5 To addresses per email, including the respondent's address if used. Pro: up to 10 recipients per email across To, CC and BCC.</p></div>
       <div class="plans">
         <div class="card plan">
           <h3>Free</h3>
@@ -163,7 +160,7 @@
           <p class="price-note">No card needed</p>
           <ul>
             <li>One rule running at a time</li>
-            <li>Answers in the email, one address per rule</li>
+            <li>Answers in the email, up to 5 To addresses</li>
             <li>Preview, test email and send log</li>
           </ul>
           <a class="btn-primary" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-en">Install free</a>
@@ -176,6 +173,7 @@
             <li>Many rules running at once</li>
             <li>Across every form in your Google account</li>
             <li>Up to 10 recipients per email across To, CC and BCC</li>
+            <li>Custom sender display name and Reply-To address</li>
             <li>Everything in Free</li>
           </ul>
           <a class="text-action" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-en">Start free, upgrade later</a>

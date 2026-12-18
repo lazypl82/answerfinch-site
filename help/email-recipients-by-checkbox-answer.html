@@ -23,7 +23,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#FFFFFF">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Email different people based on Google Forms checkbox answers", "inLanguage": "en", "url": "https://answerfinch.com/help/email-recipients-by-checkbox-answer.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-11-19T09:00:00+09:00", "dateModified": "2026-12-14T09:00:00+09:00"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Email different people based on Google Forms checkbox answers", "inLanguage": "en", "url": "https://answerfinch.com/help/email-recipients-by-checkbox-answer.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-11-19T09:00:00+09:00", "dateModified": "2026-12-18T09:00:00+09:00"}</script>
 <!-- meta:end -->
 <link rel="preload" href="../assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
@@ -34,11 +34,11 @@
 <body>
 <header class="top">
   <a class="mark" href="../"><img src="../assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a>
-  <nav><a href="./" aria-current="page">Guides</a><a href="../index.html#pricing">Pricing</a><a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=email-recipients-by-checkbox-answer">Install</a></nav>
+  <nav><a class="hide-sm" href="/#how">How it works</a><a href="./" aria-current="page">Guides</a><a href="../index.html#pricing">Pricing</a><a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=email-recipients-by-checkbox-answer">Install</a></nav>
 </header>
 <main>
   <h1>Email different people based on Google Forms checkbox answers</h1>
-  <p class="dek">On Pro, one rule can route a checkbox response to its matching To addresses, within the limit of 10 recipients in total across To, CC and BCC. The example below uses separate rules for teams that need different messages. On Free, each rule sends to one address, and you can run only one rule at a time across your Google account.</p>
+  <p class="dek">On Pro, one rule can route a checkbox response to its matching To addresses, within the limit of 10 recipients in total across To, CC and BCC. The example below uses separate rules for teams that need different messages. For a fixed team list on Free, add up to 5 To addresses, and you can run only one rule at a time across your Google account. Sending to a different team depending on the answer needs Pro.</p>
   <p class="soft">By Lazy Labs. <time datetime="2026-11-30">November 30, 2026</time>. Steps checked against Answerfinch v10.</p>
 
   <section class="section">
@@ -55,7 +55,7 @@
     <h2>Set up the routes</h2>
     <p>If you see <b>Create rule on Free</b> when you open a new rule, choose it to open the editor. You can choose which rule runs after you save.</p>
     <ol>
-      <li>Open Answerfinch from the add-on menu in the form. If prompted, choose <b>Start in this form</b>. Choose <b>Route emails by answer</b>, or <b>New rule</b> if you already saved a rule in this form.</li>
+      <li>Open Answerfinch from the add-on menu in the form. If prompted, choose <b>Start in this form</b>. Choose <b>Email if an answer matches</b>, or <b>New rule</b> if you already saved a rule in this form.</li>
       <li>Enter “Facilities requests” in <b>Rule name</b>. Under <b>Condition</b>, pick “What do you need?” Choose <b>Is one of</b>, open the value list and tick Room setup. Under <b>Recipient</b>, choose <b>This address</b> and enter the facilities address. Write the subject and message. Choose <b>Save</b> and review the summary. If you see <b>Save and start</b>, choose it to turn on alerts for new matching responses, or choose <b>Save only</b> to save without turning alerts on. Otherwise, choose <b>Save rule</b>. None of these options sends a test email.</li>
       <li>Choose <b>New rule</b> and enter “AV requests” in <b>Rule name</b>. Pick the same question. Choose <b>Is one of</b> and tick Microphone and Projector. Set <b>This address</b> to the AV address. Write the subject and message. Choose <b>Save</b> and review the summary. If you see <b>Save and start</b>, choose it to turn on alerts for new matching responses, or choose <b>Save only</b> to save without turning alerts on. Otherwise, choose <b>Save rule</b>. None of these options sends a test email.</li>
     </ol>
@@ -94,7 +94,7 @@
 </main>
 <footer>
   Answerfinch is made by Lazy Labs, Republic of Korea. Support: <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> · <a href="../support.html">Support</a> · <a href="/changelog/">Changelog</a> · <a href="/privacy.html#data-permissions">Data &amp; permissions</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a><br>
-  We reply within 2 business days.<br>
+  We reply by email within 1 business day.<br>
   Google Forms is a trademark of Google LLC.
   <!-- business-info:start -->
   <section class="business-info" id="business-info" aria-labelledby="business-info-title">

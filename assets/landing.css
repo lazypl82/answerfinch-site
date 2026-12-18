@@ -20,7 +20,11 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px;box-shadow:0 0 0
 .wrap{max-width:1200px;margin-inline:auto;padding-inline:max(var(--s4),4vw)}
 .wrap.narrow{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--s4)}
 .wrap.narrow .section-head{grid-column:1/-1}
-.wrap.narrow>:is(.table-wrap,.plans,.fine,.withdrawal-notice){grid-column:1/9}
+/* 2026-12-18 lazylabs-ops#48: the table and the plans use the full content width; what follows them keeps the section head's two columns. */
+.wrap.narrow>:is(.table-wrap,.plans){grid-column:1/-1}
+.wrap.narrow>:is(.cta,.plans+.fine){grid-column:1/7}
+.wrap.narrow>:is(.cta+.fine,.withdrawal-notice){grid-column:7/13}
+.wrap.narrow>.cta{margin-top:var(--s4);align-self:start}
 section[id]{scroll-margin-top:84px}
 
 .top{position:sticky;top:0;z-index:10;background:var(--ground);border-bottom:1px solid var(--rule-strong)}
@@ -151,7 +155,7 @@ footer .business-info p{margin-top:var(--s2)}
   .hx-copy,.hx-card,.section-head h2,.section-head .sub{grid-column:1/-1}
   .hx-card{width:100%;max-width:560px}
   #how .wrap,.case-list{grid-template-columns:1fr}
-  .wrap.narrow>:is(.table-wrap,.plans,.fine,.withdrawal-notice){grid-column:1/-1}
+  .wrap.narrow>:is(.cta,.fine,.plans+.fine,.cta+.fine,.withdrawal-notice){grid-column:1/-1}
   .editor{margin-top:var(--s4)}
   .section-head{gap:var(--s2)}
   .top nav .hide-sm{display:none}
@@ -182,15 +186,9 @@ footer .business-info p{margin-top:var(--s2)}
 }
 
 /* 2026-12-07 night scene (principles v7; Answerfinch's own version of the hub's direction D).
-   Answerfinch: ink night, the response → rule → email card is the one lit object, and the fold sits at the top-right
-   like the corner of a letter. CSS only. Copy, links, ids and order unchanged. */
-@property --af-f{syntax:'<length>';inherits:true;initial-value:0px}
-.hero.night{--F:clamp(60px,8vh,104px);--af-f:var(--F);position:relative;background:var(--night);color:var(--night-body);
- clip-path:polygon(0 0,calc(100% - var(--af-f)) 0,100% var(--af-f),100% 100%,0 100%);animation:af-fold .9s cubic-bezier(.3,.7,.15,1) .6s both}
-@keyframes af-fold{from{--af-f:0px}to{--af-f:var(--F)}}
-@media (prefers-reduced-motion:reduce){.hero.night{animation:none}}
-.hero.night .flap{position:absolute;top:0;right:0;width:var(--af-f);height:var(--af-f);pointer-events:none;
- background:linear-gradient(225deg,transparent 0 calc(50% - .75px),var(--night-rule) calc(50% - .75px) calc(50% + .75px),var(--night-2) calc(50% + .75px))}
+   Answerfinch: ink night, the response → rule → email card is the one lit object. The folded corner was
+   removed on 2026-12-18 (lazylabs-ops#48), as on the hub and Pollfold. CSS only. Copy, links, ids and order unchanged. */
+.hero.night{background:var(--night);color:var(--night-body)}
 .hero.night h1{color:var(--night-ink)}
 .hero.night .kicker,.hero.night .cta-note,.hero.night .hx-trust li{color:var(--night-soft)}
 /* 2026-12-14 one-second test: the "what / for whom" line (Add-on for Google Forms) reads at a glance; layout only, no copy change. */
@@ -208,10 +206,7 @@ footer .business-info p{margin-top:var(--s2)}
 /* 2026-12-08: the card is the one lit object in both colour schemes. In dark mode the page tokens turn dark, so the
    card re-scopes the light tokens; otherwise its #202124 text sat on a dark --paper and disappeared (founder report). */
 .hero.night .hx-card{--paper:#ffffff;--ground:#fbfaf8;--ink:#18181b;--body:#3b3a37;--soft:#64615a;--rule:#e2ded4;color-scheme:light}
-/* In dark mode the folded corner reveals a near-identical dark page and reads as a smudge, so the fold is off there. */
-@media(prefers-color-scheme:dark){.hero.night{clip-path:none;animation:none}.hero.night .flap{display:none}}
 .hero.night .hx-ex{color:var(--night-soft)}
-@media (max-width:760px){.hero.night h1{padding-right:calc(var(--F) * .9)}}
 
 /* 2026-12-14 lazylabs-ops#48: real rule card in the first screen on phones (the sample card sits below the fold there). */
 .hx-real{display:none}

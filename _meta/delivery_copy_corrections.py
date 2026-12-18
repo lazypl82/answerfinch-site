@@ -593,6 +593,12 @@ DATED = [
     ('2026-12-18', 'ko/index.html', 'Answerfinch는 구글 폼(Google 설문지) 답변에 따라 나, 팀원, 응답자에게 메일을 자동으로 보내는 부가기능입니다. 무료 플랜은 규칙을 한 번에 1개, Pro는 월 US$4 또는 연 US$29입니다.', 'Answerfinch는 구글 폼(Google 설문지™) 답변에 따라 나, 팀원, 응답자에게 메일을 자동으로 보내는 부가기능입니다. 무료 플랜은 규칙을 한 번에 1개, Pro는 월 US$4 또는 연 US$29입니다.'),
     ('2026-12-18', 'help/index.html', 'Answerfinch, a Google Forms add-on by Lazy Labs', 'Answerfinch, a Google Forms™ add-on by Lazy Labs'),
     ('2026-12-18', 'help/faq.html', 'Answerfinch, a Google Forms add-on by Lazy Labs', 'Answerfinch, a Google Forms™ add-on by Lazy Labs'),
+    # lazylabs-ops#48: one more install button, right after the comparison table. Same label and link as the hero button.
+    ('2026-12-18', 'index.html', '        </table>\n      </div>\n', '        </table>\n      </div>\n      <div class="cta"><a class="btn-primary" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-en">Install free</a></div>\n'),
+    ('2026-12-18', 'es/index.html', '        </table>\n      </div>\n', '        </table>\n      </div>\n      <div class="cta"><a class="btn-primary" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-es" hreflang="en">Instalar gratis</a></div>\n'),
+    ('2026-12-18', 'pt/index.html', '        </table>\n      </div>\n', '        </table>\n      </div>\n      <div class="cta"><a class="btn-primary" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-pt" hreflang="en">Instalar grátis</a></div>\n'),
+    ('2026-12-18', 'ja/index.html', '        </table>\n      </div>\n', '        </table>\n      </div>\n      <div class="cta"><a class="btn-primary" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-ja" hreflang="en">無料でインストール</a></div>\n'),
+    ('2026-12-18', 'ko/index.html', '        </table>\n      </div>\n', '        </table>\n      </div>\n      <div class="cta"><a class="btn-primary" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-ko" hreflang="en">무료로 설치</a></div>\n'),
 ]
 
 

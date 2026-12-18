@@ -95,8 +95,8 @@ class Experience(unittest.TestCase):
     def test_guides_use_native_summary_and_open_first_group(self):
         current = Path('help/index.html').read_text()
         self.assertEqual(re.findall(r'<details class="section experience-fold"( open)?>\s*<summary><h2>([^<]+)</h2></summary>', current),
-                         [(' open', 'Get started'), ('', 'Use cases'), ('', 'Compare')])
-        self.assertEqual(current.count('</details>'), 3)
+                         [(' open', 'Get started'), ('', 'Use cases'), ('', 'Compare'), ('', 'Fix your own script')])
+        self.assertEqual(current.count('</details>'), 4)
 
 
 if __name__ == '__main__':

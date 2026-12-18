@@ -55,6 +55,15 @@ Answerfinch is made by Lazy Labs. It is not related to other products named Finc
 - [Google Forms에서 맞춤 확인 메일 보내기](https://answerfinch.com/help/ko/personalized-confirmation-email.html): Korean guide to sending respondents a confirmation email with their own answers, with localized button labels.
 - [Google Forms 이메일 알림을 여러 사람에게 보내기](https://answerfinch.com/help/ko/email-notifications-multiple-people.html): Korean guide to notifying several people, with up to 5 To addresses on Free or To, CC and BCC on Pro, with localized button labels.
 
+## Fix your own Google Forms email script
+
+- [Your script emails you, not the respondent](https://answerfinch.com/help/fix/script-emails-you-not-respondent.html): Where the respondent's address comes from and why a script can read the wrong one.
+- [Your script works on Run but not on submit](https://answerfinch.com/help/fix/works-on-run-not-on-submit.html): What to check, in order, when real submissions send nothing.
+- [e or e.namedValues is missing](https://answerfinch.com/help/fix/namedvalues-undefined.html): Two different causes, and how the error message tells you which to check first.
+- [“Service invoked too many times for one day: email”](https://answerfinch.com/help/fix/daily-email-limit-reached.html): What counts toward Google's daily email limit and how to send less.
+- [“Google hasn't verified this app”](https://answerfinch.com/help/fix/unverified-app-warning-trigger.html): Why the warning can appear when you save a trigger and what to check before you continue.
+- [Add an “edit your response” link to the email](https://answerfinch.com/help/fix/edit-response-link-in-email.html): Where the link comes from and what has to be on for it to work.
+
 ## Policies
 
 - [Privacy policy](https://answerfinch.com/privacy.html)

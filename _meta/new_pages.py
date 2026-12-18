@@ -25,7 +25,7 @@ NEW_PAGES = {
     'help/fix/works-on-run-not-on-submit.html': '2026-12-15',  # #54 nav
     'help/fix/unverified-app-warning-trigger.html': '2026-12-15',  # #54 nav
     'help/fix/daily-email-limit-reached.html': '2026-12-15',  # #54 nav
-    'help/fix/edit-response-link-in-email.html': '2026-12-18',  # lazylabs-ops#52 JSON-LD
+    'help/fix/edit-response-link-in-email.html': '2026-12-15',
 }
 
 

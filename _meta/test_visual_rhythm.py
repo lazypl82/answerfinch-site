@@ -50,21 +50,13 @@ class Surface(HTMLParser):
 
 class VisualRhythm(unittest.TestCase):
     def test_copy_links_assets_and_anchors_do_not_change(self):
-        for path in HOMES + GUIDES:
+        for path in GUIDES:  # The homes were rebuilt on 2026-12-18: _meta/test_home.py.
             with self.subTest(path=path):
                 if is_new(path.as_posix()):
                     continue  # Registered in _meta/new_pages.py: no baseline text exists to pin.
                 # The 2026-12-05 delivery-copy corrections and internal-link changes are the only approved changes since the baseline.
                 source = approved(path.as_posix(), baseline(path))
-                if path in HOMES:
-                    # Approved visual order: the same platform label follows the same H1.
-                    source, moved = re.subn(r'(<p class="kicker">[^\n]+</p>)\s+(<h1 id="hero-title">[^\n]+</h1>)', r'\2\n\1', source, count=1)
-                    self.assertEqual(moved, 1, path)
                 current = path.read_text()
-                if path in HOMES:
-                    current = re.sub(r'<figure class="hx-card experience-sample" aria-labelledby="sample-preview-caption">\s*'
-                                     r'<figcaption class="experience-sample-caption" id="sample-preview-caption">[^<]+</figcaption>\s*'
-                                     r'<div role="img" (aria-label="[^"]+")>', r'<figure class="hx-card" role="img" \1>', current)
                 before, after = Surface(source), Surface(current)
                 self.assertEqual(after.copy, before.copy)
                 self.assertEqual(after.links, before.links)

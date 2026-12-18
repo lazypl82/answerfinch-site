@@ -18,34 +18,10 @@ def before(path):
 
 
 class Experience(unittest.TestCase):
-    def test_sample_distinct_from_live_preview_in_all_languages(self):
-        expected = {
-            "index.html": "Sample · no email is sent",
-            "es/index.html": "Ejemplo · no se envía ningún correo",
-            "ja/index.html": "サンプル · メールは送信されません",
-            "ko/index.html": "예시 · 메일을 보내지 않아요",
-            "pt/index.html": "Exemplo · nenhum e-mail é enviado",
-        }
-        for path in HOMES:
-            with self.subTest(path=path):
-                text = path.read_text()
-                sample = re.search(r'<figure class="hx-card experience-sample".*?</figure>', text, re.S)[0]
-                self.assertIn(f'id="sample-preview-caption">{expected[str(path)]}</figcaption>', sample)
-                self.assertIn('aria-labelledby="sample-preview-caption"', sample)
-                self.assertNotRegex(sample, r'<(?:a|button|form|input)\b')
-                self.assertRegex(sample, r'<div role="img" aria-label="[^"]+">')
-                old_label = re.search(r'<figure class="hx-card" role="img" (aria-label="[^"]+")>', before(path))[1]
-                self.assertIn(old_label, sample)
-
     def test_billing_keeps_existing_pricing_without_an_unconfirmed_change(self):
-        for path in HOMES:
+        for path in HOMES:  # Prices, limits and legal notes on the homes: _meta/test_home.py.
             with self.subTest(path=path):
-                zone = r'<section id="pricing".*?</section>'
-                current = re.search(zone, path.read_text(), re.S)[0]
-                # Approved, dated corrections (delivery_copy_corrections.DATED) are the only allowed changes.
-                old = re.search(zone, corrected(str(path), before(path)), re.S)[0]
-                self.assertEqual(current, old)
-                self.assertNotIn('change-notice', current)  # No customer's effective date is known to the public site.
+                self.assertNotIn('change-notice', path.read_text())  # No customer's effective date is known to the public site.
         for name in ('install/index.html', 'thank-you.html', 'terms.html', 'ko/terms.html',
                      'privacy.html', 'ko/privacy.html', 'ja/tokushoho.html', 'sitemap.xml', 'robots.txt'):
             expected = before(name)

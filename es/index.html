@@ -51,77 +51,18 @@
   </div>
 </header>
 
-<main>
-  <section class="hero hx night" aria-labelledby="hero-title">
-    <div class="wrap">
-      <div class="hx-copy">
-        <h1 id="hero-title">Avisa a la persona indicada según la respuesta</h1>
-        <p class="kicker">Complemento para Formularios de Google™</p>
-        <p class="lede">Elige si el correo va a ti, a tu equipo o a quien respondió.</p>
-        <div class="cta">
-          <a class="btn-primary" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-es" hreflang="en">Instalar gratis</a>
-          <a class="text-action" href="#how">Ver cómo funciona</a>
-        </div>
-        <figure class="hx-real"><img src="/assets/rule-card-es.webp" width="536" height="298" alt="Tarjeta de regla en la barra lateral de Answerfinch: si Tipo de consulta es Reembolso, enviar a billing@example.test (datos de ejemplo)."><figcaption>Tu regla en la barra lateral de Answerfinch. Datos de ejemplo.</figcaption></figure>
-        <p class="cta-note">Plan gratuito: una regla a la vez. Pro: 4&nbsp;USD/mes o 29&nbsp;USD/año.</p>
-        <p class="business-info-link"><a href="#business-info">Información del negocio</a></p>
-        <ul class="hx-trust">
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Z"/></svg>Funciona en tu cuenta de Google</li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 10h18"/></svg>Sin tarjeta para empezar</li>
-        </ul>
-      </div>
-
-      <figure class="hx-card experience-sample" aria-labelledby="sample-preview-caption">
-        <figcaption class="experience-sample-caption" id="sample-preview-caption">Ejemplo · no se envía ningún correo</figcaption>
-        <div role="img" aria-label="Ejemplo: una respuesta del formulario Contacto con tipo de consulta Reembolso cumple la regla «Tipo de consulta es Reembolso», así que un correo con las respuestas llega a billing@example.test. Más reglas con Pro: presupuestos a sales@ y consultas de soporte a help@.">
-          <div class="hx-resp" aria-hidden="true">
-            <div class="hx-head"><span class="hx-form-ico"></span><b>Contacto</b><span class="hx-time">Nueva respuesta · ahora mismo</span></div>
-            <dl class="hx-rows">
-              <div class="hit"><dt>Tipo de consulta</dt><dd><span class="hx-val">Reembolso</span></dd></div>
-              <div><dt>Número de pedido</dt><dd>ORD&#8209;1042</dd></div>
-              <div><dt>Nombre del cliente</dt><dd>Lucía Rivera</dd></div>
-            </dl>
-          </div>
-          <div class="hx-rule" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M12 4v13m0 0-5-5m5 5 5-5"/></svg>
-            <span class="hx-chip">Si <b>Tipo de consulta</b> es <b>Reembolso</b>, enviar a&nbsp;<b>billing@</b></span>
-          </div>
-          <div class="hx-mail" aria-hidden="true">
-            <div class="hx-subj"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg><div><p>Reembolso de ORD&#8209;1042</p><p class="hx-to">para billing@example.test</p></div></div>
-            <div class="hx-text">
-              <p>Lucía Rivera solicita el reembolso del pedido ORD&#8209;1042.</p>
-              <p>Tipo de consulta: <b>Reembolso</b><br>Número de pedido: ORD&#8209;1042</p>
-            </div>
-          </div>
-          <div class="hx-more" aria-hidden="true"><span class="hx-more-l">Más reglas con <span class="hx-pro">Pro</span></span><span class="hx-pill">Presupuesto → sales@</span><span class="hx-pill">Soporte → help@</span></div>
-        </div>
-      </figure>
-    </div>
-    <span class="flap" aria-hidden="true"></span>
-  </section>
-
-  <section id="how" class="tint" aria-labelledby="how-title">
-    <div class="wrap">
-      <div class="section-head"><h2 id="how-title">Configura una regla en un minuto</h2>
-      <p class="sub">Abre Answerfinch desde el menú de complementos de tu formulario. Sin hojas de cálculo ni código.</p></div>
-      <ol class="steps" role="list">
-        <li><h3>Elige cuándo enviar</h3><p>Para respuestas concretas, elige «Con condiciones» y después una pregunta y la respuesta que debe coincidir, como «Tipo de consulta es Reembolso». Para incluir cada respuesta nueva, elige «Cada respuesta».</p></li>
-        <li><h3>Elige quién lo recibe</h3><p>Envía las respuestas a una dirección fija, a tu propio correo o a quien completó el formulario.</p></li>
-        <li><h3>Guarda, activa y prueba</h3><p>Revisa la vista previa y guarda la regla. Actívala y elige «Enviarme una prueba» en «Acciones de la regla» (⋮).</p></li>
-      </ol>
-      <figure class="editor narrow">
-        <div class="shot"><img src="/assets/v10/editor-es.png" width="1520" height="1480" loading="lazy" alt="El editor de reglas de Answerfinch. Condición: Tipo de consulta es igual a Reembolso. Destinatario: Esta dirección, billing@example.test. Debajo están el asunto y el mensaje, y a la derecha una vista previa muestra el correo que enviaría esta respuesta."></div>
-        <figcaption class="shot-caption">El editor de reglas muestra el correo antes de guardarlo. Formulario de ejemplo.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section aria-labelledby="compare-title">
-    <div class="wrap narrow">
-      <div class="section-head"><h2 id="compare-title">Formularios de Google te avisa cuando llega una respuesta. Answerfinch te dice qué contiene.</h2>
-      <p class="sub">Y se la envía a quienes la necesitan.</p></div>
-      <div class="table-wrap">
-        <table class="compare">
+<main class="af">
+<div class="night"><div class="in">
+<p class="kind">Complemento para Formularios de Google™</p>
+<h1 aria-label="Avisa a la persona indicada según la respuesta."><span>Avisa a la persona indicada</span> <span>según la respuesta<i></i></span></h1>
+<div class="pair"><div><p class="d">Recibe un correo por cada respuesta, o solo por las que elijas. Va a ti, a tu equipo o a quien respondió.</p>
+<a class="btn" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-es" hreflang="en">Instalar gratis</a><p class="note">Plan gratuito: una regla a la vez. Pro: 4&nbsp;USD/mes o 29&nbsp;USD/año.</p><p class="note"><a href="#business-info">Información del negocio</a></p></div>
+<div class="try" role="group" aria-labelledby="try-q"><fieldset><legend id="try-q">Elige una respuesta<small>Mira quién recibe el correo</small></legend><ul><li><input type="radio" name="answer" id="a-refund" checked><label for="a-refund">Reembolso</label></li><li><input type="radio" name="answer" id="a-sales"><label for="a-sales">Ventas</label></li><li><input type="radio" name="answer" id="a-support"><label for="a-support">Soporte</label></li></ul></fieldset><i class="line" aria-hidden="true"></i><div class="mail" aria-live="polite"><div class="m m-refund"><p class="to">Para <b>billing</b>@example.test</p><p class="sj">Solicitud de reembolso</p><dl><div><dt>Tipo</dt><dd>Reembolso</dd></div><div><dt>Nombre</dt><dd>Lucía Rivera</dd></div><div><dt>Mensaje</dt><dd>Me cobraron el pedido dos veces.</dd></div></dl></div><div class="m m-sales"><p class="to">Para <b>sales</b>@example.test</p><p class="sj">Consulta de ventas</p><dl><div><dt>Tipo</dt><dd>Ventas</dd></div><div><dt>Nombre</dt><dd>Lucía Rivera</dd></div><div><dt>Mensaje</dt><dd>¿Hay descuento para 20 licencias?</dd></div></dl></div><div class="m m-support"><p class="to">Para <b>help</b>@example.test</p><p class="sj">Consulta de soporte</p><dl><div><dt>Tipo</dt><dd>Soporte</dd></div><div><dt>Nombre</dt><dd>Lucía Rivera</dd></div><div><dt>Mensaje</dt><dd>El enlace de descarga caducó.</dd></div></dl></div></div>
+<p class="note">Ejemplo. El plan gratuito ejecuta una de estas reglas a la vez. Pro las ejecuta todas.</p></div></div>
+</div></div>
+<div class="in">
+<div class="sec" id="compare"><div class="pair top0"><div><h2>Formularios de Google te avisa cuando llega una respuesta. Answerfinch te dice qué contiene.</h2></div><figure class="pic"><img src="/assets/mail-gmail-1330.webp" width="1330" height="580" loading="lazy" alt="Un correo de Answerfinch en Gmail, en inglés, con el asunto New form response. Tipo: Sales. Mensaje: pregunta por un descuento para 20 licencias."><figcaption>Un correo enviado por Answerfinch, abierto en Gmail (en inglés).</figcaption></figure></div>
+<div class="table-wrap"><table class="compare">
           <thead><tr><th scope="col"><span class="visually-hidden">Función</span></th><th scope="col">Notificaciones de Formularios de Google</th><th scope="col" class="us">Answerfinch</th></tr></thead>
           <tbody>
             <tr><th scope="row">Respuestas en el correo</th><td class="them"><span class="m-label">Formularios de Google: </span>Un aviso de nueva respuesta</td><td class="us"><span class="m-label">Answerfinch: </span>Las respuestas a las preguntas que elijas</td></tr>
@@ -131,75 +72,21 @@
             <tr><th scope="row">Confirmación para quien respondió</th><td class="them"><span class="m-label">Formularios de Google: </span>Una copia de sus respuestas, si recopilas direcciones de correo</td><td class="us"><span class="m-label">Answerfinch: </span>Tu mensaje, con sus respuestas</td></tr>
             <tr><th scope="row">Registro de envíos y reenvío</th><td class="them"><span class="m-label">Formularios de Google: </span>No</td><td class="us"><span class="m-label">Answerfinch: </span>Sí</td></tr>
           </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <section aria-labelledby="cases-title">
-    <div class="wrap">
-      <div class="section-head"><h2 id="cases-title">Para tiendas, aulas y eventos</h2>
-      <p class="sub">Elige una pregunta, una respuesta y a quién avisar.</p></div>
-      <ul class="case-list">
-        <li><p class="case-tag">Tiendas</p><h3>Envía cada solicitud al equipo adecuado</h3><p>Los reembolsos van a facturación, las consultas mayoristas a ventas y las de soporte al servicio de ayuda.</p><a class="more" href="/help/es/conditional-email-notifications.html">Leer la guía →</a></li>
-        <li><p class="case-tag">Aulas</p><h3>Confirma las inscripciones a reuniones con las familias</h3><p>Cada familia recibe una confirmación con la franja horaria que eligió.</p><a class="more" href="/help/conference-signup-confirmation.html" hreflang="en">Leer la guía (en inglés) →</a></li>
-        <li><p class="case-tag">Eventos</p><h3>Recibe cada inscripción en tu correo</h3><p>Consulta cada inscripción con sus respuestas en cuanto se envía.</p><a class="more" href="/help/es/email-notifications-with-responses.html">Leer la guía →</a></li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="pricing" class="tint" aria-labelledby="pricing-title">
-    <div class="wrap narrow">
-      <div class="section-head"><h2 id="pricing-title">Precios</h2><p class="sub">Empieza gratis con una regla. Cambia a Pro cuando necesites más. Gratis: hasta 5 direcciones en Para por correo, incluida la de quien responde si la usas. Pro: hasta 10 destinatarios por correo en total entre Para, CC y CCO.</p></div>
-      <div class="plans">
-        <div class="card plan">
-          <h3>Plan gratuito</h3>
-          <p class="price">0&nbsp;USD</p>
-          <p class="price-note">Sin tarjeta</p>
-          <ul>
+        </table></div><div class="after"><a class="btn" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-es" hreflang="en">Instalar gratis</a></div></div>
+<div class="sec" id="how"><h2>Configura una regla en tres pasos</h2><div class="how"><div><ol class="rows stp"><li><span class="n">1</span><div><h3>Elige cuándo enviar</h3><p>Para respuestas concretas, elige «Con condiciones» y después una pregunta y la respuesta que debe coincidir, como «Tipo de consulta es Reembolso». Para incluir cada respuesta nueva, elige «Cada respuesta».</p></div></li><li><span class="n">2</span><div><h3>Elige quién lo recibe</h3><p>Envía las respuestas a una dirección fija, a tu propio correo o a quien completó el formulario.</p></div></li><li><span class="n">3</span><div><h3>Guarda, activa y prueba</h3><p>Revisa la vista previa y guarda la regla. Actívala y elige «Enviarme una prueba» en «Acciones de la regla» (⋮).</p></div></li></ol><p class="watch"><a href="https://youtu.be/pQRbwl_yAuk" hreflang="en"><i aria-hidden="true"></i>Ver la configuración (93 segundos, en inglés)</a></p></div><figure class="pic"><img src="/assets/v10/editor-es.png" width="1520" height="1480" loading="lazy" alt="El editor de reglas de Answerfinch. Condición: Tipo de consulta es igual a Reembolso. Destinatario: Esta dirección, billing@example.test. Debajo están el asunto y el mensaje, y a la derecha una vista previa muestra el correo que enviaría esta respuesta."><figcaption>El editor de reglas muestra el correo antes de guardarlo. Formulario de ejemplo.</figcaption></figure></div></div>
+<div class="sec" id="uses"><h2>Para tiendas, aulas y eventos</h2><ul class="rows uses"><li><a href="/help/es/conditional-email-notifications.html"><small>Tiendas</small><b>Envía cada solicitud al equipo adecuado</b><span>Los reembolsos van a facturación, las consultas mayoristas a ventas y las de soporte al servicio de ayuda.<em>Leer la guía</em></span></a></li><li><a href="/help/conference-signup-confirmation.html" hreflang="en"><small>Aulas</small><b>Confirma las inscripciones a reuniones con las familias</b><span>Cada familia recibe una confirmación con la franja horaria que eligió.<em>Leer la guía (en inglés)</em></span></a></li><li><a href="/help/es/email-notifications-with-responses.html"><small>Eventos</small><b>Recibe cada inscripción en tu correo</b><span>Consulta cada inscripción con sus respuestas en cuanto se envía.<em>Leer la guía</em></span></a></li></ul></div>
+<div class="sec" id="pricing"><h2>Precios</h2><ul class="rows pr"><li><b>Plan gratuito</b><div><strong>0&nbsp;USD</strong><small>Sin tarjeta</small></div><ul>
             <li>Una regla activa a la vez</li>
             <li>Respuestas en el correo, hasta 5 direcciones en Para</li>
             <li>Vista previa, correo de prueba y registro de envíos</li>
-          </ul>
-          <a class="btn-primary" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-es" hreflang="en">Instalar gratis</a>
-        </div>
-        <div class="card plan">
-          <h3>Pro</h3>
-          <p class="price">29&nbsp;USD <small>/ año</small></p>
-          <p class="price-note">o 4&nbsp;USD / mes · impuestos incluidos</p>
-          <ul>
+          </ul></li><li><b>Pro</b><div><strong>4&nbsp;USD</strong> / mes<small>o 29&nbsp;USD / año · impuestos incluidos</small></div><ul>
             <li>Varias reglas activas a la vez</li>
             <li>En todos los formularios de tu cuenta de Google</li>
             <li>Hasta 10 destinatarios por correo entre Para, CC y CCO</li>
             <li>Todo lo del plan gratuito</li>
-          </ul>
-          <a class="text-action" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-es" hreflang="en">Empieza gratis y cambia a Pro después</a>
-        </div>
-      </div>
-      <p class="fine">Lazy Labs presta el servicio y Dodo Payments vende y cobra la suscripción Pro. Para detener la renovación, selecciona <strong>Plan → Abrir el portal de clientes</strong> en el complemento. Si tienes dudas sobre un cobro, escribe a <a href="mailto:support@answerfinch.com">support@answerfinch.com</a>. Comprueba la fecha efectiva en la confirmación de la cancelación.</p>
-      <div class="withdrawal-notice" id="withdrawal-notice"><strong>Antes de comprar Pro</strong><br>El plan gratuito te permite probar Answerfinch antes de pagar y nunca pasa automáticamente a Pro. En Corea del Sur puedes desistir dentro del plazo legal antes de conectar tu licencia. Una vez conectada y cuando empiece realmente el acceso a Pro, el desistimiento puede limitarse a la parte ya prestada, solo en la medida permitida por la ley. Conservas tus derechos sobre las partes divisibles que aún no se hayan prestado y los demás derechos legales. <a href="/terms.html#withdrawal" hreflang="en">Desistimiento y reembolsos (en inglés)</a></div>
-    </div>
-  </section>
-
-  <section aria-labelledby="data-title">
-    <div class="wrap">
-      <div class="section-head"><h2 id="data-title">Answerfinch procesa las respuestas en tu cuenta de Google</h2></div>
-      <div class="data-list">
-        <div class="data-row"><h3>Funciona en tu cuenta</h3><p>Answerfinch se ejecuta en Google Apps Script con tu cuenta de Google. El complemento no envía las respuestas de tus formularios a los servidores de Lazy Labs.</p></div>
-        <div class="data-row"><h3>Solo a quien elijas</h3><p>Los correos van a los destinatarios de tus reglas. Los correos de prueba solo te llegan a ti. En Pro, tu clave de licencia y los datos de activación se envían a Dodo Payments para verificar la licencia.</p></div>
-        <div class="data-row"><h3>Se aplican los límites de Google</h3><p>Google limita la cantidad de destinatarios a los que un script puede enviar correos cada día. Answerfinch no añade ningún límite diario ni mensual propio.</p><a class="more" href="/privacy.html" hreflang="en">Política de privacidad (en inglés) →</a></div>
-      </div>
-      <p class="fine"><a href="/changelog/" hreflang="en">Historial de cambios (en inglés)</a> · <a href="/privacy.html#data-permissions" hreflang="en">Datos y permisos (en inglés)</a></p>
-    </div>
-  </section>
-
-  <section class="closing" aria-labelledby="closing-title">
-    <div class="wrap">
-      <div class="section-head"><h2 id="closing-title">Haz que tu próxima respuesta llegue a la persona indicada</h2>
-      <p class="sub">Instálalo desde Google Workspace Marketplace. ¿Necesitas ayuda con tu primera regla? Escribe a support@answerfinch.com y te ayudamos.</p></div>
-      <div class="cta"><a class="text-action" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-es" hreflang="en">Instalar gratis</a></div>
-    </div>
-  </section>
+          </ul></li></ul><a class="btn" href="/install?utm_source=answerfinch.com&amp;utm_medium=landing&amp;utm_campaign=landing-es" hreflang="en">Instalar gratis</a><div class="legal2"><p class="fine">Lazy Labs presta el servicio y Dodo Payments vende y cobra la suscripción Pro. Para detener la renovación, selecciona <strong>Plan → Abrir el portal de clientes</strong> en el complemento. Si tienes dudas sobre un cobro, escribe a <a href="mailto:support@answerfinch.com">support@answerfinch.com</a>. Comprueba la fecha efectiva en la confirmación de la cancelación.</p><div class="withdrawal-notice" id="withdrawal-notice"><strong>Antes de comprar Pro</strong><br>El plan gratuito te permite probar Answerfinch antes de pagar y nunca pasa automáticamente a Pro. En Corea del Sur puedes desistir dentro del plazo legal antes de conectar tu licencia. Una vez conectada y cuando empiece realmente el acceso a Pro, el desistimiento puede limitarse a la parte ya prestada, solo en la medida permitida por la ley. Conservas tus derechos sobre las partes divisibles que aún no se hayan prestado y los demás derechos legales. <a href="/terms.html#withdrawal" hreflang="en">Desistimiento y reembolsos (en inglés)</a></div></div></div>
+<div class="sec" id="data"><h2>Answerfinch procesa las respuestas en tu cuenta de Google</h2><ul class="rows data"><li><b>Funciona en tu cuenta</b><p>Answerfinch se ejecuta en Google Apps Script con tu cuenta de Google. El complemento no envía las respuestas de tus formularios a los servidores de Lazy Labs.</p></li><li><b>Solo a quien elijas</b><p>Los correos van a los destinatarios de tus reglas. Los correos de prueba solo te llegan a ti. En Pro, tu clave de licencia y los datos de activación se envían a Dodo Payments para verificar la licencia.</p></li><li><b>Se aplican los límites de Google</b><p>Google limita la cantidad de destinatarios a los que un script puede enviar correos cada día. Answerfinch no añade ningún límite diario ni mensual propio.</p></li></ul><p class="more2"><a href="/privacy.html" hreflang="en">Política de privacidad (en inglés)</a> <a href="/changelog/" hreflang="en">Historial de cambios (en inglés)</a> <a href="/privacy.html#data-permissions" hreflang="en">Datos y permisos (en inglés)</a></p></div>
+</div>
 </main>
 
 <footer>

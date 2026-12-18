@@ -339,6 +339,16 @@
       "jsonld": "article"
     },
     {
+      "file": "help/fix/respondent-email-without-asking.html",
+      "path": "/help/fix/respondent-email-without-asking.html",
+      "type": "article",
+      "priority": "0.7",
+      "title": "Get a Google Forms respondent's email without adding an email question | Answerfinch",
+      "description": "You want to know who answered, or email them a confirmation, but you don't want to ask for their address in the form. Google Forms can record it for you if respondents sign in. Without sign-in, there's no address to read.",
+      "lastmod": "2026-12-15",
+      "jsonld": "article"
+    },
+    {
       "file": "help/email-notifications-multiple-people.html",
       "path": "/help/email-notifications-multiple-people.html",
       "type": "article",

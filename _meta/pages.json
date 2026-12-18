@@ -14,7 +14,7 @@
       "title": "Answerfinch: Form Notifications & Email Routing for Google Forms",
       "description": "Answerfinch emails Google Forms™ responses based on answers to you, your team or the respondent. Free runs one rule at a time; Pro is $4 a month or $29 a year.",
       "jsonld": "software",
-      "lastmod": "2026-12-17"
+      "lastmod": "2026-12-18"
     },
     {
       "file": "es/index.html",
@@ -25,7 +25,7 @@
       "priority": "0.9",
       "title": "Answerfinch: notificaciones y correos según la respuesta en Formularios de Google",
       "description": "Answerfinch manda correos de Formularios de Google™ según las respuestas: a ti, a tu equipo o a quien respondió. Una regla gratis a la vez; Pro, 4 USD al mes.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "software"
     },
     {
@@ -37,7 +37,7 @@
       "priority": "0.9",
       "title": "Answerfinch: notificações e e-mails conforme a resposta nos Formulários Google",
       "description": "O Answerfinch envia e-mails dos Formulários Google™ conforme as respostas: para você, sua equipe ou quem respondeu. Uma regra grátis por vez; Pro, US$ 4/mês.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "software"
     },
     {
@@ -49,7 +49,7 @@
       "priority": "0.9",
       "title": "Answerfinch：Google フォームの回答通知とメール振り分け",
       "description": "Answerfinch は、Google フォーム™ の回答内容に応じて、ご自身、チーム、回答者本人へ自動でメールを送るアドオンです。無料プランは同時に1件のルール、Pro は月額 US$4 または年額 US$29 です。",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "software"
     },
     {
@@ -61,7 +61,7 @@
       "priority": "0.9",
       "title": "Answerfinch: 구글 폼(Google 설문지) 응답 자동 메일 알림",
       "description": "Answerfinch는 구글 폼(Google 설문지) 답변에 따라 나, 팀원, 응답자에게 메일을 자동으로 보내는 부가기능입니다. 무료 플랜은 규칙을 한 번에 1개, Pro는 월 US$4 또는 연 US$29입니다.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "software"
     },
     {
@@ -86,7 +86,7 @@
       "path": "/help/faq.html",
       "priority": "0.8",
       "jsonld": "faq",
-      "lastmod": "2026-12-17"
+      "lastmod": "2026-12-18"
     },
     {
       "file": "help/email-notifications-not-working.html",
@@ -102,7 +102,7 @@
       "path": "/help/conditional-email-notifications.html",
       "type": "article",
       "priority": "0.8",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "translation_group": "conditional-email-notifications",
       "lang": "en",
       "jsonld": "article"
@@ -116,7 +116,7 @@
       "priority": "0.8",
       "title": "Envía notificaciones por correo de Formularios de Google según las respuestas | Answerfinch",
       "description": "Envía cada consulta de Formularios de Google a la persona adecuada de tu equipo con una regla de correo condicional. Revisa la vista previa con una respuesta, haz una prueba y consulta el registro de envíos.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -128,7 +128,7 @@
       "priority": "0.8",
       "title": "Como enviar notificações por e-mail dos Formulários Google conforme as respostas | Answerfinch",
       "description": "Encaminhe as solicitações recebidas pelos Formulários Google para a pessoa certa da equipe com uma regra de e-mail condicional. Veja a prévia de uma resposta, faça um teste e confira o histórico de envios.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -140,7 +140,7 @@
       "priority": "0.8",
       "title": "Google フォームの回答に応じてメール通知を送る方法 | Answerfinch",
       "description": "条件付きのメールルールで、Google フォームに届いた問い合わせを担当者に振り分ける方法。回答をもとにプレビューし、テストして、送信履歴を確認します。",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -152,7 +152,7 @@
       "priority": "0.8",
       "title": "답변에 따라 Google Forms 이메일 알림 보내기 | Answerfinch",
       "description": "조건부 이메일 규칙으로 Google Forms 문의를 알맞은 팀원에게 보내는 방법입니다. 응답으로 메일을 미리 보고, 테스트하고, 발송 기록을 확인하세요.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -245,7 +245,7 @@
       "priority": "0.8",
       "title": "Email different people based on Google Forms checkbox answers | Answerfinch",
       "description": "Route Google Forms checkbox answers with one Pro rule. Combine matching To addresses within the limit of 10 recipients across To, CC and BCC.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -255,7 +255,7 @@
       "priority": "0.8",
       "title": "Send different Google Forms confirmation emails based on an answer | Answerfinch",
       "description": "Send different confirmation emails to Google Forms respondents. Write one message for each answer and check both messages before you share the form.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -334,7 +334,7 @@
       "priority": "0.8",
       "title": "Send Google Forms email notifications to multiple people | Answerfinch",
       "description": "Send the same Google Forms response notification to multiple people. Add up to 5 To addresses on Free or send one email to up to 10 people with To, CC and BCC on Pro.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "translation_group": "email-notifications-multiple-people",
       "lang": "en",
       "jsonld": "article"
@@ -348,7 +348,7 @@
       "priority": "0.8",
       "title": "Envía notificaciones por correo de Formularios de Google a varias personas | Answerfinch",
       "description": "Envía la misma notificación de respuestas de Formularios de Google a varias personas. Añade hasta 5 direcciones en Para en el plan gratuito o envía un correo a hasta 10 personas con Para, CC y CCO en Pro.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -360,7 +360,7 @@
       "priority": "0.8",
       "title": "Como enviar notificações por e-mail dos Formulários Google para várias pessoas | Answerfinch",
       "description": "Envie a mesma notificação de resposta dos Formulários Google para várias pessoas. Adicione até 5 endereços em Para no plano gratuito ou envie um e-mail para até 10 pessoas com Para, Cc e Cco no Pro.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -372,7 +372,7 @@
       "priority": "0.8",
       "title": "Google フォームのメール通知を複数の人に送る方法 | Answerfinch",
       "description": "Google フォームの同じ回答通知を複数の人に送る方法。無料プランでは宛先（To）を最大 5 件、Pro では To・CC・BCC で 1 通のメールを最大 10 人に送れます。",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -384,7 +384,7 @@
       "priority": "0.8",
       "title": "Google Forms 이메일 알림을 여러 사람에게 보내기 | Answerfinch",
       "description": "같은 Google Forms 응답 알림을 여러 사람에게 보내세요. 무료 플랜에서는 받는 사람(To)을 최대 5명까지, Pro에서는 받는 사람·참조·숨은 참조를 합쳐 최대 10명에게 메일 한 통을 보낼 수 있습니다.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -396,7 +396,7 @@
       "priority": "0.8",
       "title": "Get Google Forms email notifications with responses included | Answerfinch",
       "description": "Get Google Forms answers by email. Start with Notify me or my team, or choose which answers to include with Insert answer.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -408,7 +408,7 @@
       "priority": "0.8",
       "title": "Cómo recibir por correo las respuestas de Formularios de Google | Answerfinch",
       "description": "Recibe las respuestas de Formularios de Google en tu propio correo. Crea tu primera regla en Answerfinch y envíate un correo de prueba.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -420,7 +420,7 @@
       "priority": "0.8",
       "title": "Como receber respostas dos Formulários Google por e-mail | Answerfinch",
       "description": "Receba as respostas dos Formulários Google no seu e-mail. Crie a primeira regra no Answerfinch e envie um e-mail de teste para você.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -432,7 +432,7 @@
       "priority": "0.8",
       "title": "Google フォームの回答内容をメールで受け取る方法 | Answerfinch",
       "description": "Google フォームの回答内容を自分宛てにメールで受け取る設定方法。Answerfinch で最初のルールを作り、自分にテストメールを送信する手順を紹介します。",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -444,7 +444,7 @@
       "priority": "0.8",
       "title": "Google Forms 응답 내용을 내 이메일로 받기 | Answerfinch",
       "description": "Google Forms 응답 내용을 내 이메일로 받는 방법입니다. Answerfinch에서 첫 규칙을 만들고 내 주소로 테스트 메일을 보내 보세요.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -513,7 +513,7 @@
       "priority": "0.8",
       "title": "Get an email only for urgent Google Forms responses | Answerfinch",
       "description": "Google Forms can email you about every response. To get an email only when someone marks a request urgent, ask with fixed choices and filter on that answer.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -523,7 +523,7 @@
       "priority": "0.8",
       "title": "Send a Google Forms follow-up email only to people who ask | Answerfinch",
       "description": "Email slides, a link or next steps only to the Google Forms respondents who ask for them. Check Google's response receipts first, then filter on a yes answer.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -533,7 +533,7 @@
       "priority": "0.8",
       "title": "Get an email when someone answers an optional Google Forms question | Answerfinch",
       "description": "Most people skip optional questions. Get an email only when someone writes in one, such as a comment or a callback request, instead of reading every response.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     }
   ],

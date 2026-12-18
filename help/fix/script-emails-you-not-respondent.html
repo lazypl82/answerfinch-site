@@ -39,27 +39,27 @@
 <main>
 <p class="kicker">Guide</p>
 <h1>Your Google Forms script emails you instead of the person who filled in the form</h1>
-<p class="dek">You wrote a script to send each respondent a confirmation, but the email keeps going to your own address, or to nobody. Here's where the respondent's address comes from and the usual reasons the script reads the wrong one.</p>
-<blockquote class="original-question"><p>Original question: <a href="https://stackoverflow.com/questions/33472437">Stack Overflow #33472437</a> (about 7,000 views as of December 2026). The accepted <a href="https://stackoverflow.com/a/33477789">answer</a> points at the form's email collection setting; the asker later found that reading the address from the submit event fixed it.</p></blockquote>
+<p class="dek">You wrote a script to send each respondent a confirmation, and the emails keep landing in your own inbox. Or nowhere. Usually the script is reading the wrong address, so here's where the right one comes from.</p>
+<blockquote class="original-question"><p>Original question: <a href="https://stackoverflow.com/questions/33472437">Stack Overflow #33472437</a>, about 7,000 views as of December 2026. The accepted <a href="https://stackoverflow.com/a/33477789">answer</a> points at the form's email collection setting. What worked for the asker was reading the address from the submit event.</p></blockquote>
 <p class="soft">Last updated: December 18, 2026</p>
 
 <h2>1. Is the form collecting email addresses?</h2>
-<p>In the form, open <b>Settings</b> → <b>Responses</b> → <b>Collect email addresses</b>. If it's set to <b>Do not collect</b>, the script has no respondent address to read. <b>Verified</b> uses the address of the Google account that submitted; <b>Responder input</b> uses whatever address the person typed.</p>
+<p>Start with the form. Open <b>Settings</b> → <b>Responses</b> → <b>Collect email addresses</b>. On <b>Do not collect</b>, the form records no address, and unless you ask for one in a question (see 4) the script has nothing to read. <b>Verified</b> gives you the address of the Google account that submitted. <b>Responder input</b> gives you whatever the person typed.</p>
 
 <h2>2. Read the address from this submission, not from all responses</h2>
-<p>Code that loops over <code>form.getResponses()</code> reads every response ever submitted, often starting with your own test entries. In a form submit trigger, read only the new one: inside <code>function onFormSubmit(e)</code>, use <code>e.response.getRespondentEmail()</code>.</p>
-<p>If you run this from the editor instead of a real submission, <code>e</code> is undefined; see <a href="namedvalues-undefined.html">why e is missing</a>.</p>
+<p>A script that loops over <code>form.getResponses()</code> goes through every response the form has ever received, and the first few are often your own tests. In a form submit trigger you only want the one that just came in. Inside <code>function onFormSubmit(e)</code>, that's <code>e.response.getRespondentEmail()</code>.</p>
+<p>This won't work if you press Run in the editor. Nothing was submitted, so <code>e</code> is undefined. There's more on that in <a href="namedvalues-undefined.html">why e is missing</a>.</p>
 
 <h2>3. Don't use the account running the script</h2>
-<p>An installable trigger runs as the account that created it. Calls that describe the script's user, such as <code>Session.getEffectiveUser()</code>, give you that account, not the respondent.</p>
+<p>An installable trigger runs as the account that created it. If that was you, a call like <code>Session.getEffectiveUser()</code> points to your own account every time, no matter who filled in the form.</p>
 
 <h2>4. If the email is a question in your form</h2>
-<p>If you ask for the address in a short-answer question instead, read that question's answer from <code>e.response.getItemResponses()</code>. Typed addresses aren't verified, so check the format before sending.</p>
+<p>Maybe you ask for the address in a short-answer question instead. Then it's an ordinary answer, and you'll find it in <code>e.response.getItemResponses()</code>. Nobody has verified it, so check the format before you send anything.</p>
 
 <h2>5. Responses go to a spreadsheet?</h2>
-<p>With a spreadsheet trigger, the address is in the row's email column, for example <code>e.namedValues['Email Address']</code>. The column name follows the form's language, so check the header in your sheet.</p>
+<p>With a spreadsheet trigger, look in the row's email column, for example <code>e.namedValues['Email Address']</code>. That name changes with the form's language. Check the header in your own sheet before you copy it.</p>
 
-<blockquote><p>If you'd rather not maintain a script, <a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=fix-script-emails-you-not-respondent">Answerfinch</a> is a Google Forms™ add-on listed on the Google Workspace Marketplace. It can send a confirmation to the address the form collected or to the address entered in an email question. Free runs one rule at a time per Google account.</p></blockquote>
+<blockquote><p>If you'd rather not keep a script running, there's <a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=fix-script-emails-you-not-respondent">Answerfinch</a>, our Google Forms™ add-on on the Google Workspace Marketplace. It can send a confirmation to the address the form collected, or to the one entered in an email question. Free runs one rule at a time per Google account.</p></blockquote>
 
   <section class="section" id="related">
     <h2>Related guides</h2>

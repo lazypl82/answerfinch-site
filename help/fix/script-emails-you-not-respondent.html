@@ -23,6 +23,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#FFFFFF">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Your Google Forms script emails you instead of the person who filled in the form", "inLanguage": "en", "url": "https://answerfinch.com/help/fix/script-emails-you-not-respondent.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-12-17T09:00:00+09:00", "dateModified": "2026-12-18T09:00:00+09:00"}</script>
 <!-- meta:end -->
 <link rel="preload" href="../../assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
@@ -33,14 +34,14 @@
 <body>
 <header class="top">
   <a class="mark" href="../../"><img src="../../assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a>
-  <nav><a href="../" aria-current="page">Guides</a><a href="../../index.html#pricing">Pricing</a><a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=fix-script-emails-you-not-respondent">Install</a></nav>
+  <nav><a class="hide-sm" href="/#how">How it works</a><a href="../" aria-current="page">Guides</a><a href="../../index.html#pricing">Pricing</a><a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=fix-script-emails-you-not-respondent">Install</a></nav>
 </header>
 <main>
 <p class="kicker">Guide</p>
 <h1>Your Google Forms script emails you instead of the person who filled in the form</h1>
 <p class="dek">You wrote a script to send each respondent a confirmation, but the email keeps going to your own address, or to nobody. Here's where the respondent's address comes from and the usual reasons the script reads the wrong one.</p>
 <blockquote class="original-question"><p>Original question: <a href="https://stackoverflow.com/questions/33472437">Stack Overflow #33472437</a> (about 7,000 views as of December 2026). The accepted <a href="https://stackoverflow.com/a/33477789">answer</a> points at the form's email collection setting; the asker later found that reading the address from the submit event fixed it.</p></blockquote>
-<p class="soft">Last updated: December 14, 2026</p>
+<p class="soft">Last updated: December 18, 2026</p>
 
 <h2>1. Is the form collecting email addresses?</h2>
 <p>In the form, open <b>Settings</b> → <b>Responses</b> → <b>Collect email addresses</b>. If it's set to <b>Do not collect</b>, the script has no respondent address to read. <b>Verified</b> uses the address of the Google account that submitted; <b>Responder input</b> uses whatever address the person typed.</p>

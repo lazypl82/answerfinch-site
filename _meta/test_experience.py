@@ -9,6 +9,7 @@ from delivery_copy_corrections import corrected, corrected_pages
 from new_pages import NEW_PAGES, sitemap_url
 from style_approvals import styled
 from site_footer import approved as footer_approved
+from legal_jsonld import described
 
 
 BASE = "9cbd721fd225dd69f11c6d44f9b02a732851397f"
@@ -67,7 +68,7 @@ class Experience(unittest.TestCase):
                     current = line.sub('', current)
                 self.assertEqual(current, expected, name)
                 continue
-            self.assertEqual(Path(name).read_text(), footer_approved(name, styled(name, corrected(name, expected))), name)
+            self.assertEqual(Path(name).read_text(), described(name, footer_approved(name, styled(name, corrected(name, expected)))), name)
 
     def test_changelog_has_one_link_per_record_and_existing_detail(self):
         current = Path('changelog/index.html').read_text()

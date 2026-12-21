@@ -10,6 +10,7 @@ from delivery_copy_corrections import corrected
 from internal_links import LINK_CHANGES
 from new_pages import is_new
 from style_approvals import styled
+from site_footer import approved as footer_approved
 
 
 def approved(path, text):
@@ -18,7 +19,7 @@ def approved(path, text):
     for name, old, new in LINK_CHANGES:
         if name == path:
             text = text.replace(old, new)
-    return text
+    return footer_approved(path, text)
 
 BASE = "94562f5aae22bc5880df397358df84c24379475d"
 HOMES = [Path("index.html"), *(Path(loc) / "index.html" for loc in ("es", "ja", "ko", "pt"))]

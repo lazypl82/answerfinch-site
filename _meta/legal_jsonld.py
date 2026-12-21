@@ -1,10 +1,12 @@
 """Approved structured data on the byte-pinned legal pages: one WebPage block each, inside the generated meta block.
-2026-12-17 · lazylabs-ops#52 · Acrux PASS (issuecomment 7795794885). Nothing visible changes. Kept apart from
-delivery_copy_corrections.DATED, which drives sitemap lastmod: the pages keep their dates (HQ 2026-12-18).
+2026-12-17 · lazylabs-ops#52 · Acrux PASS (issuecomment 7795794885). Nothing visible changes: effective dates stay.
+Only the sitemap lastmod of these pages moves, to the day the block goes public (Acrux 2026-12-21, issuecomment
+7901022008: Google counts added structured data as a significant update). delivery_copy_corrections.corrected_pages() reads it.
 The text below is written out, not taken from build.py, so a generator change cannot alter a legal page unnoticed."""
 import json
 
 APPROVAL = "2026-12-17 · lazylabs-ops#52 · Acrux PASS (issuecomment 7795794885)"
+SITEMAP_DAY = "2026-12-21"  # the release day; if the release slips, change it here and in pages.json
 END = "<!-- meta:end -->"
 PAGES = {  # page -> (the page's own <h1>, <html lang>)
     "terms.html": ("Terms of Service", "en"),

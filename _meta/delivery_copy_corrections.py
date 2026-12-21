@@ -608,6 +608,8 @@ DATED = [
     ('2026-12-21', 'help/email-notifications-not-working.html', '<p>Start with the send log. Open your form, open Answerfinch from the add-on menu (puzzle piece icon), and go to Send log. If it was already open, choose Refresh.</p>\n', "<p>Start with the send log. Open your form, open Answerfinch from the add-on menu (puzzle piece icon), and go to Send log. If it was already open, choose Refresh.</p>\n  <p>If you see “Couldn't refresh the Send log.”, check your internet connection and Answerfinch's Google permissions. Then choose Try again. If your earlier emails are still listed, choose the refresh icon above them. This message is only about loading the list. It doesn't mean an email failed to send.</p>\n"),
     ('2026-12-21', 'help/email-notifications-not-working.html', 'Last updated: December 18, 2026', 'Last updated: December 21, 2026'),
     ('2026-12-21', 'help/email-notifications-not-working.html', '"dateModified": "2026-12-18T09:00:00+09:00"', '"dateModified": "2026-12-21T09:00:00+09:00"'),
+    # 2026-12-21 Repair log 7 is listed with the other script guides (lazylabs-ops#49)
+    ('2026-12-21', 'help/index.html', '        <li><span class="k"><a href="fix/edit-response-link-in-email.html">', '        <li><span class="k"><a href="fix/respondent-email-without-asking.html">See who filled out a Google Form</a></span><span class="v">The setting that records each person\'s email, and what they see when it\'s on.</span></li>\n        <li><span class="k"><a href="fix/edit-response-link-in-email.html">'),
 ]
 
 

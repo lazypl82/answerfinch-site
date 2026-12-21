@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to see who filled out a Google Form without an email question | Answerfinch</title>
+<!-- meta:start -->
+<meta name="description" content="Google Forms can record each person&#x27;s email address for you, as long as they sign in. Here&#x27;s the setting, what people see when they open the form, and what to do when they can&#x27;t sign in.">
+<link rel="canonical" href="https://answerfinch.com/help/fix/respondent-email-without-asking.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Answerfinch by Lazy Labs">
+<meta property="og:title" content="How to see who filled out a Google Form without an email question | Answerfinch">
+<meta property="og:description" content="Google Forms can record each person&#x27;s email address for you, as long as they sign in. Here&#x27;s the setting, what people see when they open the form, and what to do when they can&#x27;t sign in.">
+<meta property="og:url" content="https://answerfinch.com/help/fix/respondent-email-without-asking.html">
+<meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="icon" type="image/svg+xml" href="/assets/answerfinch-mark.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#FFFFFF">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to see who filled out a Google Form without an email question", "inLanguage": "en", "url": "https://answerfinch.com/help/fix/respondent-email-without-asking.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-12-14T09:00:00+09:00", "dateModified": "2026-12-21T09:00:00+09:00"}</script>
+<!-- meta:end -->
+<link rel="preload" href="../../assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="/assets/figtree.css">
+<link rel="stylesheet" href="/assets/guides.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="../../"><img src="../../assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a>
+  <nav><a class="hide-sm" href="/#how">How it works</a><a href="../" aria-current="page">Guides</a><a href="../../index.html#pricing">Pricing</a><a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=fix-respondent-email-without-asking">Install</a></nav>
+</header>
+<main>
+<p class="kicker">Guide</p>
+<h1>How to see who filled out a Google Form without an email question</h1>
+<p class="dek">Google Forms can record each person's email address for you, as long as they sign in. Here's the setting, what people see when they open the form, and what to do when they can't sign in.</p>
+<blockquote class="original-question"><p>Original question: <a href="https://stackoverflow.com/questions/26425627">Stack Overflow #26425627</a> (about 77,000 views as of December 2026). The accepted answer from 2014 says it only works for people in your own company or school domain. Google Forms has since added a setting that also covers people outside it.</p></blockquote>
+<p class="soft">Last updated: December 21, 2026</p>
+
+<h2>1. Set email collection to Verified</h2>
+<p>In the form, open <b>Settings</b>, then <b>Responses</b>, and set <b>Collect email addresses</b> to <b>Verified</b>. Do this before you share the form. Each response then comes with the address of the Google account that sent it, and nobody has to type anything.</p>
+
+<h2>2. What people see</h2>
+<p>You can't collect addresses quietly. People have to sign in to Google first, and they confirm that their address will be recorded with their response. That notice is on every page of the form. People who want to stay anonymous may decide not to answer.</p>
+
+<h2>3. "Responder input" isn't the same thing</h2>
+<p><b>Responder input</b> adds a box where people type an address. Nobody needs to sign in, but nothing checks the address either, so a typo or someone else's address gets through. Use it when a wrong address now and then is fine.</p>
+
+<h2>4. If the form doesn't collect addresses</h2>
+<p>With <b>Do not collect</b>, Forms doesn't tell you who answered. That's true even if you emailed the form to a list of people you know. If they can't sign in, the only way to get an address is to ask for one in a question. Say why you need it.</p>
+
+<h2>5. If you write your own script</h2>
+<p>You can skip this if you don't use Apps Script. In a form submit trigger, <code>e.response.getRespondentEmail()</code> gives you the collected address. If your emails end up in your own inbox instead, see <a href="script-emails-you-not-respondent.html">why a script can read the wrong address</a>.</p>
+
+<h2>Sources</h2>
+<p>Google Docs Editors Help: <a href="https://support.google.com/docs/answer/139706">View and manage form responses</a>. Google Apps Script reference: <a href="https://developers.google.com/apps-script/reference/forms/form-response#getRespondentEmail()">getRespondentEmail()</a>.</p>
+
+<blockquote><p>Want to send each person a confirmation without writing a script? <a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=fix-respondent-email-without-asking">Answerfinch</a>, our Google Forms™ add-on on the Google Workspace Marketplace, can send one to the address the form collected. The free plan runs one email rule at a time per Google account.</p></blockquote>
+
+  <section class="section" id="related">
+    <h2>Related guides</h2>
+    <ul>
+      <li><a href="../personalized-confirmation-email.html">Send a personalized confirmation email from Google Forms</a></li>
+      <li><a href="script-emails-you-not-respondent.html">Your Google Forms script emails you instead of the person who filled in the form</a></li>
+      <li><a href="../">All guides</a></li>
+    </ul>
+  </section>
+
+  </main>
+<footer>
+  <h2 class="visually-hidden">Site links</h2>
+  <div class="cols">
+    <div><a class="mark" href="/"><img src="/assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a><p class="tagline">Email routing for Google Forms™, by Lazy Labs.</p></div>
+    <div><h3>Guides</h3><ul>
+      <li><a href="/help/email-notifications-with-responses.html">Responses in your email</a></li>
+      <li><a href="/help/conditional-email-notifications.html">Email based on answers</a></li>
+      <li><a href="/help/personalized-confirmation-email.html">Confirmation emails</a></li>
+      <li><a href="/help/">All guides</a></li></ul></div>
+    <div><h3>Company</h3><ul>
+      <li><a href="https://lazylabshq.com/">Lazy Labs</a></li>
+      <li><a href="/support.html">Support</a></li>
+      <li><a href="/changelog/">Changelog</a></li>
+      <li><a href="/privacy.html#data-permissions">Data &amp; permissions</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+      <li><a href="/terms.html">Terms</a></li>
+      <li><a href="mailto:support@answerfinch.com">support@answerfinch.com</a></li></ul></div>
+  </div>
+  <nav class="langs" aria-label="Language"><a href="/" hreflang="en" lang="en">English</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/pt/" hreflang="pt" lang="pt">Português</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/ko/" hreflang="ko" lang="ko">한국어</a></nav>
+  <p class="legal">Lazy Labs, Republic of Korea. Google Forms is a trademark of Google LLC. Answerfinch is an independent add-on.</p>
+  <!-- business-info:start -->
+  <section class="business-info" id="business-info" aria-labelledby="business-info-title">
+    <h2 id="business-info-title">Business information</h2>
+    <dl>
+      <div><dt>Business name</dt><dd><span lang="ko">레이지 랩스(Lazy Labs)</span></dd></div>
+      <div><dt>Representative</dt><dd><span lang="ko">임승혁</span></dd></div>
+      <div><dt>Business and complaints address</dt><dd><span lang="ko">경기도 부천시 소사구 소삼로10번길 6</span></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+8250219452027">0502-1945-2027</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:support@answerfinch.com">support@answerfinch.com</a></dd></div>
+      <div><dt>Business registration no.</dt><dd>289-24-02816</dd></div>
+      <div><dt>Web hosting</dt><dd>GitHub, Inc. (GitHub Pages)</dd></div>
+      <div><dt>Korean mail-order business registration</dt><dd>Currently exempt</dd></div>
+    </dl>
+    <p><a href="/terms.html" hreflang="en">Terms of Service</a></p>
+  </section>
+  <!-- business-info:end -->
+</footer>
+</body>
+</html>

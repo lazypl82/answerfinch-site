@@ -43,6 +43,8 @@
   <p>To check which build is running on your form, open Answerfinch and go to <strong>Plan → Details and data → Support diagnostics</strong>. Find the <code>version</code> field and compare it with the build below.</p>
 
   <ol class="dated-records" role="list">
+    <li><a class="dated-record" href="#v10-20"><time datetime="2026-12-21">21 Dec 2026</time><span class="record-subject">v10.20</span><span class="record-change">The Send log tells you when it can't refresh</span><span class="record-arrow" aria-hidden="true">→</span></a></li>
+    <li><a class="dated-record" href="#v10-19"><time datetime="2026-12-18">18 Dec 2026</time><span class="record-subject">v10.19</span><span class="record-change">The Send log opens with your latest emails</span><span class="record-arrow" aria-hidden="true">→</span></a></li>
     <li><a class="dated-record" href="#v10-18"><time datetime="2026-12-17">17 Dec 2026</time><span class="record-subject">v10.18</span><span class="record-change">Every response</span><span class="record-arrow" aria-hidden="true">→</span></a></li>
     <li><a class="dated-record" href="#v10-17-1"><time datetime="2026-12-17">17 Dec 2026</time><span class="record-subject">v10.17.1</span><span class="record-change">Up to 5 To addresses on Free</span><span class="record-arrow" aria-hidden="true">→</span></a></li>
     <li><a class="dated-record" href="#v10-17"><time datetime="2026-12-15">15 Dec 2026</time><span class="record-subject">v10.17</span><span class="record-change">Up to three conditions in a rule</span><span class="record-arrow" aria-hidden="true">→</span></a></li>
@@ -57,8 +59,30 @@
     <li><a class="dated-record" href="#v10-8"><time datetime="2026-12-01">1 Dec 2026</time><span class="record-subject">v10.8</span><span class="record-change">Clearer guidance when a question is removed</span><span class="record-arrow" aria-hidden="true">→</span></a></li>
   </ol>
 
+  <section class="section record-detail" id="v10-20" aria-labelledby="v10-20-title" tabindex="-1">
+    <h2 id="v10-20-title">v10.20: The Send log tells you when it can't refresh</h2>
+    <p class="kicker">Marketplace script version 30 · <code>3e4a9b6129f0</code></p>
+    <ul>
+      <li>If the latest records don't load within 20 seconds, Answerfinch now says so and lets you try again. Before, the Send log could stay on Checking….</li>
+      <li>Emails already in the list stay on screen while you try again.</li>
+      <li>How and when your rules send email hasn't changed. Google permissions and prices are the same.</li>
+    </ul>
+  </section>
+
+  <section class="section record-detail" id="v10-19" aria-labelledby="v10-19-title" tabindex="-1">
+    <h2 id="v10-19-title">v10.19: The Send log opens with your latest emails</h2>
+    <p class="kicker">Marketplace script version 29 · <code>d8021d1672da</code></p>
+    <ul>
+      <li>When you open Send log, Answerfinch now loads the latest records. Before, an email that had just gone out could be missing from the list until you chose Refresh.</li>
+      <li>On Free, one rule runs at a time across your Google account. If a rule is off because your Free rule is in another form, Answerfinch now says so and lets you switch to this one.</li>
+      <li>A new rule made with Set up a confirmation email now starts with Every response selected. <a href="/help/personalized-confirmation-email.html">How to set it up</a></li>
+      <li>Rules you already saved stay as they are. Turning on Every response doesn't send emails for past submissions, but editing and resubmitting an older response may send one.</li>
+      <li>Google permissions are unchanged.</li>
+    </ul>
+  </section>
+
   <section class="section record-detail" id="v10-18" aria-labelledby="v10-18-title" tabindex="-1">
-    <h2 id="v10-18-title">v10.18 — Every response</h2>
+    <h2 id="v10-18-title">v10.18: Every response</h2>
     <p class="kicker">Marketplace script version 28 · <code>53d95125e4f2</code></p>
     <ul>
       <li>Choose Every response to set up automatic emails for new form submissions. Notify me or my team now starts with it. <a href="/help/email-notifications-with-responses.html">How to set it up</a></li>
@@ -70,7 +94,7 @@
   </section>
 
   <section class="section record-detail" id="v10-17-1" aria-labelledby="v10-17-1-title" tabindex="-1">
-    <h2 id="v10-17-1-title">v10.17.1 — Up to 5 To addresses on Free</h2>
+    <h2 id="v10-17-1-title">v10.17.1: Up to 5 To addresses on Free</h2>
     <p class="kicker">Marketplace script version 27 · <code>4751a546a916</code></p>
     <ul>
       <li>Free can now send one email to up to 5 To addresses, including the respondent's address if used. CC, BCC and answer-based routing to different To lists stay on Pro. <a href="/help/email-notifications-multiple-people.html">How to set it up</a></li>
@@ -80,7 +104,7 @@
   </section>
 
   <section class="section record-detail" id="v10-17" aria-labelledby="v10-17-title" tabindex="-1">
-    <h2 id="v10-17-title">v10.17 — Up to three conditions in a rule</h2>
+    <h2 id="v10-17-title">v10.17: Up to three conditions in a rule</h2>
     <p class="kicker">Marketplace script version 26 · <code>2c33af966983</code></p>
     <ul>
       <li>A rule can have up to three conditions. Choose Add condition, then Match all conditions or Match any condition. This works on Free and Pro. <a href="/help/conditional-email-notifications.html">How to set it up</a></li>
@@ -91,7 +115,7 @@
   </section>
 
   <section class="section record-detail" id="v10-16" aria-labelledby="v10-16-title" tabindex="-1">
-    <h2 id="v10-16-title">v10.16 — A first test from a running rule</h2>
+    <h2 id="v10-16-title">v10.16: A first test from a running rule</h2>
     <p class="kicker">Marketplace script version 25 · <code>ec8962620b60</code></p>
     <ul>
       <li>If your first rule is already running and a first test is still available, you can choose Send a test on the rule card.</li>
@@ -101,7 +125,7 @@
   </section>
 
   <section class="section record-detail" id="v10-15" aria-labelledby="v10-15-title" tabindex="-1">
-    <h2 id="v10-15-title">v10.15 — A clearer first test and Free status</h2>
+    <h2 id="v10-15-title">v10.15: A clearer first test and Free status</h2>
     <p class="kicker">Marketplace script version 24 · <code>f5716bbaa5c9</code></p>
     <ul>
       <li>After Google accepts a test you send with Send me a test, a Test sent message opens. Choose View Send log if there’s a saved entry, or Back to Rules if there isn’t.</li>
@@ -111,7 +135,7 @@
   </section>
 
   <section class="section record-detail" id="v10-14" aria-labelledby="v10-14-title" tabindex="-1">
-    <h2 id="v10-14-title">v10.14 — Clearer sending limits and matching previews</h2>
+    <h2 id="v10-14-title">v10.14: Clearer sending limits and matching previews</h2>
     <p class="kicker">Marketplace script version 23 · <code>426ea450e114</code></p>
     <ul>
       <li>Plan shows Recipients left under Google’s daily limit and, when available, the time it was checked. Send log shows the same limit at the top and says when it has been reached.</li>
@@ -124,7 +148,7 @@
   </section>
 
   <section class="section record-detail" id="v10-13" aria-labelledby="v10-13-title" tabindex="-1">
-    <h2 id="v10-13-title">v10.13 — Dated records in the Send log</h2>
+    <h2 id="v10-13-title">v10.13: Dated records in the Send log</h2>
     <p class="kicker">Marketplace script version 22 · <code>178ecb942911</code></p>
     <ul>
       <li>Each Send log record shows the date and time it was recorded, in your browser's time zone.</li>
@@ -134,7 +158,7 @@
   </section>
 
   <section class="section record-detail" id="v10-12" aria-labelledby="v10-12-title" tabindex="-1">
-    <h2 id="v10-12-title">v10.12 — A clearer Pro purchase notice</h2>
+    <h2 id="v10-12-title">v10.12: A clearer Pro purchase notice</h2>
     <p class="kicker">Marketplace script version 21 · <code>356e651bb1ec</code></p>
     <ul>
       <li>Before you connect a Pro license, Plan explains your right to withdraw from the purchase and links to the withdrawal and refund terms.</li>
@@ -144,7 +168,7 @@
   </section>
 
   <section class="section record-detail" id="v10-11" aria-labelledby="v10-11-title" tabindex="-1">
-    <h2 id="v10-11-title">v10.11 — Choose when a Free rule starts</h2>
+    <h2 id="v10-11-title">v10.11: Choose when a Free rule starts</h2>
     <p class="kicker">Marketplace script version 20 · <code>eb3d76e39619</code></p>
     <ul>
       <li>On Free, saving a rule no longer starts it on its own. Choose Save and start, or Save only. If another rule is already running, it keeps running and you can choose Switch to this rule.</li>
@@ -156,7 +180,7 @@
   </section>
 
   <section class="section record-detail" id="v10-10" aria-labelledby="v10-10-title" tabindex="-1">
-    <h2 id="v10-10-title">v10.10 — A clearer editor and an optional review invitation</h2>
+    <h2 id="v10-10-title">v10.10: A clearer editor and an optional review invitation</h2>
     <p class="kicker">Marketplace script version 19 · <code>997b95055e67</code></p>
     <ul>
       <li>The editor gives the BCC field, Reply-To warning and answer-mapping rows less unused space. The Korean label for replies to the sending account is clearer.</li>
@@ -166,7 +190,7 @@
   </section>
 
   <section class="section record-detail" id="v10-9" aria-labelledby="v10-9-title" tabindex="-1">
-    <h2 id="v10-9-title">v10.9 — Advanced delivery options for Pro</h2>
+    <h2 id="v10-9-title">v10.9: Advanced delivery options for Pro</h2>
     <p class="kicker">Marketplace script version 18 · <code>3fa04b61f5fe</code></p>
     <ul>
       <li>A Pro rule can send one email to up to 10 recipients across To, CC and BCC. You no longer need a separate rule for everyone who should receive that same email.</li>
@@ -176,7 +200,7 @@
   </section>
 
   <section class="section record-detail" id="v10-8" aria-labelledby="v10-8-title" tabindex="-1">
-    <h2 id="v10-8-title">v10.8 — Clearer guidance when a question is removed</h2>
+    <h2 id="v10-8-title">v10.8: Clearer guidance when a question is removed</h2>
     <p class="kicker">Marketplace script version 17 · <code>6c2bda9c3f74</code></p>
     <ul>
       <li>If a recipient question is deleted from a form, the editor shows the full warning, even in a narrow window. Instructions use the current Recipient and Condition labels.</li>
@@ -188,7 +212,7 @@
 <footer>
   <h2 class="visually-hidden">Site links</h2>
   <div class="cols">
-    <div><a class="mark" href="/"><img src="/assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a><p class="tagline">Email routing for Google Forms, by Lazy Labs.</p></div>
+    <div><a class="mark" href="/"><img src="/assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a><p class="tagline">Email routing for Google Forms™, by Lazy Labs.</p></div>
     <div><h3>Guides</h3><ul>
       <li><a href="/help/email-notifications-with-responses.html">Responses in your email</a></li>
       <li><a href="/help/conditional-email-notifications.html">Email based on answers</a></li>

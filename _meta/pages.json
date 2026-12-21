@@ -11,7 +11,7 @@
       "x_default": true,
       "type": "website",
       "priority": "1.0",
-      "title": "Answerfinch: Form Notifications & Email Routing for Google Forms",
+      "title": "Answerfinch: Form Notifications & Email Routing for Google Forms™",
       "description": "Answerfinch emails Google Forms™ responses based on answers to you, your team or the respondent. Free runs one rule at a time; Pro is $4 a month or $29 a year.",
       "jsonld": "software",
       "lastmod": "2026-12-18"
@@ -23,7 +23,7 @@
       "translation_group": "home",
       "type": "website",
       "priority": "0.9",
-      "title": "Answerfinch: notificaciones y correos según la respuesta en Formularios de Google",
+      "title": "Answerfinch: notificaciones y correos según la respuesta en Formularios de Google™",
       "description": "Answerfinch manda correos de Formularios de Google™ según las respuestas: a ti, a tu equipo o a quien respondió. Una regla gratis a la vez; Pro, 4 USD al mes.",
       "lastmod": "2026-12-18",
       "jsonld": "software"
@@ -35,7 +35,7 @@
       "translation_group": "home",
       "type": "website",
       "priority": "0.9",
-      "title": "Answerfinch: notificações e e-mails conforme a resposta nos Formulários Google",
+      "title": "Answerfinch: notificações e e-mails conforme a resposta nos Formulários Google™",
       "description": "O Answerfinch envia e-mails dos Formulários Google™ conforme as respostas: para você, sua equipe ou quem respondeu. Uma regra grátis por vez; Pro, US$ 4/mês.",
       "lastmod": "2026-12-18",
       "jsonld": "software"
@@ -47,7 +47,7 @@
       "translation_group": "home",
       "type": "website",
       "priority": "0.9",
-      "title": "Answerfinch：Google フォームの回答通知とメール振り分け",
+      "title": "Answerfinch：Google フォーム™ の回答通知とメール振り分け",
       "description": "Answerfinch は、Google フォーム™ の回答内容に応じて、ご自身、チーム、回答者本人へ自動でメールを送るアドオンです。無料プランは同時に1件のルール、Pro は月額 US$4 または年額 US$29 です。",
       "lastmod": "2026-12-18",
       "jsonld": "software"
@@ -59,8 +59,8 @@
       "translation_group": "home",
       "type": "website",
       "priority": "0.9",
-      "title": "Answerfinch: 구글 폼(Google 설문지) 응답 자동 메일 알림",
-      "description": "Answerfinch는 구글 폼(Google 설문지) 답변에 따라 나, 팀원, 응답자에게 메일을 자동으로 보내는 부가기능입니다. 무료 플랜은 규칙을 한 번에 1개, Pro는 월 US$4 또는 연 US$29입니다.",
+      "title": "Answerfinch: 구글 폼(Google 설문지™) 응답 자동 메일 알림",
+      "description": "Answerfinch는 구글 폼(Google 설문지™) 답변에 따라 나, 팀원, 응답자에게 메일을 자동으로 보내는 부가기능입니다. 무료 플랜은 규칙을 한 번에 1개, Pro는 월 US$4 또는 연 US$29입니다.",
       "lastmod": "2026-12-18",
       "jsonld": "software"
     },
@@ -72,7 +72,7 @@
       "priority": "0.7",
       "title": "Answerfinch Changelog",
       "description": "See dated Answerfinch releases, including Pro delivery options, editor changes and how to check the build running in Google Forms.",
-      "lastmod": "2026-12-18",
+      "lastmod": "2026-12-21",
       "jsonld": "webpage"
     },
     {
@@ -94,7 +94,7 @@
       "type": "article",
       "priority": "0.8",
       "description": "Google Forms email notifications not arriving? Check Google's own notification settings first, then the Answerfinch send log, rules and daily sending limit.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-21",
       "jsonld": "article"
     },
     {
@@ -160,7 +160,7 @@
       "path": "/help/personalized-confirmation-email.html",
       "type": "article",
       "priority": "0.8",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "translation_group": "personalized-confirmation-email",
       "lang": "en",
       "jsonld": "article"
@@ -174,7 +174,7 @@
       "priority": "0.8",
       "title": "Envía un correo de confirmación personalizado desde Formularios de Google | Answerfinch",
       "description": "Descubre cuándo basta con la copia de respuestas de Formularios de Google y cómo preparar una confirmación personalizada con Answerfinch.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -186,7 +186,7 @@
       "priority": "0.8",
       "title": "Como enviar um e-mail de confirmação personalizado pelos Formulários Google | Answerfinch",
       "description": "Saiba quando a cópia das respostas enviada pelos Formulários Google é suficiente e como preparar uma confirmação personalizada com o Answerfinch.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -198,7 +198,7 @@
       "priority": "0.8",
       "title": "Google フォームから回答者に合わせた確認メールを送る方法 | Answerfinch",
       "description": "Google フォームの回答のコピー送信で十分な場合と、Answerfinch で回答者に合わせた確認メールを用意する方法を説明します。",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -210,7 +210,7 @@
       "priority": "0.8",
       "title": "Google Forms에서 맞춤 확인 메일 보내기 | Answerfinch",
       "description": "Google Forms의 응답 사본만으로 충분한 경우를 확인하고, Answerfinch로 맞춤 확인 메일을 준비하는 방법을 알아보세요.",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -226,7 +226,7 @@
       "path": "/help/conference-signup-confirmation.html",
       "type": "article",
       "priority": "0.8",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -326,6 +326,16 @@
       "title": "Add an \"edit your response\" link to a Google Forms confirmation email | Answerfinch",
       "description": "After someone submits your form, Google can show them a link to edit their response, but your script's email doesn't include it. Here's where that link comes from and what has to be on for it to work.",
       "lastmod": "2026-12-15",
+      "jsonld": "article"
+    },
+    {
+      "file": "help/fix/script-emails-you-not-respondent.html",
+      "path": "/help/fix/script-emails-you-not-respondent.html",
+      "type": "article",
+      "priority": "0.7",
+      "title": "Your Google Forms script emails you instead of the person who filled in the form | Answerfinch",
+      "description": "You wrote a script to send each respondent a confirmation, but the email keeps going to your own address, or to nobody. Here's where the respondent's address comes from and the usual reasons the script reads the wrong one.",
+      "lastmod": "2026-12-18",
       "jsonld": "article"
     },
     {
@@ -453,7 +463,7 @@
       "path": "/support.html",
       "type": "website",
       "priority": "0.4",
-      "description": "How to get help with Answerfinch, the Google Forms add-on by Lazy Labs. Support is by email.",
+      "description": "How to get help with Answerfinch, the Google Forms™ add-on by Lazy Labs. Support is by email.",
       "jsonld": "webpage"
     },
     {

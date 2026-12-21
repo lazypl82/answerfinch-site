@@ -28,7 +28,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#FFFFFF">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Envía un correo de confirmación personalizado desde Formularios de Google", "inLanguage": "es", "url": "https://answerfinch.com/help/es/personalized-confirmation-email.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-12-06T09:00:00+09:00", "dateModified": "2026-12-17T09:00:00+09:00"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Envía un correo de confirmación personalizado desde Formularios de Google", "inLanguage": "es", "url": "https://answerfinch.com/help/es/personalized-confirmation-email.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-12-06T09:00:00+09:00", "dateModified": "2026-12-18T09:00:00+09:00"}</script>
 <!-- meta:end -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","publisher":{"@id":"https://lazylabshq.com/#org"},"inLanguage":"es","mainEntity":[{"@type":"Question","name":"¿Formularios de Google puede enviar un correo de confirmación automáticamente?","acceptedAnswer":{"@type":"Answer","text":"Sí, una copia de la respuesta. En Configuración y después Respuestas, recopila las direcciones de correo electrónico y, en Enviar a los encuestados una copia de su respuesta, elige Cuando se solicite o Siempre."}},{"@type":"Question","name":"¿El correo de confirmación puede incluir mi propio mensaje?","acceptedAnswer":{"@type":"Answer","text":"No con la copia de respuestas de Google. Un complemento como Answerfinch envía tu propio mensaje, con las respuestas que elijas, a la dirección que recopiló el formulario o a una pregunta de correo, y puede enviarlo solo con ciertas respuestas. El plan gratuito ejecuta una regla a la vez en toda tu cuenta de Google."}}]}</script>
 <link rel="preload" href="/assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
@@ -45,8 +45,8 @@
 <main>
 <p class="kicker">Guía</p>
 <h1>Envía un correo de confirmación personalizado desde Formularios de Google</h1>
-<p class="dek">Si las personas solo necesitan una copia de sus respuestas, Formularios de Google puede enviársela. Usa Answerfinch si quieres enviar tu propio mensaje, con sus respuestas incluidas, o enviarlo solo con ciertas respuestas.</p>
-<p class="soft">Última actualización: 14 de diciembre de 2026</p>
+<p class="dek">Si las personas solo necesitan una copia de sus respuestas, Formularios de Google™ puede enviársela. Usa Answerfinch si quieres enviar tu propio mensaje, con sus respuestas incluidas, o enviarlo solo con ciertas respuestas.</p>
+<p class="soft">Última actualización: 18 de diciembre de 2026</p>
 <p><b>Respuesta corta:</b> Formularios de Google puede enviar a quien responde una copia de sus respuestas: en Configuración y después Respuestas, recopila las direcciones de correo electrónico y activa Enviar a los encuestados una copia de su respuesta. Para enviar tu propio mensaje con sus respuestas, o solo con ciertas respuestas, usa un complemento como Answerfinch y elige como destinatario a quien respondió.</p>
 
 <h2>Primero, comprueba si te basta con la copia de respuestas de Google</h2>
@@ -72,12 +72,11 @@
 
 <h2>1. Elige cuándo se envía</h2>
 <p>Abre Answerfinch desde el menú de complementos del formulario. La primera vez, es posible que veas Conecta este formulario; elige Empezar en este formulario. Después elige Configurar confirmación, o Nueva regla si ya tienes reglas en este formulario. Configurar confirmación abre el editor con Quien respondió seleccionado. Si ves Crear regla en el plan gratuito, elige esa opción para abrir el editor. Escribe Confirmación de inscripción en Nombre de la regla. Si quieres cambiar una regla que ya tienes, abre Acciones de la regla (⋮) en esa regla y elige Editar regla.</p>
-<p>En Condición, elige Nombre y después Con respuesta. La pregunta Nombre es obligatoria, así que todas las respuestas enviadas cumplen la condición. Si solo un tipo de inscripción debe recibir el correo, usa esa pregunta con Es igual a y elige el valor. Puedes añadir hasta tres condiciones con Añadir condición, pero una basta para confirmar todas las inscripciones.</p>
+<p>En Condición, elige Cada respuesta. Si abriste el editor con Configurar confirmación, ya está seleccionada. Activar Cada respuesta no envía correos por las inscripciones que ya tienes. Si una inscripción anterior se edita y se vuelve a enviar, puede enviarse un correo.</p>
+<p>¿Quieres confirmar solo un tipo de inscripción? Selecciona Con condiciones, elige la pregunta que distingue las inscripciones, después Es igual a, y selecciona el valor. Puedes añadir hasta tres condiciones con Añadir condición.</p>
 
 <h2>2. Elige quién lo recibe</h2>
 <p>En Destinatario, elige Quien respondió y después Correo de Formularios de Google. Si tu formulario pide el correo en una pregunta propia, elige esa pregunta en la misma lista. Si la recopilación de correos está desactivada, o si Answerfinch no puede comprobarla, tendrás que elegir una pregunta antes de poder guardar.</p>
-<p><img alt="Una regla de confirmación: cuando Nombre tiene respuesta, se envía un correo a quien respondió" src="/help/assets/screenshots/confirmation-rule@2x.png" width="760" height="620"></p>
-<p><em>La regla de confirmación en el editor.</em></p>
 <p>Answerfinch envía el correo a una sola dirección tomada de la respuesta. Cualquiera puede escribir la dirección de otra persona en una pregunta de texto, así que no la tomes como prueba de identidad, y haz la primera prueba con tu propia dirección.</p>
 
 <h2>3. Escribe el mensaje</h2>
@@ -88,13 +87,13 @@
 <p>Guarda este correo como comprobante. Si necesitamos algo más, nos pondremos en contacto contigo por separado.</p>
 </blockquote>
 <p>Di solo lo que el formulario puede respaldar. No prometas una aprobación, un pago ni un lugar a menos que algo fuera del formulario lo haya confirmado.</p>
-<p><img alt="El mensaje de confirmación con las respuestas de Nombre y Sesión, y su vista previa" src="/help/assets/screenshots/confirmation-template@2x.png" width="760" height="620"></p>
-<p><em>El mensaje y su vista previa.</em></p>
-<p>La vista previa de la derecha muestra el correo creado a partir de una respuesta reciente que cumple la regla. Si ninguna respuesta reciente cumple la regla, el selector muestra Última (no cumple) y enseña una respuesta que no la cumple. Si el formulario aún no tiene respuestas, muestra Ejemplos y usa respuestas de ejemplo. Si te pide Selecciona una respuesta, elige una de la lista. Elige Actualizar después de hacer cualquier cambio. La vista previa nunca envía nada. Cuando todo esté bien, elige Guardar y revisa el resumen. Si ves Guardar y activar, elígelo para activar los avisos, o elige Solo guardar para guardar la regla sin activar los avisos. Si no, elige Guardar regla.</p>
+<p><img alt="Una regla de confirmación con Cada respuesta y Quien respondió seleccionados, y la vista previa del correo para Sam (pantalla en inglés)" src="/help/assets/screenshots/confirmation-every-response@2x.png" width="760" height="740"></p>
+<p><em>La regla terminada. La imagen muestra la pantalla en inglés y un mensaje más corto que el del ejemplo.</em></p>
+<p>Con Cada respuesta, la vista previa de la derecha muestra el correo creado a partir de la última respuesta. Si elegiste Con condiciones, usa una respuesta reciente que cumple la regla. Si ninguna la cumple, el selector muestra Última (no cumple) y enseña una respuesta que no la cumple. Si el formulario aún no tiene respuestas, muestra Ejemplos y usa respuestas de ejemplo. Si aparece Selecciona una respuesta, elige una de la lista. Elige Actualizar después de hacer cualquier cambio. La vista previa nunca envía nada. Cuando todo esté bien, elige Guardar y revisa el resumen. Si ves Guardar y activar, elígelo para activar los avisos, o elige Solo guardar para guardar la regla sin activar los avisos. Si no, elige Guardar regla.</p>
 
 <h2>4. Activa los avisos y envíate una prueba</h2>
 <p>Si esta regla no está en funcionamiento y ves Vista previa y prueba en la regla, revisa el correo de prueba y elige Activar avisos y enviar prueba.</p>
-<p>En todos los demás casos, activa la regla solo si todavía no está en funcionamiento. En el plan gratuito, si Answerfinch te pregunta si quieres ejecutar esta regla en su lugar, elige <b>Cambiar regla</b>. Esta pasa a ser la única regla en funcionamiento, y la regla que estaba en funcionamiento se desactiva, ya sea en este formulario o en otro.</p>
+<p>En todos los demás casos, activa la regla solo si todavía no está en funcionamiento. En el plan gratuito, si Answerfinch te pregunta si quieres ejecutar esta regla en su lugar, elige <b>Cambiar regla</b>. A partir de ahí solo funciona esta regla. La que estaba activa se desactiva, sea de este formulario o de otro.</p>
 <p>Después elige Enviarme una prueba en la regla. Answerfinch muestra el correo creado a partir de la última respuesta que cumple la regla, y puedes elegir otra respuesta de la lista. Si te pide Selecciona una respuesta, elige una primero. La prueba solo te llega a ti, aunque la regla real le envíe el correo a quien respondió. Elige Enviarme el correo de prueba, o Cancelar.</p>
 <p><img class="sidebar-example" width="270" alt="La vista previa de la prueba con otra respuesta seleccionada" src="/help/assets/screenshots/test-response-selected@2x.png"></p>
 <p><em>La vista previa de la prueba con otra respuesta elegida.</em></p>
@@ -129,7 +128,7 @@
 <footer>
   <h2 class="visually-hidden">Enlaces del sitio</h2>
   <div class="cols">
-    <div><a class="mark" href="/es/"><img src="/assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a><p class="tagline">Correos según la respuesta para Formularios de Google, de Lazy Labs.</p></div>
+    <div><a class="mark" href="/es/"><img src="/assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a><p class="tagline">Correos según la respuesta para Formularios de Google™, de Lazy Labs.</p></div>
     <div><h3>Guías</h3><ul>
       <li><a href="/help/es/email-notifications-with-responses.html">Respuestas en tu correo</a></li>
       <li><a href="/help/es/conditional-email-notifications.html">Correos según la respuesta</a></li>

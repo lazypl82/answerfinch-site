@@ -23,7 +23,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#FFFFFF">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "“Service invoked too many times for one day: email” in a Google Forms script: what counts and what to do", "inLanguage": "en", "url": "https://answerfinch.com/help/fix/daily-email-limit-reached.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-12-14T09:00:00+09:00", "dateModified": "2026-12-15T09:00:00+09:00"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "“Service invoked too many times for one day: email” in a Google Forms script: what counts and what to do", "inLanguage": "en", "url": "https://answerfinch.com/help/fix/daily-email-limit-reached.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-12-14T09:00:00+09:00", "dateModified": "2026-12-21T09:00:00+09:00"}</script>
 <!-- meta:end -->
 <link rel="preload" href="../../assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
@@ -41,13 +41,25 @@
 <h1>“Service invoked too many times for one day: email” in a Google Forms script: what counts and what to do</h1>
 <p class="dek">Your form script stopped sending and the execution log says the service was invoked too many times for one day. It's Google's daily email limit for the account running the script. Here's what counts toward it and how to send less.</p>
 <blockquote class="original-question"><p>Original question: <a href="https://stackoverflow.com/questions/42068737">Stack Overflow #42068737</a> (about 22,000 views as of December 2026).</p></blockquote>
-<p class="soft">Last updated: December 14, 2026</p>
+<p class="soft">Last updated: December 21, 2026</p>
 
 <h2>1. It's a daily recipient limit for one account</h2>
-<p>Apps Script email counts against a daily limit for the account the script runs as. The limit counts recipients, so one email to three addresses uses three. Personal Google accounts have a lower limit than Google Workspace accounts; Google lists the current numbers on its <a href="https://developers.google.com/apps-script/guides/services/quotas">quotas page</a>.</p>
+<p>Apps Script email counts against a daily limit for the account the script runs as. The limit counts recipients, so an email to three addresses has three recipients. Personal Google accounts have a lower limit than Google Workspace accounts; Google lists the current numbers on its <a href="https://developers.google.com/apps-script/guides/services/quotas">quotas page</a>.</p>
 
 <h2>2. Check how many you have left</h2>
 <p><code>MailApp.getRemainingDailyQuota()</code> returns the number of recipients the account running this execution can still email today.</p>
+<h3>What we saw with one recipient</h3>
+<p>In our tests on a personal Google account, the count fell by 2 between the start of a one-recipient send and the next check. It was 1 lower right after the send, and 1 lower again when the next run started. We ran a short script three times on a personal Google account on December 21, 2026. Each run called <code>MailApp.sendEmail()</code> once, with one address.</p>
+<table>
+<thead><tr><th>Run</th><th>Before sending</th><th>Right after sending</th><th>At the next check</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>85</td><td>84</td><td>83</td></tr>
+<tr><td>2</td><td>83</td><td>82</td><td>81</td></tr>
+<tr><td>3</td><td>81</td><td>80</td><td>79</td></tr>
+</tbody>
+</table>
+<p>In a separate test with one email to five people, the count fell by 5. We didn't find an explanation in Google's documentation. We haven't tested a Google Workspace account, and we haven't kept sending until the limit was reached.</p>
+<p>Check the count again when the next run starts. Google says the returned value can vary between executions, so leave some room instead of planning to use every recipient it shows.</p>
 
 <h2>3. Which account is sending?</h2>
 <p>An installable trigger runs as the account that created it, so its emails use that account's limit, even if someone else edits the form. If several scripts or forms run under the same account, they share one limit.</p>

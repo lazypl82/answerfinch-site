@@ -61,7 +61,7 @@
       "priority": "0.9",
       "title": "Answerfinch: 구글 폼(Google 설문지™) 응답 자동 메일 알림",
       "description": "Answerfinch는 구글 폼(Google 설문지™) 답변에 따라 나, 팀원, 응답자에게 메일을 자동으로 보내는 부가기능입니다. 무료 플랜은 규칙을 한 번에 1개, Pro는 월 US$4 또는 연 US$29입니다.",
-      "lastmod": "2026-12-18",
+      "lastmod": "2026-12-21",
       "jsonld": "software"
     },
     {
@@ -86,7 +86,7 @@
       "path": "/help/faq.html",
       "priority": "0.8",
       "jsonld": "faq",
-      "lastmod": "2026-12-18"
+      "lastmod": "2026-12-21"
     },
     {
       "file": "help/email-notifications-not-working.html",
@@ -315,7 +315,7 @@
       "priority": "0.7",
       "title": "\"Service invoked too many times for one day: email\" in a Google Forms script: what counts and what to do | Answerfinch",
       "description": "Your form script stopped sending and the execution log says the service was invoked too many times for one day. It's Google's daily email limit for the account running the script. Here's what counts toward it and how to send less.",
-      "lastmod": "2026-12-15",
+      "lastmod": "2026-12-21",
       "jsonld": "article"
     },
     {

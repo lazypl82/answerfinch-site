@@ -608,6 +608,11 @@ DATED = [
     ('2026-12-21', 'help/email-notifications-not-working.html', '<p>Start with the send log. Open your form, open Answerfinch from the add-on menu (puzzle piece icon), and go to Send log. If it was already open, choose Refresh.</p>\n', "<p>Start with the send log. Open your form, open Answerfinch from the add-on menu (puzzle piece icon), and go to Send log. If it was already open, choose Refresh.</p>\n  <p>If you see “Couldn't refresh the Send log.”, check your internet connection and Answerfinch's Google permissions. Then choose Try again. If your earlier emails are still listed, choose the refresh icon above them. This message is only about loading the list. It doesn't mean an email failed to send.</p>\n"),
     ('2026-12-21', 'help/email-notifications-not-working.html', 'Last updated: December 18, 2026', 'Last updated: December 21, 2026'),
     ('2026-12-21', 'help/email-notifications-not-working.html', '"dateModified": "2026-12-18T09:00:00+09:00"', '"dateModified": "2026-12-21T09:00:00+09:00"'),
+    # 2026-12-21 Google counts 2 for one recipient (lazylabs-ops#80)
+    ('2026-12-21', 'help/email-notifications-not-working.html', 'As of shows when the limit was checked. Test emails count too.</p>', 'As of shows when the limit was checked. Test emails count too. In our tests on a personal Google account, an email to one person lowered this number by 2, so you may reach the limit sooner than it suggests. See <a href="/help/fix/daily-email-limit-reached.html">what we measured</a>.</p>'),
+    ('2026-12-21', 'help/faq.html', "You can check Google's remaining recipient count in Details.</p>", 'You can check Google\'s remaining recipient count in Details. In our tests on a personal Google account, an email to one person lowered that count by 2. See <a href="/help/fix/daily-email-limit-reached.html">what we measured</a>.</p>'),
+    ('2026-12-21', 'help/faq.html', 'You can check Google\'s remaining recipient count in Details."', 'You can check Google\'s remaining recipient count in Details. In our tests on a personal Google account, an email to one person lowered that count by 2. See what we measured."'),
+    ('2026-12-21', 'help/faq.html', 'Last updated: November 23, 2026', 'Last updated: December 21, 2026'),
 ]
 
 

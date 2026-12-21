@@ -615,6 +615,28 @@ DATED = [
     ('2026-12-21', 'help/faq.html', "You can check Google's remaining recipient count in Details.</p>", 'You can check Google\'s remaining recipient count in Details. In our tests on a personal Google account, the count fell by 2 between the start of a one-recipient send and the next check. See <a href="/help/fix/daily-email-limit-reached.html">what we measured</a>.</p>'),
     ('2026-12-21', 'help/faq.html', 'You can check Google\'s remaining recipient count in Details."', 'You can check Google\'s remaining recipient count in Details. In our tests on a personal Google account, the count fell by 2 between the start of a one-recipient send and the next check. See what we measured."'),
     ('2026-12-21', 'help/faq.html', 'Last updated: November 23, 2026', 'Last updated: December 21, 2026'),
+    # 2026-12-21 Second language check: Save options and 'only if it isn't running' restored to match English (lazylabs-ops#70)
+    ('2026-12-21', 'help/pt/email-notifications-with-responses.html', 'Salvar mantém a regra que você escolheu para o Free.', 'Ao salvar, sua regra atual do plano gratuito continua a mesma.'),
+    ('2026-12-21', 'help/pt/email-notifications-with-responses.html', 'escolha <b>Toda resposta</b> para incluir cada nova resposta.', 'escolha <b>Toda resposta</b> para que a regra valha para cada nova resposta.'),
+    ('2026-12-21', 'help/pt/email-notifications-with-responses.html', 'Se <b>Prévia e teste</b> não aparecer, ative a regra pelo botão ao lado dela. Se aparecer uma confirmação com o nome da regra a executar, clique', 'Se <b>Prévia e teste</b> não aparecer, veja se a regra já está em execução. Se não estiver, ative-a pelo botão ao lado dela. Se aparecer uma confirmação com o nome da regra que você quer executar, clique'),
+    ('2026-12-21', 'help/pt/email-notifications-with-responses.html', 'Clique em <b>Salvar</b> e confirme com <b>Salvar regra</b>.', 'Clique em <b>Salvar</b> e revise o resumo. Se aparecer <b>Salvar e ativar</b>, clique para ativar os alertas, ou clique em <b>Apenas salvar</b> para salvar a regra sem ativar os alertas. Caso contrário, clique em <b>Salvar regra</b>. Nenhuma dessas opções envia um e-mail de teste.'),
+    ('2026-12-21', 'help/es/email-notifications-with-responses.html', 'Al guardar, conservas la regla que ya elegiste para Free.', 'Al guardar, se mantiene tu regla actual del plan gratuito.'),
+    ('2026-12-21', 'help/es/email-notifications-with-responses.html', 'elige <b>Cada respuesta</b> para incluir cada respuesta nueva.', 'elige <b>Cada respuesta</b> para que la regla se aplique a cada respuesta nueva.'),
+    ('2026-12-21', 'help/es/email-notifications-with-responses.html', 'usa el interruptor junto a la regla para activarla.', 'comprueba si la regla ya está activa. Si no lo está, actívala con el interruptor que tiene al lado.'),
+    ('2026-12-21', 'help/es/email-notifications-with-responses.html', 'Pulsa <b>Guardar</b> y después <b>Guardar regla</b>.', 'Pulsa <b>Guardar</b> y revisa el resumen. Si ves <b>Guardar y activar</b>, pulsa ese botón para activar los avisos, o pulsa <b>Solo guardar</b> para guardar la regla sin activar los avisos. Si no, pulsa <b>Guardar regla</b>. Ninguna de estas opciones envía un correo de prueba.'),
+    ('2026-12-21', 'help/ja/email-notifications-with-responses.html', '回答の挿入や文字数の上限を確認するには、本文の形式の横にある ⋮「<b>その他のオプション</b>」を開きます。', '挿入した回答や本文の上限についての説明は、本文の形式の横にある ⋮「<b>その他のオプション</b>」で確認できます。'),
+    ('2026-12-21', 'help/ja/email-notifications-with-responses.html', 'が表示されない場合は、ルールの横にあるスイッチをオンにします。', 'が表示されない場合は、ルールがすでに実行中かどうかを確認します。実行中でなければ、ルールの横にあるスイッチをオンにします。'),
+    ('2026-12-21', 'help/ja/email-notifications-with-responses.html', '「<b>保存</b>」を押し、確認画面で「<b>ルールを保存</b>」を選びます。', '「<b>保存</b>」を押して概要を確認します。「<b>保存して開始</b>」が表示されたら、それを押して通知をオンにするか、「<b>保存のみ</b>」を押して通知をオンにせずにルールを保存します。表示されない場合は「<b>ルールを保存</b>」を押します。どの操作でもテストメールは送信されません。'),
+    ('2026-12-21', 'help/ko/email-notifications-with-responses.html', '<b>나 또는 팀에게 알리기</b>를 누르고, 이 설문지에 이미 규칙이 있다면 <b>새 규칙</b>을 누릅니다.', '이 설문지에 이미 규칙이 있다면 <b>새 규칙</b>을, 없다면 <b>나 또는 팀에게 알리기</b>를 누릅니다.'),
+    ('2026-12-21', 'help/ko/email-notifications-with-responses.html', '새 규칙을 저장해도 무료로 실행할 규칙은 그대로입니다.', '저장해도 무료 플랜에서 쓰고 있는 규칙은 바뀌지 않습니다.'),
+    ('2026-12-21', 'help/ko/email-notifications-with-responses.html', '가 보이지 않으면 규칙 옆의 스위치로 규칙을 켭니다.', '가 보이지 않으면 규칙이 이미 실행 중인지 확인합니다. 꺼져 있을 때만 규칙 옆의 스위치를 켭니다.'),
+    ('2026-12-21', 'help/ko/email-notifications-with-responses.html', '<b>저장</b>을 누른 뒤 확인창에서 <b>규칙 저장</b>을 누릅니다.', '<b>저장</b>을 누르고 요약을 확인합니다. <b>저장하고 시작</b>이 보이면 눌러 알림을 켜거나, <b>저장만 하기</b>를 눌러 알림을 켜지 않고 규칙만 저장합니다. 이 버튼이 보이지 않으면 <b>규칙 저장</b>을 누릅니다. 어느 버튼을 눌러도 테스트 메일은 발송되지 않습니다.'),
+    ('2026-12-21', 'help/ko/email-notifications-with-responses.html', '<b>모든 응답</b>을 켜도 이전에 제출된 응답에는 메일을 보내지 않습니다.', '조건이 <b>모든 응답</b>인 규칙을 켜도 이미 제출된 응답에는 메일을 보내지 않습니다.'),
+    ('2026-12-21', 'help/ja/email-notifications-with-responses.html', 'それ以外の場合は、「', 'ルールがすでに実行中の場合や「<b>プレビューとテスト</b>」が表示されない場合は、「'),
+    ('2026-12-21', 'help/pt/email-notifications-with-responses.html', '"dateModified": "2026-12-18T09:00:00+09:00"', '"dateModified": "2026-12-21T09:00:00+09:00"'),
+    ('2026-12-21', 'help/es/email-notifications-with-responses.html', '"dateModified": "2026-12-18T09:00:00+09:00"', '"dateModified": "2026-12-21T09:00:00+09:00"'),
+    ('2026-12-21', 'help/ja/email-notifications-with-responses.html', '"dateModified": "2026-12-18T09:00:00+09:00"', '"dateModified": "2026-12-21T09:00:00+09:00"'),
+    ('2026-12-21', 'help/ko/email-notifications-with-responses.html', '"dateModified": "2026-12-18T09:00:00+09:00"', '"dateModified": "2026-12-21T09:00:00+09:00"'),
 ]
 
 

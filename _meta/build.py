@@ -76,7 +76,7 @@ def jsonld(kind, page):
              "inLanguage": lang.group(1) if lang else "en", "url": SITE + page['path'],
              "publisher": org, "about": {"@id": SITE + "/#app"}}
         if kind == 'article':
-            first = subprocess.run(['git', 'log', '--diff-filter=A', '--follow', '--format=%cs', '--', page['file']], capture_output=True, text=True).stdout.split()
+            first = subprocess.run(['git', 'log', '--diff-filter=A', '--format=%cs', '--', page['file']], capture_output=True, text=True).stdout.split()
             d.update({"author": org, "image": IMG, **({"datePublished": first[-1] + TZ} if first else {}), **({"dateModified": page['lastmod'] + TZ} if page.get('lastmod') else {})})
         return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + '</script>\n'
     if kind == 'organization':

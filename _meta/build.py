@@ -77,6 +77,7 @@ def jsonld(kind, page):
              "publisher": org, "about": {"@id": SITE + "/#app"}}
         if kind == 'article':
             first = subprocess.run(['git', 'log', '--diff-filter=A', '--format=%cs', '--', page['file']], capture_output=True, text=True).stdout.split()
+            first = [page['published']] if page.get('published') else first  # set when a page goes live after its first commit
             d.update({"author": org, "image": IMG, **({"datePublished": first[-1] + TZ} if first else {}), **({"dateModified": page['lastmod'] + TZ} if page.get('lastmod') else {})})
         return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + '</script>\n'
     if kind == 'organization':

@@ -5,13 +5,18 @@ import unittest
 from html.parser import HTMLParser
 from pathlib import Path
 
+from delivery_copy_corrections import DATED
 from home_copy import NEW, PIN, VIDEO
 
 FIXED = {"billing", "sales", "help", "@example.test", "1", "2", "3"}  # The example addresses and the step numbers.
 
 
 def pinned(path):
-    return subprocess.check_output(["git", "show", f"{PIN}:{path}"], text=True)
+    text = subprocess.check_output(["git", "show", f"{PIN}:{path}"], text=True)
+    for day, name, old, new in DATED:  # Approved corrections made after the pin.
+        if name == path and day > "2026-12-18":
+            text = text.replace(old, new)
+    return text
 
 
 def main_of(text):

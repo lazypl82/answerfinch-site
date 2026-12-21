@@ -67,7 +67,7 @@ class VisualRhythm(unittest.TestCase):
         for path in HOMES:
             with self.subTest(path=path):
                 for expression in (r'<div class="withdrawal-notice".*?</div>', r'<!-- business-info:start -->.*?<!-- business-info:end -->', r'<p class="fine">After installing.*?</p>'):
-                    self.assertEqual(re.findall(expression, path.read_text(), re.S), re.findall(expression, baseline(path), re.S))
+                    self.assertEqual(re.findall(expression, path.read_text(), re.S), re.findall(expression, corrected(path.as_posix(), baseline(path)), re.S))
         for name in ("terms.html", "ko/terms.html", "privacy.html", "ko/privacy.html", "ja/tokushoho.html", "install/index.html", "assets/site.css"):
             path = Path(name)
             # Legal pages may differ from the pin only by the approved style links (_meta/style_approvals.py, #40).

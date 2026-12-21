@@ -44,12 +44,12 @@
 <p class="soft">Last updated: December 21, 2026</p>
 
 <h2>1. It's a daily recipient limit for one account</h2>
-<p>Apps Script email counts against a daily limit for the account the script runs as. The limit counts recipients, so one email to three addresses uses three. Personal Google accounts have a lower limit than Google Workspace accounts; Google lists the current numbers on its <a href="https://developers.google.com/apps-script/guides/services/quotas">quotas page</a>.</p>
+<p>Apps Script email counts against a daily limit for the account the script runs as. The limit counts recipients, so an email to three addresses has three recipients. Personal Google accounts have a lower limit than Google Workspace accounts; Google lists the current numbers on its <a href="https://developers.google.com/apps-script/guides/services/quotas">quotas page</a>.</p>
 
 <h2>2. Check how many you have left</h2>
 <p><code>MailApp.getRemainingDailyQuota()</code> returns the number of recipients the account running this execution can still email today.</p>
-<h3>One recipient can use up two</h3>
-<p>In our tests, an email to one person lowered this number by 2, not 1. It fell by 1 right after the send and by 1 more before the next run. We ran a short script three times on a personal Google account on December 21, 2026. Each run called <code>MailApp.sendEmail()</code> once, with one address.</p>
+<h3>What we saw with one recipient</h3>
+<p>In our tests on a personal Google account, the count fell by 2 between the start of a one-recipient send and the next check. It was 1 lower right after the send, and 1 lower again when the next run started. We ran a short script three times on a personal Google account on December 21, 2026. Each run called <code>MailApp.sendEmail()</code> once, with one address.</p>
 <table>
 <thead><tr><th>Run</th><th>Before sending</th><th>Right after sending</th><th>At the next check</th></tr></thead>
 <tbody>
@@ -58,8 +58,8 @@
 <tr><td>3</td><td>81</td><td>80</td><td>79</td></tr>
 </tbody>
 </table>
-<p>In a separate test, one email to five people lowered the number by 5. We didn't find an explanation in Google's documentation. We haven't tested a Google Workspace account, and we haven't kept sending until the limit was reached.</p>
-<p>If you email one person at a time, you may reach the limit sooner than the number suggests. To see what a send really used, check the number at the start of the next run.</p>
+<p>In a separate test with one email to five people, the count fell by 5. We didn't find an explanation in Google's documentation. We haven't tested a Google Workspace account, and we haven't kept sending until the limit was reached.</p>
+<p>Check the count again when the next run starts. Google says the returned value can vary between executions, so leave some room instead of planning to use every recipient it shows.</p>
 
 <h2>3. Which account is sending?</h2>
 <p>An installable trigger runs as the account that created it, so its emails use that account's limit, even if someone else edits the form. If several scripts or forms run under the same account, they share one limit.</p>

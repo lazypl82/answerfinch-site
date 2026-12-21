@@ -19,34 +19,10 @@ def before(path):
 
 
 class Experience(unittest.TestCase):
-    def test_sample_distinct_from_live_preview_in_all_languages(self):
-        expected = {
-            "index.html": "Sample · no email is sent",
-            "es/index.html": "Ejemplo · no se envía ningún correo",
-            "ja/index.html": "サンプル · メールは送信されません",
-            "ko/index.html": "예시 · 메일을 보내지 않아요",
-            "pt/index.html": "Exemplo · nenhum e-mail é enviado",
-        }
-        for path in HOMES:
-            with self.subTest(path=path):
-                text = path.read_text()
-                sample = re.search(r'<figure class="hx-card experience-sample".*?</figure>', text, re.S)[0]
-                self.assertIn(f'id="sample-preview-caption">{expected[str(path)]}</figcaption>', sample)
-                self.assertIn('aria-labelledby="sample-preview-caption"', sample)
-                self.assertNotRegex(sample, r'<(?:a|button|form|input)\b')
-                self.assertRegex(sample, r'<div role="img" aria-label="[^"]+">')
-                old_label = re.search(r'<figure class="hx-card" role="img" (aria-label="[^"]+")>', before(path))[1]
-                self.assertIn(old_label, sample)
-
     def test_billing_keeps_existing_pricing_without_an_unconfirmed_change(self):
-        for path in HOMES:
+        for path in HOMES:  # Prices, limits and legal notes on the homes: _meta/test_home.py.
             with self.subTest(path=path):
-                zone = r'<section id="pricing".*?</section>'
-                current = re.search(zone, path.read_text(), re.S)[0]
-                # Approved, dated corrections (delivery_copy_corrections.DATED) are the only allowed changes.
-                old = re.search(zone, corrected(str(path), before(path)), re.S)[0]
-                self.assertEqual(current, old)
-                self.assertNotIn('change-notice', current)  # No customer's effective date is known to the public site.
+                self.assertNotIn('change-notice', path.read_text())  # No customer's effective date is known to the public site.
         for name in ('install/index.html', 'thank-you.html', 'terms.html', 'ko/terms.html',
                      'privacy.html', 'ko/privacy.html', 'ja/tokushoho.html', 'sitemap.xml', 'robots.txt'):
             expected = before(name)
@@ -72,7 +48,9 @@ class Experience(unittest.TestCase):
     def test_changelog_has_one_link_per_record_and_existing_detail(self):
         current = Path('changelog/index.html').read_text()
         rows = re.findall(r'<a class="dated-record" href="#([\w-]+)"><time datetime="([\d-]+)">([^<]+)</time>', current)
-        self.assertEqual(rows, [('v10-18', '2026-12-17', '17 Dec 2026'),
+        self.assertEqual(rows, [('v10-20', '2026-12-21', '21 Dec 2026'),
+                                ('v10-19', '2026-12-18', '18 Dec 2026'),
+                                ('v10-18', '2026-12-17', '17 Dec 2026'),
                                 ('v10-17-1', '2026-12-17', '17 Dec 2026'),
                                 ('v10-17', '2026-12-15', '15 Dec 2026'),
                                 ('v10-16', '2026-12-14', '14 Dec 2026'),
@@ -88,7 +66,7 @@ class Experience(unittest.TestCase):
         for target, _, _ in rows:
             self.assertEqual(current.count(f'id="{target}"'), 1)
             if f'id="{target}"' not in old:
-                self.assertIn(target, ('v10-18', 'v10-17-1', 'v10-17', 'v10-16', 'v10-15', 'v10-14', 'v10-13', 'v10-12', 'v10-11'))  # added 2026-12-05/06/07/14/17; no earlier text to pin
+                self.assertIn(target, ('v10-20', 'v10-19', 'v10-18', 'v10-17-1', 'v10-17', 'v10-16', 'v10-15', 'v10-14', 'v10-13', 'v10-12', 'v10-11'))  # added 2026-12-05/06/07/14/17/18/21; no earlier text to pin
                 continue
             detail = lambda text: re.search(rf'<section[^>]+id="{target}".*?(<ul>.*?</ul>)', text, re.S)[1]
             self.assertEqual(detail(current), detail(old))
@@ -96,8 +74,8 @@ class Experience(unittest.TestCase):
     def test_guides_use_native_summary_and_open_first_group(self):
         current = Path('help/index.html').read_text()
         self.assertEqual(re.findall(r'<details class="section experience-fold"( open)?>\s*<summary><h2>([^<]+)</h2></summary>', current),
-                         [(' open', 'Get started'), ('', 'Use cases'), ('', 'Compare')])
-        self.assertEqual(current.count('</details>'), 3)
+                         [(' open', 'Get started'), ('', 'Use cases'), ('', 'Compare'), ('', 'Fix your own script')])
+        self.assertEqual(current.count('</details>'), 4)
 
 
 if __name__ == '__main__':

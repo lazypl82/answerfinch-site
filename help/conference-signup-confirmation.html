@@ -23,7 +23,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#FFFFFF">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Confirm conference sign-ups with the time each family picked", "inLanguage": "en", "url": "https://answerfinch.com/help/conference-signup-confirmation.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-11-13T09:00:00+09:00", "dateModified": "2026-12-16T09:00:00+09:00"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Confirm conference sign-ups with the time each family picked", "inLanguage": "en", "url": "https://answerfinch.com/help/conference-signup-confirmation.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-11-13T09:00:00+09:00", "dateModified": "2026-12-18T09:00:00+09:00"}</script>
 <!-- meta:end -->
 <link rel="preload" href="../assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
@@ -39,39 +39,40 @@
 <main>
   <p class="kicker">For teachers</p>
   <h1>Confirm conference sign-ups with the time each family picked</h1>
-  <p class="dek">Families sign up in a Google Forms™ form. You can email the families who choose Yes, with their child's name and the time they picked.</p>
-<p class="soft">Last updated: November 30, 2026</p>
-  <p class="soft">This takes one rule. On Free you can run it as your one active rule across your Google account. If your school manages your Google account, your administrator may decide which add-ons you can install.</p>
+  <p class="dek">Families sign up in a Google Forms™ form, and you can email the ones who choose Yes with their child's name and the time they picked.</p>
+<p class="soft">Last updated: December 18, 2026</p>
+  <p class="soft">You need one rule for this, so Free is enough as long as no other rule is running in your Google account. On a school-managed account, your administrator may decide which add-ons you can install.</p>
 
   <h2>The form</h2>
-  <p>Make a short form, or copy last term's, with these questions:</p>
+  <p>Make a short form, or copy last term's. These are the questions you need:</p>
   <ul class="ruled">
     <li><span class="k">Student name</span><span class="v">short answer, required</span></li>
     <li><span class="k">Time slot</span><span class="v">multiple choice or dropdown, required</span></li>
     <li><span class="k">Attending</span><span class="v">multiple choice, required: Yes, No</span></li>
     <li><span class="k">Email</span><span class="v">short answer, required, with email validation, if you don't collect email addresses</span></li>
   </ul>
-  <p>If families use accounts outside your school, check that they can open and answer the form. Ask your administrator if you can't change who has access.</p>
+  <p>Will families answer from accounts outside your school? Check that they can open the form and submit it. If you can't change who has access, ask your administrator.</p>
 
   <h2>The rule</h2>
   <p class="rule">When <b>Attending</b> is <b>Yes</b>, email the person who filled in the form.</p>
-  <p>Under Recipient, choose Respondent. If the form collects email addresses, choose Google Forms email. If collection is off, or Answerfinch can't check it, choose your Email question.</p>
-  <p>For the subject, try "Your conference time for" followed by the Student name answer. In the message, use Insert answer to add the student's name and the time slot. The email could read:</p>
+  <p>Under Condition, choose When answers match. Pick Attending, then Is equal to, and select Yes.</p>
+  <p>Under Recipient, choose Respondent. Then say where the address comes from: Google Forms email if the form collects addresses, or your Email question if collection is off or Answerfinch can't check it.</p>
+  <p>For the subject, try "Your conference time for" and then the Student name answer. Use Insert answer in the message too, for the name and the time slot. It could read like this:</p>
   <blockquote>
-    <p>Thank you for signing up. We'll meet about Alex at Tuesday 3:30 pm.</p>
+    <p>Thank you for signing up. You picked Tuesday 3:30 pm to talk about Alex.</p>
     <p>If this time no longer works, reply to this email and we'll find another.</p>
   </blockquote>
-  <p class="soft">Two families can still pick the same slot. Say you received their sign-up, and confirm the time yourself if slots can clash.</p>
-  <p>Follow the <a href="personalized-confirmation-email.html">confirmation guide</a> to create the rule and send yourself a test.</p>
+  <p class="soft">Two families can still pick the same slot. If that could happen with yours, just say you received the sign-up and confirm the time yourself.</p>
+  <p>The <a href="personalized-confirmation-email.html">confirmation guide</a> walks through creating the rule and sending yourself a test.</p>
 
   <h2>Before you send the link</h2>
   <ol>
     <li>Fill in the form yourself with your own email address.</li>
-    <li>In Answerfinch, preview the email with that response and save the rule.</li>
+    <li>In Answerfinch, preview the email with that response. If it looks right, save the rule.</li>
     <li>If you see Preview and test on the rule, open it and confirm with Turn on alerts and send test. Otherwise turn alerts on, then choose Send me a test.</li>
-    <li>Check that the email arrived the way you expect, then share the form.</li>
+    <li>Open the email you received. Once it reads the way you want, share the form.</li>
   </ol>
-  <p class="soft">Sent in the send log means Google accepted the email for sending. You can't tell from Sent whether it reached the inbox. Google's daily sending limits also apply, so check them for a large class.</p>
+  <p class="soft">In the send log, Sent means Google accepted the email for sending. It doesn't tell you whether the email reached the inbox. Google's daily sending limits also apply, so check them if you have a large class.</p>
 
   <section class="section" id="related">
     <h2>Related guides</h2>

@@ -608,6 +608,8 @@ DATED = [
     ('2026-12-21', 'help/email-notifications-not-working.html', '<p>Start with the send log. Open your form, open Answerfinch from the add-on menu (puzzle piece icon), and go to Send log. If it was already open, choose Refresh.</p>\n', "<p>Start with the send log. Open your form, open Answerfinch from the add-on menu (puzzle piece icon), and go to Send log. If it was already open, choose Refresh.</p>\n  <p>If you see “Couldn't refresh the Send log.”, check your internet connection and Answerfinch's Google permissions. Then choose Try again. If your earlier emails are still listed, choose the refresh icon above them. This message is only about loading the list. It doesn't mean an email failed to send.</p>\n"),
     ('2026-12-21', 'help/email-notifications-not-working.html', 'Last updated: December 18, 2026', 'Last updated: December 21, 2026'),
     ('2026-12-21', 'help/email-notifications-not-working.html', '"dateModified": "2026-12-18T09:00:00+09:00"', '"dateModified": "2026-12-21T09:00:00+09:00"'),
+    # 2026-12-21 Plain wording of the withdrawal notice, approved by Acrux (lazylabs-ops#70). ko/terms.html keeps the statutory wording.
+    ('2026-12-21', 'ko/index.html', '아직 제공되지 않은 가분 부분과 그 밖의 법정 권리는 그대로입니다.', '따로 나눌 수 있는 서비스에서 아직 제공되지 않은 부분에 대한 청약철회권과 그 밖의 법정 권리는 그대로입니다.'),
 ]
 
 

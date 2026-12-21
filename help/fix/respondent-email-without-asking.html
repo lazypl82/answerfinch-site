@@ -45,7 +45,7 @@
 
 <h2>1. Set email collection to Verified</h2>
 <p>In the form, open <b>Settings</b>, then <b>Responses</b>, and set <b>Collect email addresses</b> to <b>Verified</b>. Do this before you share the form. Each response then comes with the address of the Google account that sent it, and nobody has to type anything.</p>
-<p>To see who answered, open <b>Responses</b> in the form, then <b>Individual</b>. If the form is linked to a spreadsheet, the address is there too.</p>
+<p>To see who answered, open <b>Responses</b> in the form, then <b>Individual</b>, or look in the linked spreadsheet if you have one.</p>
 
 <h2>2. What people see</h2>
 <p>You can't collect addresses quietly. People have to sign in to Google first, and they confirm that their address will be recorded with their response. That notice is on every page of the form. People who want to stay anonymous may decide not to answer.</p>
@@ -54,7 +54,7 @@
 <p><b>Responder input</b> adds a box where people type an address. This setting doesn't require Google sign-in on its own. Forms doesn't verify who owns the address, so someone can enter an address that isn't theirs. Use it when a wrong address now and then is fine.</p>
 
 <h2>4. If the form doesn't collect addresses</h2>
-<p>With <b>Do not collect</b>, Forms doesn't tell you who answered. That's true even if you emailed the form to a list of people you know. If they can't sign in, choose <b>Responder input</b> or ask for an email address in a question. Either way, you're relying on what they type. Say why you need it.</p>
+<p>With <b>Do not collect</b>, Forms doesn't tell you who answered, even if you emailed the form to a list of people you know. If they can't sign in, choose <b>Responder input</b> or ask for an email address in a question. Either way, you're relying on what they type, and it helps to say why you need it.</p>
 
 <h2>5. If you write your own script</h2>
 <p>You can skip this if you don't use Apps Script. In a form submit trigger, <code>e.response.getRespondentEmail()</code> gives you the collected address. If your emails end up in your own inbox instead, see <a href="script-emails-you-not-respondent.html">why a script can read the wrong address</a>.</p>

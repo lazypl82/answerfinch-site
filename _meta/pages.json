@@ -344,7 +344,7 @@
       "type": "article",
       "priority": "0.7",
       "title": "How to see who filled out a Google Form without an email question | Answerfinch",
-      "description": "Google Forms only shows who answered if it recorded each person's email address when they submitted. The setting that records it is Verified, and it asks respondents to sign in.",
+      "description": "Google Forms can record the email address of the signed-in Google account when someone submits a response. Choose Verified to collect it without an email question.",
       "published": "2026-12-22",
       "lastmod": "2026-12-22",
       "jsonld": "article"

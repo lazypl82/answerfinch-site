@@ -62,6 +62,7 @@ Answerfinch is made by Lazy Labs. It is not related to other products named Finc
 - [e or e.namedValues is missing](https://answerfinch.com/help/fix/namedvalues-undefined.html): Two different causes, and how the error message tells you which to check first.
 - [“Service invoked too many times for one day: email”](https://answerfinch.com/help/fix/daily-email-limit-reached.html): What counts toward Google's daily email limit and how to send less.
 - [“Google hasn't verified this app”](https://answerfinch.com/help/fix/unverified-app-warning-trigger.html): Why the warning can appear when you save a trigger and what to check before you continue.
+- [See who filled out a Google Form](https://answerfinch.com/help/fix/respondent-email-without-asking.html): The setting that records each person's email address, what they see, and what to do if they can't sign in.
 - [Add an “edit your response” link to the email](https://answerfinch.com/help/fix/edit-response-link-in-email.html): Where the link comes from and what has to be on for it to work.
 
 ## Policies

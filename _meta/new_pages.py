@@ -27,6 +27,7 @@ NEW_PAGES = {
     'help/fix/daily-email-limit-reached.html': '2026-12-21',  # measured count (lazylabs-ops#80)
     'help/fix/edit-response-link-in-email.html': '2026-12-15',
     'help/fix/script-emails-you-not-respondent.html': '2026-12-18',
+    'help/fix/respondent-email-without-asking.html': '2026-12-22',
 }
 
 

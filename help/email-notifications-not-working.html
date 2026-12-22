@@ -23,7 +23,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#FFFFFF">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Google Forms email notifications not working? What to check", "inLanguage": "en", "url": "https://answerfinch.com/help/email-notifications-not-working.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-11-16T09:00:00+09:00", "dateModified": "2026-12-21T09:00:00+09:00"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Google Forms email notifications not working? What to check", "inLanguage": "en", "url": "https://answerfinch.com/help/email-notifications-not-working.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-11-16T09:00:00+09:00", "dateModified": "2026-12-22T09:00:00+09:00"}</script>
 <!-- meta:end -->
 <link rel="preload" href="../assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
@@ -40,7 +40,7 @@
 <p class="kicker">Guide</p>
 <h1>Google Forms email notifications not working? What to check</h1>
 <p class="dek">Someone filled in your form, but no email arrived. Go through these checks in order. Start with the notifications built into Google Forms™. If you use Answerfinch, continue with the second part.</p>
-<p class="soft">Last updated: December 21, 2026</p>
+<p class="soft">Last updated: December 22, 2026</p>
 
 <h2>Google Forms' own notifications</h2>
 <p>You can receive an email for each new Google Forms response. Check these first.</p>
@@ -55,13 +55,14 @@
 <h2>Answer-based emails with Answerfinch</h2>
 <p>Start with the send log. Open your form, open Answerfinch from the add-on menu (puzzle piece icon), and go to Send log. If it was already open, choose Refresh.</p>
   <p>If you see “Couldn't refresh the Send log.”, check your internet connection and Answerfinch's Google permissions. Then choose Try again. If your earlier emails are still listed, choose the refresh icon above them. This message is only about loading the list. It doesn't mean an email failed to send.</p>
-<p>You can get a summary of recorded failed or unconfirmed sends at your own address, at most once in 24 hours. To send it, you need a later form submission or sidebar visit, the required Google permissions and enough sending quota. Delivery isn't guaranteed. In the summary, you see counts and reasons, without form answers or recipient addresses. To turn these emails off, open Answerfinch and go to Details.</p>
+<p>You can get a summary of recorded failed or unconfirmed sends at your own address, at most once in 24 hours. To send it, you need a later form submission or sidebar visit, the required Google permissions and enough sending quota. Delivery isn't guaranteed. In the summary, you see counts and reasons, without form answers or recipient addresses. The summary can also count rules that stopped after a form change. To turn these emails off, open Answerfinch, go to Settings on the Rules tab and switch off Failure emails.</p>
 
 <h3>If there is no entry for the response</h3>
 <ol>
 <li>Right Google account. You see your rules only in the Google account you used to create them. Open the form while signed in to that account.</li>
 <li>Alerts are on. In Rules, the switch beside the rule should be on. On Free, the line above your rules should read Free · 1 of 1 rule running.</li>
 <li>The rule is active. On Free, you can run one rule at a time across your account. Check that you've selected the rule you want.</li>
+<li>The rule's questions, choices and form settings still work. Answerfinch stops a rule and shows a warning on it if you rename or delete a choice it uses, delete a question it uses, change that question to a type Answerfinch doesn't support, or turn off email collection for a rule that uses the collected address as a recipient or Reply-To. Answerfinch checks for these changes when a new response arrives or when you open Answerfinch in that form. Choose Edit rule, fix the marked question, choice or setting, then choose Save and start or turn the rule back on. After that, it applies to new submissions. Missed emails aren't sent automatically. If the question allows Other, the rule may stay on after you rename or delete a choice, because someone can still type the old answer. Answerfinch still checks responses against your saved conditions, so review those conditions when you change the choices. This doesn't apply to Choose recipients by answer.</li>
 <li>The answer matches the rule. For a text question with Is equal to, check capital letters and spaces: the whole answer must match. For Contains, check that the answer includes the text you entered, with the same capital letters. If an answer doesn't match the rule, you won't send an email for it. You might see no log entry for that response.</li>
 <li>Alerts need reconnecting. If prompted, choose Reconnect alerts. You won't automatically send emails for earlier responses after reconnecting.</li>
 <li>The response is old. You won't send an email automatically once the response is 48 hours old.</li>

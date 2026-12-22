@@ -48,7 +48,7 @@ class Experience(unittest.TestCase):
     def test_changelog_has_one_link_per_record_and_existing_detail(self):
         current = Path('changelog/index.html').read_text()
         rows = re.findall(r'<a class="dated-record" href="#([\w-]+)"><time datetime="([\d-]+)">([^<]+)</time>', current)
-        self.assertEqual(rows, [('v10-20', '2026-12-21', '21 Dec 2026'),
+        self.assertEqual(rows, [('v10-21', '2026-12-22', '22 Dec 2026'), ('v10-20', '2026-12-21', '21 Dec 2026'),
                                 ('v10-19', '2026-12-18', '18 Dec 2026'),
                                 ('v10-18', '2026-12-17', '17 Dec 2026'),
                                 ('v10-17-1', '2026-12-17', '17 Dec 2026'),
@@ -66,7 +66,7 @@ class Experience(unittest.TestCase):
         for target, _, _ in rows:
             self.assertEqual(current.count(f'id="{target}"'), 1)
             if f'id="{target}"' not in old:
-                self.assertIn(target, ('v10-20', 'v10-19', 'v10-18', 'v10-17-1', 'v10-17', 'v10-16', 'v10-15', 'v10-14', 'v10-13', 'v10-12', 'v10-11'))  # added 2026-12-05/06/07/14/17/18/21; no earlier text to pin
+                self.assertIn(target, ('v10-21', 'v10-20', 'v10-19', 'v10-18', 'v10-17-1', 'v10-17', 'v10-16', 'v10-15', 'v10-14', 'v10-13', 'v10-12', 'v10-11'))  # added 2026-12-05/06/07/14/17/18/21/22; no earlier text to pin
                 continue
             detail = lambda text: re.search(rf'<section[^>]+id="{target}".*?(<ul>.*?</ul>)', text, re.S)[1]
             self.assertEqual(detail(current), detail(old))

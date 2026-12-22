@@ -72,7 +72,7 @@
       "priority": "0.7",
       "title": "Answerfinch Changelog",
       "description": "See dated Answerfinch releases, including Pro delivery options, editor changes and how to check the build running in Google Forms.",
-      "lastmod": "2026-12-21",
+      "lastmod": "2026-12-22",
       "jsonld": "webpage"
     },
     {
@@ -94,7 +94,7 @@
       "type": "article",
       "priority": "0.8",
       "description": "Google Forms email notifications not arriving? Check Google's own notification settings first, then the Answerfinch send log, rules and daily sending limit.",
-      "lastmod": "2026-12-21",
+      "lastmod": "2026-12-22",
       "jsonld": "article"
     },
     {
@@ -102,7 +102,7 @@
       "path": "/help/conditional-email-notifications.html",
       "type": "article",
       "priority": "0.8",
-      "lastmod": "2026-12-18",
+      "lastmod": "2026-12-22",
       "translation_group": "conditional-email-notifications",
       "lang": "en",
       "jsonld": "article"
@@ -116,7 +116,7 @@
       "priority": "0.8",
       "title": "Envía notificaciones por correo de Formularios de Google según las respuestas | Answerfinch",
       "description": "Envía cada consulta de Formularios de Google a la persona adecuada de tu equipo con una regla de correo condicional. Revisa la vista previa con una respuesta, haz una prueba y consulta el registro de envíos.",
-      "lastmod": "2026-12-18",
+      "lastmod": "2026-12-22",
       "jsonld": "article"
     },
     {
@@ -128,7 +128,7 @@
       "priority": "0.8",
       "title": "Como enviar notificações por e-mail dos Formulários Google conforme as respostas | Answerfinch",
       "description": "Encaminhe as solicitações recebidas pelos Formulários Google para a pessoa certa da equipe com uma regra de e-mail condicional. Veja a prévia de uma resposta, faça um teste e confira o histórico de envios.",
-      "lastmod": "2026-12-18",
+      "lastmod": "2026-12-22",
       "jsonld": "article"
     },
     {
@@ -140,7 +140,7 @@
       "priority": "0.8",
       "title": "Google フォームの回答に応じてメール通知を送る方法 | Answerfinch",
       "description": "条件付きのメールルールで、Google フォームに届いた問い合わせを担当者に振り分ける方法。回答をもとにプレビューし、テストして、送信履歴を確認します。",
-      "lastmod": "2026-12-18",
+      "lastmod": "2026-12-22",
       "jsonld": "article"
     },
     {
@@ -152,7 +152,7 @@
       "priority": "0.8",
       "title": "답변에 따라 Google Forms 이메일 알림 보내기 | Answerfinch",
       "description": "조건부 이메일 규칙으로 Google Forms 문의를 알맞은 팀원에게 보내는 방법입니다. 응답으로 메일을 미리 보고, 테스트하고, 발송 기록을 확인하세요.",
-      "lastmod": "2026-12-18",
+      "lastmod": "2026-12-22",
       "jsonld": "article"
     },
     {

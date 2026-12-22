@@ -43,6 +43,7 @@
   <p>To check which build is running on your form, open Answerfinch and go to <strong>Plan → Details and data → Support diagnostics</strong>. Find the <code>version</code> field and compare it with the build below.</p>
 
   <ol class="dated-records" role="list">
+    <li><a class="dated-record" href="#v10-21"><time datetime="2026-12-22">22 Dec 2026</time><span class="record-subject">v10.21</span><span class="record-change">A rule stops when your form changes under it</span><span class="record-arrow" aria-hidden="true">→</span></a></li>
     <li><a class="dated-record" href="#v10-20"><time datetime="2026-12-21">21 Dec 2026</time><span class="record-subject">v10.20</span><span class="record-change">The Send log tells you when it can't refresh</span><span class="record-arrow" aria-hidden="true">→</span></a></li>
     <li><a class="dated-record" href="#v10-19"><time datetime="2026-12-18">18 Dec 2026</time><span class="record-subject">v10.19</span><span class="record-change">The Send log opens with your latest emails</span><span class="record-arrow" aria-hidden="true">→</span></a></li>
     <li><a class="dated-record" href="#v10-18"><time datetime="2026-12-17">17 Dec 2026</time><span class="record-subject">v10.18</span><span class="record-change">Every response</span><span class="record-arrow" aria-hidden="true">→</span></a></li>
@@ -58,6 +59,20 @@
     <li><a class="dated-record" href="#v10-9"><time datetime="2026-12-03">3 Dec 2026</time><span class="record-subject">v10.9</span><span class="record-change">Advanced delivery options for Pro</span><span class="record-arrow" aria-hidden="true">→</span></a></li>
     <li><a class="dated-record" href="#v10-8"><time datetime="2026-12-01">1 Dec 2026</time><span class="record-subject">v10.8</span><span class="record-change">Clearer guidance when a question is removed</span><span class="record-arrow" aria-hidden="true">→</span></a></li>
   </ol>
+
+  <section class="section record-detail" id="v10-21" aria-labelledby="v10-21-title" tabindex="-1">
+    <h2 id="v10-21-title">v10.21: A rule stops when your form changes under it</h2>
+    <p class="kicker">Marketplace script version 31 · <code>c169f972af45</code></p>
+    <ul>
+      <li>If you rename or delete a choice a rule uses, delete a question it uses, change that question to a type Answerfinch doesn't support, or turn off email collection for a rule that uses the collected address as a recipient or Reply-To, Answerfinch now stops the rule and shows a warning on it.</li>
+      <li>To restart it, choose Edit rule, fix the marked question, choice or setting, then choose Save and start or turn the rule back on. Missed emails aren't sent automatically. Failure emails can also tell you when a form change stops a rule.</li>
+      <li>If the question allows Other, the rule may stay on after you rename or delete a choice, because someone can still type the old answer. Review your conditions when you change the choices. This doesn&#x27;t apply to Choose recipients by answer.</li>
+      <li>The rule you switch to on Free shows Updating your free rule… until the switch finishes.</li>
+      <li>When Undo is offered after you turn a rule on or off, it now stays for 8 seconds instead of 3. It doesn't disappear while your pointer or keyboard focus is on the notice.</li>
+      <li>If a license key isn't in the right format, Answerfinch now says so: That doesn't look like a license key. Copy the whole key from your purchase email. Before, it said Check the highlighted fields. without marking a field.</li>
+      <li>Prices and Google permissions haven't changed.</li>
+    </ul>
+  </section>
 
   <section class="section record-detail" id="v10-20" aria-labelledby="v10-20-title" tabindex="-1">
     <h2 id="v10-20-title">v10.20: The Send log tells you when it can't refresh</h2>

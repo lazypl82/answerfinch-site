@@ -14,6 +14,11 @@ PAGES = {  # page -> asset prefix used by its existing site.css link
 }
 
 
+# 2026-12-23 · lazylabs-ops#110: ko/terms.html used a header class no stylesheet defines, so its logo filled the first screen.
+# Same class as the other legal pages; no text changes.
+HEADER_CLASS = {"ko/terms.html": ('<header class="site-header">', '<header class="top">')}
+
+
 def _block(name):
     prefix = PAGES[name]
     anchor = f'<link rel="stylesheet" href="{prefix}site.css">\n'
@@ -27,4 +32,5 @@ def styled(name, text):
     anchor, block = _block(name)
     if text.count(anchor) != 1:
         raise AssertionError(f"{name}: site.css anchor must appear exactly once")
-    return text.replace(anchor, anchor + block)
+    text = text.replace(anchor, anchor + block)
+    return text.replace(*HEADER_CLASS[name]) if name in HEADER_CLASS else text

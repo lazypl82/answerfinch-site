@@ -14,7 +14,7 @@
       "title": "Answerfinch: Form Notifications & Email Routing for Google Forms™",
       "description": "Answerfinch emails Google Forms™ responses based on answers to you, your team or the respondent. Free runs one rule at a time; Pro is $4 a month or $29 a year.",
       "jsonld": "software",
-      "lastmod": "2026-12-18"
+      "lastmod": "2026-12-23"
     },
     {
       "file": "es/index.html",
@@ -86,7 +86,7 @@
       "path": "/help/faq.html",
       "priority": "0.8",
       "jsonld": "faq",
-      "lastmod": "2026-12-21"
+      "lastmod": "2026-12-23"
     },
     {
       "file": "help/email-notifications-not-working.html",
@@ -94,7 +94,7 @@
       "type": "article",
       "priority": "0.8",
       "description": "Google Forms email notifications not arriving? Check Google's own notification settings first, then the Answerfinch send log, rules and daily sending limit.",
-      "lastmod": "2026-12-22",
+      "lastmod": "2026-12-23",
       "jsonld": "article"
     },
     {
@@ -356,7 +356,7 @@
       "priority": "0.8",
       "title": "Send Google Forms email notifications to multiple people | Answerfinch",
       "description": "Send the same Google Forms response notification to multiple people. Add up to 5 To addresses on Free or send one email to up to 10 people with To, CC and BCC on Pro.",
-      "lastmod": "2026-12-18",
+      "lastmod": "2026-12-23",
       "translation_group": "email-notifications-multiple-people",
       "lang": "en",
       "jsonld": "article"
@@ -406,7 +406,7 @@
       "priority": "0.8",
       "title": "Google Forms 이메일 알림을 여러 사람에게 보내기 | Answerfinch",
       "description": "같은 Google Forms 응답 알림을 여러 사람에게 보내세요. 무료 플랜에서는 받는 사람(To)을 최대 5명까지, Pro에서는 받는 사람·참조·숨은 참조를 합쳐 최대 10명에게 메일 한 통을 보낼 수 있습니다.",
-      "lastmod": "2026-12-21",
+      "lastmod": "2026-12-23",
       "jsonld": "article"
     },
     {

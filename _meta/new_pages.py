@@ -16,7 +16,7 @@ NEW_PAGES = {
     'help/es/email-notifications-multiple-people.html': '2026-12-21',  # #54 nav
     'help/pt/email-notifications-multiple-people.html': '2026-12-21',  # #54 nav
     'help/ja/email-notifications-multiple-people.html': '2026-12-21',  # #54 nav
-    'help/ko/email-notifications-multiple-people.html': '2026-12-21',  # #54 nav
+    'help/ko/email-notifications-multiple-people.html': '2026-12-23',  # #54 nav
     'help/es/personalized-confirmation-email.html': '2026-12-18',  # #54 nav
     'help/pt/personalized-confirmation-email.html': '2026-12-18',  # #54 nav
     'help/ja/personalized-confirmation-email.html': '2026-12-18',  # #54 nav

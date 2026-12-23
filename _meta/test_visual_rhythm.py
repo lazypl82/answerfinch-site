@@ -11,6 +11,7 @@ from internal_links import LINK_CHANGES
 from new_pages import is_new
 from style_approvals import styled
 from site_footer import approved as footer_approved
+from legal_jsonld import described
 
 
 def approved(path, text):
@@ -70,8 +71,9 @@ class VisualRhythm(unittest.TestCase):
                     self.assertEqual(re.findall(expression, path.read_text(), re.S), re.findall(expression, corrected(path.as_posix(), baseline(path)), re.S))
         for name in ("terms.html", "ko/terms.html", "privacy.html", "ko/privacy.html", "ja/tokushoho.html", "install/index.html", "assets/site.css"):
             path = Path(name)
-            # Legal pages may differ from the pin only by the approved style links (_meta/style_approvals.py, #40).
-            self.assertEqual(path.read_text(), styled(name, approved(name, baseline(path))), name)
+            # Legal pages may differ from the pin only by the approved style links (_meta/style_approvals.py, #40), the
+            # shared footer (_meta/site_footer.py, #55) and one structured-data block (_meta/legal_jsonld.py, #52).
+            self.assertEqual(path.read_text(), described(name, styled(name, approved(name, baseline(path)))), name)
 
     def test_checkout_return_only_changes_style_and_its_hash(self):
         path = Path("thank-you.html")

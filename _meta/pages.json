@@ -483,10 +483,11 @@
       "type": "website",
       "priority": "0.3",
       "description": "Where Answerfinch processes Google Forms responses, the six scopes declared in the add-on Apps Script manifest and the Google profile permission also shown on the Marketplace listing, and how it handles billing and diagnostics.",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-23",
       "lang": "en",
       "translation_group": "privacy",
-      "x_default": true
+      "x_default": true,
+      "jsonld": "webpage"
     },
     {
       "file": "ko/privacy.html",
@@ -494,18 +495,20 @@
       "lang": "ko",
       "translation_group": "privacy",
       "priority": "0.3",
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-23",
       "title": "Answerfinch 개인정보처리방침",
-      "description": "Answerfinch의 설문 응답 처리, Google 권한, 개인정보 보유와 파기, 국외 이전 및 정보주체 권리 안내입니다."
+      "description": "Answerfinch의 설문 응답 처리, Google 권한, 개인정보 보유와 파기, 국외 이전 및 정보주체 권리 안내입니다.",
+      "jsonld": "webpage"
     },
     {
       "file": "ja/tokushoho.html",
       "path": "/ja/tokushoho.html",
       "lang": "ja",
       "priority": "0.5",
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-23",
       "title": "特定商取引法に基づく表記 | Answerfinch",
-      "description": "Answerfinchの提供事業者、Proの料金と支払時期、利用開始、解約・返金条件、動作環境をご案内します。"
+      "description": "Answerfinchの提供事業者、Proの料金と支払時期、利用開始、解約・返金条件、動作環境をご案内します。",
+      "jsonld": "webpage"
     },
     {
       "file": "terms.html",
@@ -514,9 +517,10 @@
       "type": "website",
       "priority": "0.3",
       "description": "Answerfinch terms for Pro billing, cancellation, refunds, and the notice and data export instructions we provide before ending the service.",
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-23",
       "translation_group": "terms",
-      "x_default": true
+      "x_default": true,
+      "jsonld": "webpage"
     },
     {
       "file": "ko/terms.html",
@@ -524,9 +528,10 @@
       "lang": "ko",
       "translation_group": "terms",
       "priority": "0.3",
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-23",
       "title": "Answerfinch 이용약관 및 청약철회 안내",
-      "description": "Answerfinch Pro 결제, 해지, 청약철회, 환불과 서비스 종료 전 공지 및 데이터 내보내기 안내입니다."
+      "description": "Answerfinch Pro 결제, 해지, 청약철회, 환불과 서비스 종료 전 공지 및 데이터 내보내기 안내입니다.",
+      "jsonld": "webpage"
     },
     {
       "file": "help/email-alert-for-urgent-responses.html",

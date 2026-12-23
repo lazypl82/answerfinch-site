@@ -10,6 +10,7 @@ from delivery_copy_corrections import corrected
 from internal_links import LINK_CHANGES
 from new_pages import is_new
 from style_approvals import styled
+from legal_footer import without_english_address
 from site_footer import approved as footer_approved
 from legal_jsonld import described
 
@@ -58,7 +59,7 @@ class VisualRhythm(unittest.TestCase):
                     continue  # Registered in _meta/new_pages.py: no baseline text exists to pin.
                 # The 2026-12-05 delivery-copy corrections and internal-link changes are the only approved changes since the baseline.
                 source = approved(path.as_posix(), baseline(path))
-                current = path.read_text()
+                current = without_english_address(path.read_text())
                 before, after = Surface(source), Surface(current)
                 self.assertEqual(after.copy, before.copy)
                 self.assertEqual(after.links, before.links)
@@ -68,12 +69,12 @@ class VisualRhythm(unittest.TestCase):
         for path in HOMES:
             with self.subTest(path=path):
                 for expression in (r'<div class="withdrawal-notice".*?</div>', r'<!-- business-info:start -->.*?<!-- business-info:end -->', r'<p class="fine">After installing.*?</p>'):
-                    self.assertEqual(re.findall(expression, path.read_text(), re.S), re.findall(expression, corrected(path.as_posix(), baseline(path)), re.S))
+                    self.assertEqual(re.findall(expression, without_english_address(path.read_text()), re.S), re.findall(expression, corrected(path.as_posix(), baseline(path)), re.S))
         for name in ("terms.html", "ko/terms.html", "privacy.html", "ko/privacy.html", "ja/tokushoho.html", "install/index.html", "assets/site.css"):
             path = Path(name)
             # Legal pages may differ from the pin only by the approved style links (_meta/style_approvals.py, #40), the
             # shared footer (_meta/site_footer.py, #55) and one structured-data block (_meta/legal_jsonld.py, #52).
-            self.assertEqual(path.read_text(), described(name, styled(name, approved(name, baseline(path)))), name)
+            self.assertEqual(without_english_address(path.read_text()), described(name, styled(name, approved(name, baseline(path)))), name)
 
     def test_checkout_return_only_changes_style_and_its_hash(self):
         path = Path("thank-you.html")

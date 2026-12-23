@@ -2,7 +2,7 @@ import json
 import re
 import unittest
 from pathlib import Path
-from legal_footer import ADDRESS, BUSINESS, EMAIL, HOST, LABELS, PHONE, REGISTRATION, REPRESENTATIVE, update_legal_footer
+from legal_footer import ADDRESS, ADDRESS_EN, BUSINESS, EMAIL, HOST, LABELS, PHONE, REGISTRATION, REPRESENTATIVE, update_legal_footer
 
 PAGES = json.loads(Path("_meta/pages.json").read_text())["pages"]
 
@@ -23,6 +23,7 @@ class LegalDisclosure(unittest.TestCase):
                 for value in (BUSINESS, REPRESENTATIVE, ADDRESS, PHONE, EMAIL, HOST, REGISTRATION, LABELS[locale][9]):
                     self.assertIn(value, block)
                 self.assertNotIn(ADDRESS, body)
+                self.assertEqual(block.count(ADDRESS_EN), 0 if locale == "ko" else 1)
                 self.assertNotRegex(block, r"(?i)<(?:details|script)\b|\bhidden\b|생년월일|date of birth")
                 self.assertIn('href="tel:+8250219452027"', block)
                 self.assertIn('href="/ko/terms.html"' if locale == "ko" else 'href="/terms.html"', block)

@@ -5,6 +5,9 @@ import re
 BUSINESS = "레이지 랩스(Lazy Labs)"
 REPRESENTATIVE = "임승혁"
 ADDRESS = "경기도 부천시 소사구 소삼로10번길 6"
+# 2026-12-23 lazylabs-ops#110 (HQ decision): the same address in English, shown before the Korean one on non-Korean pages.
+ADDRESS_EN = "6, Sosam-ro 10beon-gil, Sosa-gu, Bucheon-si, Gyeonggi-do, Republic of Korea"
+ADDRESS_EN_HTML = f'<span lang="en">{ADDRESS_EN}</span><br>'
 PHONE = "0502-1945-2027"
 EMAIL = "support@answerfinch.com"
 REGISTRATION = "289-24-02816"
@@ -20,6 +23,11 @@ START = "<!-- business-info:start -->"
 END = "<!-- business-info:end -->"
 
 
+def without_english_address(text):
+    """The page as it was before the English address line, for comparison with pinned text."""
+    return text.replace(ADDRESS_EN_HTML, "")
+
+
 def update_legal_footer(source, locale):
     match = re.search(r'<html\s[^>]*\blang=["\']([a-zA-Z-]+)["\']', source)
     lang = (match[1].split("-")[0].lower() if match else locale) or "en"
@@ -29,7 +37,7 @@ def update_legal_footer(source, locale):
     rows = (
         (business, f'<span lang="ko">{escape(BUSINESS)}</span>'),
         (rep, f'<span lang="ko">{escape(REPRESENTATIVE)}</span>'),
-        (address, f'<span lang="ko">{escape(ADDRESS)}</span>'),
+        (address, ('' if lang == "ko" else ADDRESS_EN_HTML) + f'<span lang="ko">{escape(ADDRESS)}</span>'),
         (phone, f'<a href="tel:+8250219452027">{PHONE}</a>'),
         (email, f'<a href="mailto:{EMAIL}">{EMAIL}</a>'),
         (number, REGISTRATION),

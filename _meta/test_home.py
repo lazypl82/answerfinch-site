@@ -7,6 +7,7 @@ from pathlib import Path
 
 from delivery_copy_corrections import DATED
 from home_copy import NEW, PIN, VIDEO
+from legal_footer import without_english_address
 
 FIXED = {"billing", "sales", "help", "@example.test", "1", "2", "3"}  # The example addresses and the step numbers.
 
@@ -51,7 +52,7 @@ def strings(value):
 
 class Home(unittest.TestCase):
     def each(self):
-        return [(path, new, Path(path).read_text(), pinned(path)) for path, new in NEW.items()]
+        return [(path, new, without_english_address(Path(path).read_text()), pinned(path)) for path, new in NEW.items()]
 
     def test_head_header_and_footer_are_the_pinned_page(self):
         for _, _, now, old in self.each():

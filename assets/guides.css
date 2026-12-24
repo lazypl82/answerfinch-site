@@ -86,3 +86,4 @@ footer .langs a[aria-current="page"],footer .cols a[aria-current="page"]{color:v
 footer .legal{margin:0}
 @media (max-width:960px){footer .cols{grid-template-columns:1fr}}
 @media (prefers-color-scheme:dark){footer .mark img{border-radius:var(--r-control);box-shadow:0 0 0 1px var(--rule)}}
+main p > img.sidebar-example[width="300"]{width:min(100%,300px)}

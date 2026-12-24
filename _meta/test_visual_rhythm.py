@@ -9,6 +9,7 @@ import unittest
 from delivery_copy_corrections import corrected
 from internal_links import LINK_CHANGES
 from new_pages import is_new
+from rewritten import MOVED, REWRITTEN, main_sha, outside
 from style_approvals import styled
 from site_footer import approved as footer_approved
 from legal_jsonld import described
@@ -59,10 +60,31 @@ class VisualRhythm(unittest.TestCase):
                 # The 2026-12-05 delivery-copy corrections and internal-link changes are the only approved changes since the baseline.
                 source = approved(path.as_posix(), baseline(path))
                 current = path.read_text()
+                if '/' + path.as_posix() in MOVED:
+                    continue  # Only a redirect: test_moved_guides_only_redirect.
+                if path.as_posix() in REWRITTEN:  # <main> pinned by hash, everything around it by the baseline.
+                    day, sha = REWRITTEN[path.as_posix()]
+                    self.assertEqual(main_sha(current), sha)
+                    if day and '"dateModified"' in current:
+                        self.assertIn(f'"dateModified": "{day}T', current)
+                    source, current = outside(source), outside(current)
                 before, after = Surface(source), Surface(current)
                 self.assertEqual(after.copy, before.copy)
                 self.assertEqual(after.links, before.links)
                 self.assertEqual(after.ids, before.ids)
+
+    def test_moved_guides_only_redirect(self):
+        for old, target in MOVED.items():
+            with self.subTest(path=old):
+                page, (new, _, anchor) = Path(old.lstrip('/')).read_text(), target.partition('#')
+                surviving = Path(new.lstrip('/')).read_text()
+                self.assertIn(f'content="0; url=https://answerfinch.com{target}"', page)
+                self.assertIn(f'<link rel="canonical" href="https://answerfinch.com{new}">', page)
+                self.assertNotIn('<main', page)
+                if anchor:
+                    self.assertIn(f'id="{anchor}"', surviving)
+                for path in [*HOMES, *GUIDES, Path('llms.txt')]:  # Nothing on the site still points to the old address.
+                    self.assertNotIn(old.lstrip('/').removeprefix('help/'), path.read_text() if path.as_posix() != old.lstrip('/') else '', path)
 
     def test_pricing_disclosures_and_shared_legal_pages_do_not_change(self):
         for path in HOMES:

@@ -7,6 +7,12 @@ from pathlib import Path
 
 from delivery_copy_corrections import DATED
 from home_copy import NEW, PIN, VIDEO
+from rewritten import MOVED
+
+# Links to a merged guide point to the surviving one (rewritten.MOVED), in the page's own language where it exists.
+MERGED_FROM = {link for old in MOVED for link in (old, old.lstrip('/'))}
+MERGED = {target.lstrip('/') for target in MOVED.values()} | {
+    f'/help/{lang}/personalized-confirmation-email.html' for lang in ('es', 'pt', 'ja', 'ko')}
 
 FIXED = {"billing", "sales", "help", "@example.test", "1", "2", "3"}  # The example addresses and the step numbers.
 
@@ -75,9 +81,9 @@ class Home(unittest.TestCase):
     def test_links_and_anchors_stay(self):
         for _, _, now, old in self.each():
             current, before = Page(main_of(now)).links, Page(main_of(old)).links
-            self.assertEqual({href for href, _ in set(current) - set(before)}, {VIDEO})
+            self.assertEqual({href for href, _ in set(current) - set(before)} - MERGED, {VIDEO})
             lost = {href for href, _ in set(before) - set(current)}
-            self.assertLessEqual(lost, {"#how"})  # The old hero's "See how it works".
+            self.assertLessEqual(lost, {"#how", *MERGED_FROM})  # The old hero's "See how it works".
             for anchor in ("how", "pricing", "withdrawal-notice"):
                 self.assertEqual(now.count(f'id="{anchor}"'), 1)
 

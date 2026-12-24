@@ -23,7 +23,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#FFFFFF">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Send different Google Forms confirmation emails based on an answer", "inLanguage": "en", "url": "https://answerfinch.com/help/different-confirmation-emails-by-answer.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-11-19T09:00:00+09:00", "dateModified": "2026-12-18T09:00:00+09:00"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Send different Google Forms confirmation emails based on an answer", "inLanguage": "en", "url": "https://answerfinch.com/help/different-confirmation-emails-by-answer.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-11-19T09:00:00+09:00", "dateModified": "2026-12-24T09:00:00+09:00"}</script>
 <!-- meta:end -->
 <link rel="preload" href="../assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
@@ -38,42 +38,35 @@
 </header>
 <main class="gd">
   <h1>Send different Google Forms confirmation emails based on an answer</h1>
-  <p class="dek">If your Google Forms™ respondents need different instructions, write a separate confirmation for each answer. Send each message to the person who filled in the form. On Free you can run one rule at a time across your Google account. You need Pro to run both at once.</p>
-  <p class="soft date">By Lazy Labs. <time datetime="2026-11-30">November 30, 2026</time>. Steps checked against Answerfinch v10.</p>
+  <p class="dek">People who join online need a link. People who come in person need the location. In Answerfinch, write one rule for each answer and send it to the person who filled in the form. Running both rules at once needs Pro.</p>
+  <p class="soft date">By Lazy Labs. Updated <time datetime="2026-12-24">December 24, 2026</time>. Steps checked against Answerfinch v10.</p>
 
   <section class="section">
-    <h2>Give each person one way to answer</h2>
-    <p>Make “How will you attend?” a required <a href="https://support.google.com/docs/answer/7322334?hl=en">Multiple choice question</a>. Use Online and In person as the options. Each respondent selects one option, so the two rules below can't both match the same answer.</p>
-    <p>If you <a href="https://support.google.com/docs/answer/139706?hl=en">collect email addresses in Google Forms</a>, you can use the collected address. Otherwise, add a required <b>Short answer</b> question for the email address and <a href="https://support.google.com/docs/answer/3378864/">set email validation</a>. If Answerfinch can't check whether collection is on, choose the question that holds the respondent's address.</p>
+    <h2>Set up the form</h2>
+    <p>In Google Forms™, add a required <a href="https://support.google.com/docs/answer/7322334?hl=en">Multiple choice question</a>, “How will you attend?”, with Online and In person. Each person can pick only one, so they get only one of the two emails.</p>
+    <p>You also need their address. <a href="https://support.google.com/docs/answer/139706?hl=en">Collect email addresses</a> in the form's settings, or add a required Short answer question with <a href="https://support.google.com/docs/answer/3378864/">email validation</a>.</p>
   </section>
 
   <section class="section">
     <h2>Write a rule for each answer</h2>
-    <p>If you see <b>Create rule on Free</b> when you open a new rule, choose it to open the editor. You can choose which rule runs after you save.</p>
     <ol>
-      <li>Open Answerfinch from the add-on menu. If prompted, choose <b>Start in this form</b>. Choose <b>Email if an answer matches</b>, or <b>New rule</b> if you already saved a rule here.</li>
-      <li>Enter “Online instructions” in <b>Rule name</b>. Under <b>Condition</b>, pick “How will you attend?”, choose <b>Is equal to</b>, and select Online. Under <b>Recipient</b>, pick <b>Respondent</b>. Choose <b>Google Forms email</b> or your email question.</li>
-      <li>Write a subject such as “How to join the online session.” Include your meeting link and the start time. Choose <b>Save</b> and review the summary. If you see <b>Save and start</b>, choose it to turn on alerts for new matching responses, or choose <b>Save only</b> to save without turning alerts on. Otherwise, choose <b>Save rule</b>. None of these options sends a test email.</li>
-      <li>Choose <b>New rule</b> and enter “In-person instructions” in <b>Rule name</b>. Pick the same question. Choose <b>Is equal to</b> and select In person. Choose the same respondent address source. Write a subject and a message with the location and check-in instructions. Choose <b>Save</b> and review the summary. If you see <b>Save and start</b>, choose it to turn on alerts for new matching responses, or choose <b>Save only</b> to save without turning alerts on. Otherwise, choose <b>Save rule</b>. None of these options sends a test email.</li>
+      <li>Open Answerfinch from the form's add-on menu and choose <b>Start in this form</b> if you see it. Choose <b>Email if an answer matches</b>, or <b>New rule</b> if you already have rules here. If <b>Create rule on Free</b> appears, choose it.</li>
+      <li>Name it “Online instructions”. Under <b>Condition</b>, choose <b>When answers match</b>, pick “How will you attend?”, choose <b>Is equal to</b> and select Online. Under <b>Recipient</b>, choose <b>Respondent</b>, then <b>Google Forms email</b> or your email question.</li>
+      <li>Write a subject such as “How to join the online session”. In the message, give the meeting link and the start time. Choose <b>Save</b>.</li>
+      <li>Choose <b>New rule</b> and set it up the same way for In person, with the location and check-in instructions.</li>
+      <li><a href="conditional-email-notifications.html#turn-on">Turn on each rule and send yourself a test</a>.</li>
     </ol>
-    <p>Write what the person needs to do next. If you need a detail from their answer, such as their name, put your cursor in the subject or message and choose <b>Insert answer</b>.</p>
   </section>
 
   <section class="section">
-    <h2>Test each message with your own address</h2>
-    <ol>
-      <li>In a test copy, submit an Online response and an In person response. Use your own address for both.</li>
-      <li>Open each rule and check the subject, address and message in <b>Preview</b> with the corresponding response. If you see <b>Select a response</b>, choose your sample. If you see <b>Latest (no match)</b>, check that you picked the right response and rule.</li>
-      <li>Turn on the rule you want to test with the switch beside it. On Free, if Answerfinch asks to run it instead of another rule, choose <b>Switch rule</b>. Then open <b>Rule actions</b> (⋮) and choose <b>Send me a test</b>. Check the sample and choose <b>Send test to myself</b>.</li>
-    </ol>
-    <p>If you test your first rule before you add the second, you can use <b>Preview and test</b> when it appears. Check the sample and choose <b>Turn on alerts and send test</b>. Both test paths send the email to you.</p>
-    <p>On Free, when you choose the other rule, you pause the one you were using. To check what happens when both rules run, use Pro and submit fresh sample responses after both are active. Check the messages in your inbox as well as <b>Send log</b>.</p>
+    <h2>Check both answers</h2>
+    <p>With both rules on (Pro), submit one Online and one In person response using your own address. You should get one email for each, with the right instructions.</p>
+    <p>If you also turned on Google's response receipts, people get that copy as well as your email.</p>
   </section>
 
   <section class="section">
-    <h2>When to use a different setup</h2>
-    <p>If respondents just need a copy of their answers, use <a href="https://support.google.com/docs/answer/139706?hl=en">Google Forms response receipts</a>. If you leave receipts on as well as these rules, respondents can get both emails. If the message is only for the screen they see after submitting, use the <a href="https://support.google.com/docs/answer/2839588?hl=en">confirmation message setting in Google Forms</a>.</p>
-    <p>If all respondents should get the same instructions with a few details filled in, write one <a href="personalized-confirmation-email.html">personalized confirmation</a>. The rules here send instructions. You still need to handle seat availability or approve attendance yourself.</p>
+    <h2>When you don't need two rules</h2>
+    <p>If everyone gets the same instructions with a few details filled in, write one <a href="personalized-confirmation-email.html">personalized confirmation</a>. It works on Free. If the message only needs to show on screen after they submit, use the <a href="https://support.google.com/docs/answer/2839588?hl=en">confirmation message setting in Google Forms</a>.</p>
   </section>
 
   <section class="section">
@@ -81,7 +74,6 @@
     <ul>
     <li><a href="personalized-confirmation-email.html">Write one personalized confirmation</a></li>
     <li><a href="conditional-email-notifications.html">Set up your first rule</a></li>
-    <li><a href="faq.html">Check the plan and sending limits</a></li>
     <li><a href="./">All guides</a></li>
     </ul>
   </section>

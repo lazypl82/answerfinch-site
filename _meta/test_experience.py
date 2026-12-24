@@ -7,6 +7,7 @@ from pathlib import Path
 from test_visual_rhythm import HOMES
 from delivery_copy_corrections import corrected, corrected_pages
 from new_pages import NEW_PAGES, sitemap_url
+from rewritten import MOVED
 from style_approvals import styled
 from site_footer import approved as footer_approved
 from legal_jsonld import described
@@ -34,6 +35,9 @@ class Experience(unittest.TestCase):
                         continue
                     url = 'https://answerfinch.com/' + page.removesuffix('index.html')
                     expected = re.sub(r'(<loc>' + re.escape(url) + r'</loc><lastmod>)[^<]+', r'\g<1>' + day, expected)
+                for old in MOVED:  # Merged guides leave the sitemap.
+                    expected, gone = re.subn(r'[ \t]*<url><loc>https://answerfinch\.com' + re.escape(old) + r'</loc>.*?</url>\n', '', expected)
+                    self.assertEqual(gone, 1, old)
                 current = Path(name).read_text()
                 # Pages added after the baseline (_meta/new_pages.py) appear once with their lastmod; drop them,
                 # then everything else must still equal the pinned sitemap.

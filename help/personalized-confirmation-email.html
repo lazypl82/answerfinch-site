@@ -28,7 +28,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#FFFFFF">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Send a personalized confirmation email from Google Forms", "inLanguage": "en", "url": "https://answerfinch.com/help/personalized-confirmation-email.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-11-13T09:00:00+09:00", "dateModified": "2026-12-18T09:00:00+09:00"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Send a personalized confirmation email from Google Forms", "inLanguage": "en", "url": "https://answerfinch.com/help/personalized-confirmation-email.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-11-13T09:00:00+09:00", "dateModified": "2026-12-24T09:00:00+09:00"}</script>
 <!-- meta:end -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","publisher":{"@id":"https://lazylabshq.com/#org"},"mainEntity":[{"@type":"Question","name":"Can Google Forms send a confirmation email automatically?","acceptedAnswer":{"@type":"Answer","text":"Yes, a copy of the response. In Settings, then Responses, collect email addresses and set Send responders a copy of their response to When requested or Always."}},{"@type":"Question","name":"Can the confirmation email include my own message?","acceptedAnswer":{"@type":"Answer","text":"Not with Google's copy of the response. An add-on such as Answerfinch sends your own message, with the answers you choose, to the address the form collected or to an email question, and can send it only for certain answers. Free runs one rule at a time across your Google account."}}]}</script>
 <link rel="preload" href="../assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
@@ -45,9 +45,8 @@
 <main class="gd">
 <p class="kicker">Guide</p>
 <h1>Send a personalized confirmation email from Google Forms</h1>
-<p class="dek">If people only need a copy of their answers, Google Forms™ can send that for you. Use Answerfinch when you want your own message, with their answers in it, or only for certain answers.</p>
-<p class="soft date">Last updated: December 18, 2026</p>
-<p><b>Short answer:</b> Google Forms can email respondents a copy of their answers: in Settings, then Responses, collect email addresses and turn on Send responders a copy of their response. For your own message with their answers in it, or only for certain answers, use an add-on such as Answerfinch and set the recipient to the respondent.</p>
+<p class="dek">Google Forms™ can email people a copy of their answers. To send your own message with their answers in it, use an add-on such as Answerfinch and set the recipient to the respondent.</p>
+<p class="soft date">Last updated: December 24, 2026</p>
 
 <h2>First, see if Google's receipts are enough</h2>
 <p>In your form, open Settings, then Responses.</p>
@@ -56,30 +55,18 @@
 <li>Under Send responders a copy of their response, choose When requested or Always.</li>
 </ol>
 <figure><img alt="Google Forms response settings with the email collection and response copy options" src="assets/screenshots/forms-settings-email-receipts.png"><figcaption>Where these settings are in Google Forms. The form in the picture has both options turned off.</figcaption></figure>
-<p>If a copy of the answers is all you need, you can stop here. Google's <a href="https://support.google.com/docs/answer/139706?hl=en">help page</a> explains the setting. If you turn on Google's receipts and an Answerfinch confirmation, people may get two emails, so decide which one you want.</p>
+<p>If a copy of the answers is all you need, stop here. See <a href="https://support.google.com/docs/answer/139706?hl=en">Google's help page</a> for the setting. With both Google's receipt and your own confirmation on, people may get two emails.</p>
 
-<h2>Example: a registration confirmation</h2>
-<p>This example sends each person a short note saying you received their registration. It doesn't approve a place, take a payment or make a booking.</p>
-<p>Use a small test form or a copy of your real form, with these questions and settings:</p>
-<ul class="ruled">
-  <li><span class="k">Name</span><span class="v">short answer, required</span></li>
-  <li><span class="k">Session</span><span class="v">multiple choice or dropdown</span></li>
-  <li><span class="k">Email collection</span><span class="v">Verified, if it suits your form</span></li>
-</ul>
-<p>Submit one sample response yourself, for example Name: Sam and Session: Friday workshop. You'll use it to preview the email.</p>
+<h2>1. Prepare a test form</h2>
+<p>The example is a workshop registration. On a copy of your form, turn on email collection and add a required Name question and a Session question. Submit one response yourself, for example Sam and Friday workshop. You'll use it to preview the email.</p>
 
-
-<h2>1. Choose when it runs</h2>
-<p>Open Answerfinch from the form's add-on menu. The first time, you may see Connect this form; choose Start in this form. Then choose Set up a confirmation email, or New rule if you already have rules here. Set up a confirmation email opens the editor with Respondent selected. If you see Create rule on Free, choose it to open the editor. Enter Registration confirmation as the Rule name. To change a rule you already have, open Rule actions (⋮) on it and choose Edit rule instead.</p>
-<p>Under Condition, choose Every response. If you opened the editor with Set up a confirmation email, it's already selected. Turning on Every response doesn't send emails for registrations you already have. Editing and resubmitting an older one may send an email.</p>
-<p>Want to confirm only one kind of registration? Choose When answers match, pick the question that tells them apart, then choose Is equal to and select the value. You can add up to three conditions with Add condition.</p>
-
-<h2>2. Choose who gets it</h2>
-<p>Under Recipient, choose Respondent, then Google Forms email. If your form asks for an email in its own question, choose that question from the same list instead. If email collection is off, or Answerfinch can't check it, you'll need to choose a question before you can save.</p>
-<p>Answerfinch sends to one address from the response. Anyone can type someone else's address into a text question, so don't treat it as proof of who they are, and test with your own address first.</p>
+<h2>2. Create the rule</h2>
+<p>Open Answerfinch from the form's add-on menu and choose Start in this form if you see it. Then choose Set up a confirmation email. The editor opens with Respondent and Every response already selected. If this form already has rules, choose New rule and select both yourself. If Create rule on Free appears, choose it.</p>
+<p>For the address, choose Google Forms email. If the form doesn't collect addresses, choose the question that asks for one. Anyone can type someone else's address into a question, so test with your own first.</p>
+<p>Registrations you already have don't get an email. If someone edits and resubmits an older one, they may.</p>
 
 <h2>3. Write the message</h2>
-<p>Use a clear subject, such as "We received your registration". In Message, write a short note. To add an answer, put the cursor where it should go, open Insert answer and choose the question. The final email could read:</p>
+<p>Use a clear subject, such as "We received your registration". To add an answer, put the cursor where it should go, open Insert answer and choose the question. The finished email could read:</p>
 <blockquote>
 <p>Hi Sam,</p>
 <p>We received your registration for Friday workshop.</p>
@@ -87,35 +74,32 @@
 </blockquote>
 <p>Only say what the form can back up. Don't promise approval, a payment or a seat unless something outside the form has confirmed it.</p>
 <figure><img alt="A confirmation rule set to Every response with Respondent as the recipient, and a preview of the email to Sam" src="assets/screenshots/confirmation-every-response@2x.png" width="760" height="740"><figcaption>The finished rule. The picture has a shorter message than the example above.</figcaption></figure>
-<p>With Every response, the preview on the right shows the email built from the latest response. With When answers match, it uses a recent response that matches. If none do, the picker says Latest (no match) and shows one that doesn't. If the form has no responses yet, it says Examples and uses example answers. If it asks you to Select a response, pick one from the list. Choose Refresh after you change anything. The preview never sends anything. When it looks right, choose Save and check the summary. If you see Save and start, choose it to turn on alerts, or choose Save only to save the rule without starting alerts. Otherwise, choose Save rule.</p>
+<p>Check the preview on the right and choose Save.</p>
 
-<h2>4. Turn on alerts and send yourself a test</h2>
-<p>If this rule isn’t running and you see Preview and test on the rule, review the test email and choose Turn on alerts and send test.</p>
-<p>For all other cases, turn the rule on only if it isn’t already running. On Free, if Answerfinch asks to run this rule instead, choose <b>Switch rule</b>. This becomes the one rule that runs, and the rule that was running turns off, on this form or another one.</p>
-<p>Then choose Send me a test on the rule. Answerfinch shows the email built from the latest matching response, and you can pick another response from the list. If it asks you to Select a response, pick one first. The test goes only to you, even though the real rule emails the respondent. Choose Send test to myself, or Cancel.</p>
+<h2>4. Turn on the rule and test it</h2>
+<p><a href="conditional-email-notifications.html#turn-on">Turn on the rule and send yourself a test</a>. The test goes only to you, even though the rule emails the respondent. Then submit a new response with your own email address and see that the confirmation arrives.</p>
 <figure class="side"><img width="270" alt="The test preview with another response selected" src="assets/screenshots/test-response-selected@2x.png"><figcaption>The test preview with a different response picked.</figcaption></figure>
-<p>In the send log, Sent means Google accepted the email for sending. It doesn't tell you whether it reached the inbox. For a full check, submit a new response with your own email and see that the confirmation arrives the way you expect.</p>
 
-<h2>Free and Pro</h2>
-<p>One confirmation rule fits in the free plan, which runs one rule at a time across your Google account. If a teammate needs a different message, that's a second rule. To send them the same confirmation, add their address to the To list, within 5 To addresses on Free. Everyone on the To list sees the response and the other To addresses. Pro is $4 a month or $29 a year, taxes included, and runs more rules across your account's forms. There's no separate trial.</p>
+<h2 id="conference">Confirm only the people who say yes</h2>
+<p>A parent-teacher conference form asks whether the family is attending and which time they want. Only the ones who answer Yes need a confirmation.</p>
+<p>Under Condition, choose When answers match, pick Attending, then Is equal to and Yes. Insert the student's name and the time slot in the message:</p>
+<blockquote>
+<p>Thank you for signing up. You picked Tuesday 3:30 pm to talk about Alex.</p>
+<p>If this time no longer works, reply to this email and we'll find another.</p>
+</blockquote>
+<p>Two families can still pick the same slot. If that could happen with yours, say you received the sign-up and confirm the time yourself. If families answer from accounts outside your school, check that they can open the form.</p>
+
+<h2>Send a copy to a teammate</h2>
+<p>Add their address to the To list. Free allows up to 5 To addresses, and everyone on the list sees the response and the other addresses. A different message for a teammate is a second rule, and running both needs Pro.</p>
 
 <h2>If a confirmation is missing</h2>
-<p>Check that the rule is active, alerts are on, the condition matches, the response has one valid address, and Google's daily sending limit hasn't run out. Tests and resends count toward that limit.</p>
-<p>If a Failed or Unknown entry in Send log shows Resend, or Resend anyway for Unknown, choose it, check the preview, then choose Resend with current rule. Unknown can mean the first email did go out, so resending could send it twice. A resend uses the current rule and response, not a saved copy of the original.</p>
-<p>Each form keeps its latest 200 log entries, and you can view or resend entries from the last 30 days, whichever limit comes first. Answerfinch doesn't send responses automatically if it sees them more than 48 hours after they were submitted.</p>
-<p>For help, email <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> with the step, the app version, any error code and the time in UTC. Please don't send responses, addresses, message text or license keys. We reply by email within 1 business day.</p>
-<h2>Common questions</h2>
-<h3>Can Google Forms send a confirmation email automatically?</h3>
-<p>Yes, a copy of the response. In Settings, then Responses, collect email addresses and set Send responders a copy of their response to When requested or Always.</p>
-<h3>Can the confirmation email include my own message?</h3>
-<p>Not with Google's copy of the response. An add-on such as Answerfinch sends your own message, with the answers you choose, to the address the form collected or to an email question, and can send it only for certain answers. Free runs one rule at a time across your Google account.</p>
+<p>Check that the rule is on, the response matches it and the address is valid. Then open Send log. Failed and Unknown entries can offer a resend, but Unknown means the first email may already have gone out. See <a href="email-notifications-not-working.html">all the checks</a>, or email <a href="mailto:support@answerfinch.com">support@answerfinch.com</a>. Please don't send form responses, recipient addresses or license keys. We reply within 1 business day.</p>
 
   <section class="section" id="related">
     <h2>Related guides</h2>
     <ul>
       <li><a href="conditional-email-notifications.html">Set up answer-based notifications</a></li>
-      <li><a href="conference-signup-confirmation.html">Conference sign-up confirmations</a></li>
-      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="different-confirmation-emails-by-answer.html">Send a different confirmation for each answer</a></li>
       <li><a href="follow-up-email-when-requested.html">Follow up only with people who ask</a></li>
       <li><a href="./">All guides</a></li>
     </ul>

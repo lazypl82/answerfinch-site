@@ -3,6 +3,7 @@ founder-approved search answer paragraphs (portfolio/research/2026-12-05-search-
 Source: business/answerfinch/marketing/2026-12-05-delivery-copy-corrections.md. The pinned-baseline guards
 allow exactly these replacements and nothing else."""
 from legal_jsonld import PAGES as LEGAL_PAGES, SITEMAP_DAY
+from rewritten import MOVED, REWRITTEN
 DATE = "2026-12-05"
 CORRECTIONS = [
     ('help/faq.html', 'To route answers to different people, make one rule for each route.',
@@ -745,6 +746,10 @@ UNDATED = [
     ('help/ja/email-notifications-with-responses.html', '</main>', '<aside class="next" aria-labelledby="next">\n<h2 id="next">ご自分のフォームで試す</h2>\n<div><p><a class="btn" href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=email-notifications-with-responses-ja">無料でインストール</a></p>\n<p class="free">無料プランでは、Google アカウント全体で同時に実行できるルールは1つ、宛先（To）は最大5件です。</p></div>\n</aside>\n</main>'),
     ('help/ko/email-notifications-with-responses.html', '  <div class="cta"><a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=email-notifications-with-responses-ko">Answerfinch 설치</a><span>무료 플랜 제공</span></div>\n', ''),
     ('help/ko/email-notifications-with-responses.html', '</main>', '<aside class="next" aria-labelledby="next">\n<h2 id="next">내 설문지에서 써 보세요</h2>\n<div><p><a class="btn" href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=email-notifications-with-responses-ko">무료로 설치</a></p>\n<p class="free">무료 플랜에서는 Google 계정 전체에서 한 번에 규칙 1개를 실행할 수 있고, 받는 사람(To)은 최대 5명입니다.</p></div>\n</aside>\n</main>'),
+    ('es/index.html', '<em>Leer la guía (en inglés)</em>', '<em>Leer la guía</em>'),  # card now opens the guide in this language (lazylabs-ops#112)
+    ('pt/index.html', '<em>Ler o guia (em inglês)</em>', '<em>Ler o guia</em>'),  # card now opens the guide in this language (lazylabs-ops#112)
+    ('ja/index.html', '<em>英語のガイドを読む</em>', '<em>ガイドを読む</em>'),  # card now opens the guide in this language (lazylabs-ops#112)
+    ('ko/index.html', '<em>영어 가이드 읽기</em>', '<em>가이드 읽기</em>'),  # card now opens the guide in this language (lazylabs-ops#112)
 ]
 
 
@@ -766,6 +771,11 @@ def corrected_pages():
     pages = {p: DATE for p, _, _ in CORRECTIONS}
     for day, p, _, _ in DATED:
         pages[p] = max(pages.get(p, day), day)
+    for p, (day, _) in REWRITTEN.items():
+        if day:
+            pages[p] = max(pages.get(p, day), day)
+    for old in MOVED:
+        pages.pop(old.lstrip('/'), None)
     for p in LEGAL_PAGES:  # structured data only, no text change (_meta/legal_jsonld.py)
         pages[p] = max(pages.get(p, SITEMAP_DAY), SITEMAP_DAY)
     return pages

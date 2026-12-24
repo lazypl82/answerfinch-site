@@ -133,3 +133,28 @@ main.gd{max-width:calc(1296px + 2*var(--m));padding:clamp(40px,8vh,80px) var(--m
   .gd .next{max-width:none;grid-template-columns:subgrid}
   .gd .next h2{margin:0}
 }
+
+/* ---------- the guide list (lazylabs-ops#112): every guide in view, one group per heading. Only <main class="gd gl">. ---------- */
+.gl .group{margin-top:var(--s7);padding-top:var(--s4);border-top:1px solid var(--rule-strong)}
+.gl .group h2{margin:0 0 var(--s3)}
+.gl ul{list-style:none;margin:0;padding:0}
+.gl li{position:relative;margin:0;padding:var(--s3) 0;border-top:1px solid var(--rule)}
+.gl li:first-child{border-top:0}
+.gl li>a{font-size:var(--t-lead);line-height:1.35;font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule-strong);text-decoration-thickness:1px;text-underline-offset:5px}
+.gl li>a::after{content:"";position:absolute;inset:0}
+.gl li:hover>a{text-decoration-color:var(--gold);text-decoration-thickness:2px}
+.gl li>a:focus-visible{outline:0;box-shadow:none}
+.gl li>a:focus-visible::after{outline:2px solid var(--ink);outline-offset:2px;border-radius:3px}
+.gl li>span{display:block;margin-top:4px;color:var(--soft)}
+.gl li>.langs{position:relative;z-index:1;width:fit-content;font-size:var(--t-ui)}
+.gl .langs a{display:inline-block;padding:6px 4px}
+.gl .langs a:first-child{padding-left:0}
+.gl .dek{text-wrap:pretty}
+@media (max-width:800px){.gl h1{margin-bottom:var(--s4)}.gl .dek+.group{margin-top:var(--s5)}}
+@media (min-width:801px){
+  .gl>h1:first-child{grid-column:1;grid-row:1;margin:0}
+  .gl>.dek{grid-row:1;margin:10px 0 0}
+  .gl .group{grid-column:1/-1;max-width:none;display:grid;grid-template-columns:subgrid;align-items:start}
+  .gl .group h2{position:sticky;top:var(--s4);margin:0;padding-top:var(--s1);max-width:12em}
+  .gl li:first-child{padding-top:14px}
+}

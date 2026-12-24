@@ -23,7 +23,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#FFFFFF">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Google Forms email notifications not working? What to check", "inLanguage": "en", "url": "https://answerfinch.com/help/email-notifications-not-working.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-11-16T09:00:00+09:00", "dateModified": "2026-12-23T09:00:00+09:00"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Google Forms email notifications not working? What to check", "inLanguage": "en", "url": "https://answerfinch.com/help/email-notifications-not-working.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-11-16T09:00:00+09:00", "dateModified": "2026-12-24T09:00:00+09:00"}</script>
 <!-- meta:end -->
 <link rel="preload" href="../assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
@@ -40,7 +40,7 @@
 <p class="kicker">Guide</p>
 <h1>Google Forms email notifications not working? What to check</h1>
 <p class="dek">Someone filled in your form, but no email arrived. Go through these checks in order. Start with the notifications built into Google Forms™. If you use Answerfinch, continue with the second part.</p>
-<p class="soft">Last updated: December 23, 2026</p>
+<p class="soft">Last updated: December 24, 2026</p>
 
 <h2>Google Forms' own notifications</h2>
 <p>You can receive an email for each new Google Forms response. Check these first.</p>
@@ -63,7 +63,7 @@
 <li>Alerts are on. In Rules, the switch beside the rule should be on. On Free, the line above your rules should read Free · 1 of 1 rule running.</li>
 <li>The rule is active. On Free, you can run one rule at a time across your account. Check that you've selected the rule you want.</li>
 <li>The rule's questions, choices and form settings still work. Answerfinch stops a rule and shows a warning on it if you rename or delete a choice it uses, delete a question it uses, change that question to a type Answerfinch doesn't support, or turn off email collection for a rule that uses the collected address as a recipient or Reply-To. Answerfinch checks for these changes when a new response arrives or when you open Answerfinch in that form. Choose Edit rule, fix the marked question, choice or setting, then choose Save and start or turn the rule back on. After that, it applies to new submissions. Missed emails aren't sent automatically. If the question allows Other, the rule may stay on after you rename or delete a choice, because someone can still type the old answer. Answerfinch still checks responses against your saved conditions, so review those conditions when you change the choices. This doesn't apply to Choose recipients by answer.</li>
-<li>The answer matches the rule. For a text question with Is equal to, check capital letters and spaces: the whole answer must match. For Contains, check that the answer includes the text you entered, with the same capital letters. If an answer doesn't match the rule, you won't send an email for it. You might see no log entry for that response.</li>
+<li>The answer matches the rule. For a text question with Is equal to, check capital letters and spaces: the whole answer must match. For Contains, check that the answer includes the text you entered, with the same capital letters. If an answer doesn't match the rule, no email is sent, and the Send log may not show that response.</li>
 <li>Alerts need reconnecting. If prompted, choose Reconnect alerts. You won't automatically send emails for earlier responses after reconnecting.</li>
 <li>The response is old. Answerfinch doesn't send an automatic email for a response it processes more than 48 hours after it was submitted.</li>
 </ol>
@@ -76,6 +76,7 @@
   <li><span class="k">Processing</span><span class="v">The send is still in progress. Refresh again in a moment.</span></li>
 </ul>
 <p>For eligible Failed or Unknown entries, choose Resend, or Resend anyway for Unknown. If you resend an Unknown entry, the person may get it twice. You see a warning first. When you resend, you use the current rule and response, not a saved copy of the original email.</p>
+<p>Each form keeps its latest 200 log entries. You can view or resend entries from the last 30 days, whichever limit comes first.</p>
 
 <h3>Google's daily sending limit</h3>
 <p>You send from your own Google account, so Google's limits for that account apply. Google limits how many recipients you can email each day. Personal Gmail accounts have a lower limit than Google Workspace accounts. Google lists the current numbers on its <a href="https://developers.google.com/apps-script/guides/services/quotas">quotas page</a>. In Answerfinch, open Plan, then Details and data. Under Sending limits, look for Recipients left under Google’s daily limit. If available, As of shows when the limit was checked. Test emails count too. In our tests on a personal Google account, the count fell by 2 between the start of a one-recipient send and the next check. Google says the number can vary, so leave some room. See <a href="/help/fix/daily-email-limit-reached.html">what we measured</a>.</p>

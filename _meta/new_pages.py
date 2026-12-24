@@ -9,10 +9,10 @@ An unregistered new page under help/ still fails the guards.
 
 # path (repo-relative) -> lastmod (YYYY-MM-DD)
 NEW_PAGES = {
-    'help/es/conditional-email-notifications.html': '2026-12-22',  # #54 nav
-    'help/pt/conditional-email-notifications.html': '2026-12-22',  # #54 nav
-    'help/ja/conditional-email-notifications.html': '2026-12-22',  # #54 nav
-    'help/ko/conditional-email-notifications.html': '2026-12-22',  # #54 nav
+    'help/es/conditional-email-notifications.html': '2026-12-24',  # #54 nav
+    'help/pt/conditional-email-notifications.html': '2026-12-24',  # #54 nav
+    'help/ja/conditional-email-notifications.html': '2026-12-24',  # #54 nav
+    'help/ko/conditional-email-notifications.html': '2026-12-24',  # #54 nav
     'help/es/email-notifications-multiple-people.html': '2026-12-21',  # #54 nav
     'help/pt/email-notifications-multiple-people.html': '2026-12-21',  # #54 nav
     'help/ja/email-notifications-multiple-people.html': '2026-12-21',  # #54 nav

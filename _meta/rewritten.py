@@ -23,7 +23,7 @@ REWRITTEN = {
     'help/email-notifications-not-working.html': ('2026-12-24', '966b2876cbeef9d95b6574f7c55d0559b9fa6028ec3127239ea61d8f365b229c'),
     'help/faq.html': ('2026-12-24', '7336d7ab99dcd48ce863992e95b1471b9cc029c7b556785b9f65f7ff28b3fbf8'),
     'help/free-conditional-email-options.html': (None, 'e9f72a16327fa47446aab48fb7c8904068c0c83a4805249bd113d6818659e24d'),
-    'help/choose-google-forms-email-add-on.html': (None, 'c776117cb1adf5e1798852ee1c0e995dc03846bf0f7a074be0da96d4c2048fbb'),
+    'help/choose-google-forms-email-add-on.html': (None, 'e36d94c69b24ae162863f14d7d55d3b2b46eb904216b10103b5d9d514e3e826f'),
     'help/apps-script-email-by-form-answer.html': (None, 'b56ba680a9204f97e7a6c25677f61314c0e737808f19f06453d5563ebd361681'),
     'help/es/email-notifications-with-responses.html': ('2026-12-24', '8456cffe7b34c60e2ecf4f55ed9cdf455fc4321984547ed54dc5663fde2a844c'),
     'help/pt/email-notifications-with-responses.html': ('2026-12-24', 'f7f3661bc6d25775ef91f5bab4cec47803e52c47c5183a27e8f100daa381aa34'),

@@ -4,7 +4,7 @@
 
 Answerfinch is made by Lazy Labs. It is not related to other products named Finch. It runs in Google Forms and is installed from the Google Workspace Marketplace.
 
-## Key facts (as of 15 December 2026)
+## Key facts (as of 24 December 2026)
 
 - When it sends: Choose Every response to set up automatic emails for new form submissions. Turning on Every response doesn't send emails for past submissions; editing and resubmitting an older response may send an email. For specific answers, choose When answers match: a rule can have up to three conditions, with Match all conditions or Match any condition. This works on Free and Pro.
 - Free: one running rule at a time across your Google account. On Free, each rule sends to up to 5 To addresses, including the respondent's address if used. Every condition type is included.

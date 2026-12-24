@@ -41,11 +41,11 @@
   <a class="mark" href="/"><img src="/assets/answerfinch-mark.svg" alt="Logotipo do Answerfinch" aria-hidden="true">Answerfinch</a>
   <nav><a class="hide-sm" href="/pt/#how">Como funciona</a><a href="/help/" hreflang="en" aria-current="page">Guias</a><a href="/#pricing">Preços</a><a href="/install">Instalar</a></nav>
 </header>
-<main>
+<main class="gd">
 <p class="kicker">Guia</p>
 <h1>Como enviar notificações por e-mail dos Formulários Google conforme as respostas</h1>
 <p class="dek">Se o seu formulário recebe diferentes tipos de solicitação, nem todo mundo precisa ver todas as respostas. Aqui você vai configurar uma regra para que as solicitações de vendas cheguem à pessoa que cuida de vendas.</p>
-<p class="soft">Última atualização: 24 de dezembro de 2026</p>
+<p class="soft date">Última atualização: 24 de dezembro de 2026</p>
 <p>Os Formulários Google™ podem notificar os editores do formulário sobre novas respostas. Use o Answerfinch quando quiser receber um e-mail só se uma resposta atender à sua regra, ou quando quiser enviá-lo para quem respondeu ou para outra caixa de entrada. Primeiro confira a prévia da mensagem, depois ative os alertas e envie um teste para você.</p>
 <p>Faça os primeiros testes em uma cópia do seu formulário ou em um pequeno formulário de teste, para não enviar e-mails a um cliente ou colega de verdade enquanto aprende.</p>
 
@@ -55,6 +55,8 @@
 <p>Para este exemplo, adicione uma pergunta obrigatória de múltipla escolha chamada <b>Tipo de solicitação</b>, com as opções Vendas e Suporte. Adicione as perguntas <b>Nome</b> e <b>Mensagem</b> se quiser as respostas delas no e-mail. Depois, envie você mesmo uma resposta de exemplo: escolha Vendas, use o nome Sam e a mensagem “Gostaria de um orçamento”. Você vai usá-la para ver a prévia do e-mail.</p>
 <p class="soft">Se você só quer um e-mail sempre que alguém responder, os Formulários Google já fazem isso em Respostas → Mais → Receber notificações por e-mail para novas respostas. Veja a <a href="https://support.google.com/docs/answer/139706?hl=pt-BR">página de ajuda do Google</a>. O Answerfinch serve para quando o e-mail precisa depender da resposta ou incluí-la.</p>
 
+
+<p class="go"><a class="btn" href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=conditional-email-notifications-pt">Instalar grátis</a></p>
 
 <h2>1. Crie a regra</h2>
 <p>Abra o Answerfinch pelo menu de complementos do formulário. Se aparecer Conecte este formulário, escolha Começar neste formulário. Para a regra de vendas deste guia, escolha Enviar só para certas respostas ou Nova regra. Se aparecer Criar regra no plano gratuito, escolha essa opção para abrir o editor. Se você já tem uma regra que quer alterar, abra Ações da regra (⋮) nessa regra e escolha Editar regra.</p>
@@ -66,8 +68,7 @@
   <li><span class="k">Regra ativa</span><span class="v">marcada</span></li>
 </ul>
 <p>Em uma pergunta de múltipla escolha, você escolhe o valor entre as opções da própria pergunta. Em uma pergunta de texto, você digita o valor, e ele precisa ser exatamente igual, incluindo letras maiúsculas e espaços. Você não precisa de uma segunda regra para ignorar as respostas de Suporte.</p>
-<p><img alt="O editor de regras do Answerfinch com uma condição, um destinatário fixo e a prévia de um e-mail" src="/assets/v10/editor-pt.png" width="760" height="740"></p>
-<p><em>O editor de regras. Este exemplo usa uma regra de reembolso; as etapas são as mesmas para vendas.</em></p>
+<figure><picture><source media="(max-width:600px)" srcset="/help/assets/screenshots/refund-rule-pt-phone-918.webp" width="918" height="1356"><img alt="O editor de regras do Answerfinch com uma condição, um destinatário fixo e a prévia de um e-mail" src="/assets/v10/editor-pt.png" width="760" height="740"></picture><figcaption>O editor de regras. Este exemplo usa uma regra de reembolso; as etapas são as mesmas para vendas.</figcaption></figure>
 
 <h2>2. Escreva o e-mail</h2>
 <p>Use um assunto curto, como “Nova solicitação de vendas”. Em Mensagem, escreva o que seu colega precisa saber. Para adicionar uma resposta, coloque o cursor onde ela deve entrar, abra Inserir resposta e escolha a pergunta, por exemplo Nome. Faça o mesmo para a pergunta Mensagem. Cada resposta aparece como uma pequena etiqueta com o nome da pergunta.</p>
@@ -85,16 +86,14 @@
 <p>Se esta regra não estiver em execução e aparecer Prévia e teste nela, confira o e-mail de teste e escolha Ativar alertas e enviar teste.</p>
 <p>Nos demais casos, ative a regra somente se ela ainda não estiver em execução. No plano gratuito, se o Answerfinch pedir para executar esta regra no lugar da outra, escolha <b>Trocar regra</b>. Ela passa a ser a única regra em execução, e a regra que estava em execução, neste formulário ou em outro, é desativada.</p>
 <p>Depois, escolha Enviar um teste para mim na regra. O Answerfinch mostra o e-mail que vai enviar, montado a partir da última resposta que atende à regra. Se aparecer Selecione uma resposta, escolha uma antes. O teste vai só para você. Escolha Enviar e-mail de teste para mim, ou Cancelar para fechar sem enviar.</p>
-<p><img class="sidebar-example" alt="A prévia do teste, com o seletor de respostas e o seu próprio endereço como destinatário" src="/help/assets/screenshots/test-preview@2x.png" width="270"></p>
-<p><em>A prévia do teste. O teste sempre vai para o seu próprio endereço.</em></p>
+<figure class="side"><img alt="A prévia do teste, com o seletor de respostas e o seu próprio endereço como destinatário" src="/help/assets/screenshots/test-preview@2x.png" width="270"><figcaption>A prévia do teste. O teste sempre vai para o seu próprio endereço.</figcaption></figure>
 <p>No histórico de envios, Enviado significa que o Google aceitou o e-mail para envio. Isso não indica se ele chegou à caixa de entrada, então confira sua caixa de entrada também. Os testes contam para o limite diário de envio do Google.</p>
 
 <h2>4. Confira com uma resposta real</h2>
 <p>Por enquanto, mantenha seu próprio endereço na regra. Envie uma nova resposta com Tipo de solicitação definido como Vendas, abra Histórico de envios e procure uma nova entrada para essa resposta. Os testes aparecem como Envio de teste, ou como Teste · respostas de exemplo se o formulário ainda não tinha respostas.</p>
 <p>Uma resposta de Suporte não atende a esta regra, então o Answerfinch não envia nada e pode não adicionar uma entrada ao histórico. Isso é esperado.</p>
 <p>Quando a regra estiver do jeito que você quer, abra Ações da regra (⋮) na regra, escolha Editar regra, troque o endereço pelo do seu colega de vendas e salve de novo.</p>
-<p><img class="sidebar-example" alt="O histórico de envios do Answerfinch com entradas Enviado, Falhou e Desconhecido" src="/help/assets/screenshots/send-log-v32@2x.png" width="300" height="700"></p>
-<p><em>O histórico de envios, com entradas de exemplo.</em></p>
+<figure class="side"><img alt="O histórico de envios do Answerfinch com entradas Enviado, Falhou e Desconhecido" src="/help/assets/screenshots/send-log-v32@2x.png" width="300" height="700"><figcaption>O histórico de envios, com entradas de exemplo.</figcaption></figure>
 
 <h2>Adicione outro encaminhamento</h2>
 <p>Uma regra pode ter até três condições. Escolha Adicionar condição e depois Corresponder a todas as condições ou Corresponder a pelo menos uma condição. Por exemplo, uma regra pode enviar um e-mail para a pessoa responsável pelas vendas só quando Tipo de solicitação for Vendas e Mensagem contiver “orçamento”. Com Corresponder a pelo menos uma condição, basta que uma delas seja atendida. Funciona no Free e no Pro. Cada regra pode enviar um único e-mail automático por resposta que atenda aos seus critérios, mesmo que várias condições sejam atendidas.</p>
@@ -119,7 +118,12 @@
     </ul>
   </section>
 
-  </main>
+<aside class="next" aria-labelledby="next">
+<h2 id="next">Experimente no seu próprio formulário</h2>
+<div><p><a class="btn" href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=conditional-email-notifications-pt">Instalar grátis</a></p>
+<p class="free">No plano gratuito, você executa uma regra por vez em toda a sua Conta do Google, com até 5 endereços em Para.</p></div>
+</aside>
+</main>
 <footer>
   <h2 class="visually-hidden">Links do site</h2>
   <div class="cols">

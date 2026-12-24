@@ -98,6 +98,9 @@ main.gd{max-width:calc(1296px + 2*var(--m));padding:clamp(40px,8vh,80px) var(--m
 .gd>.section>.num+h2{margin-top:0}
 .gd h1{max-width:18em;margin:0 0 var(--s6);font-size:clamp(36px,4.6vw,66px);line-height:1.04;letter-spacing:-.04em}
 .gd h2{font-size:clamp(26px,2.3vw,33px);line-height:1.15;letter-spacing:-.03em;text-wrap:balance}
+.gd h1:is(:lang(ko),:lang(ja)){font-size:clamp(32px,4vw,56px);line-height:1.2;letter-spacing:-.03em}
+.gd h2:is(:lang(ko),:lang(ja)){line-height:1.3;letter-spacing:-.02em}
+.gd:lang(ja) :is(h1,h2){word-break:auto-phrase}
 .gd .kicker{margin-bottom:var(--s2)}
 .gd figure{margin:var(--s5) 0}
 .gd figure img{width:100%;border-radius:14px;background:#fff}

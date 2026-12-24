@@ -41,11 +41,11 @@
   <a class="mark" href="/"><img src="/assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a>
   <nav><a class="hide-sm" href="/es/#how">Cómo funciona</a><a href="/help/" hreflang="en" aria-current="page">Guías</a><a href="/#pricing">Precios</a><a href="/install">Instalar</a></nav>
 </header>
-<main>
+<main class="gd">
 <p class="kicker">Guía</p>
 <h1>Envía notificaciones por correo de Formularios de Google según las respuestas</h1>
 <p class="dek">Si tu formulario recibe distintos tipos de consultas, no todo el mundo necesita ver todas las respuestas. En esta guía vas a configurar una regla para que las consultas de ventas le lleguen a la persona que se encarga de las ventas.</p>
-<p class="soft">Última actualización: 24 de diciembre de 2026</p>
+<p class="soft date">Última actualización: 24 de diciembre de 2026</p>
 <p>Formularios de Google™ puede avisar a los editores del formulario cuando llegan respuestas nuevas. Usa Answerfinch si quieres recibir un correo solo cuando una respuesta cumpla tu regla, o si quieres enviarlo a quien respondió o a otra bandeja de entrada. Primero revisa el mensaje en la vista previa y después activa los avisos y envíate una prueba.</p>
 <p>Pruébalo primero en una copia de tu formulario o en un formulario de prueba pequeño, para no escribirle a un cliente real o a alguien de tu equipo mientras aprendes.</p>
 
@@ -55,6 +55,8 @@
 <p>Para este ejemplo, agrega una pregunta obligatoria de varias opciones llamada <b>Tipo de consulta</b> con las opciones Ventas y Soporte. Agrega las preguntas <b>Nombre</b> y <b>Mensaje</b> si quieres que sus respuestas aparezcan en el correo. Después, envía tú una respuesta de ejemplo: elige Ventas, escribe el nombre Sam y el mensaje «Quisiera una cotización». La usarás para ver la vista previa del correo.</p>
 <p class="soft">Si solo quieres recibir un correo cada vez que alguien responda, Formularios de Google ya puede hacerlo en Respuestas → Más → Recibir notificaciones por correo electrónico de respuestas nuevas. Consulta la <a href="https://support.google.com/docs/answer/139706?hl=es">página de ayuda de Google</a>. Answerfinch sirve para cuando el correo debe depender de la respuesta o incluirla.</p>
 
+
+<p class="go"><a class="btn" href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=conditional-email-notifications-es">Instalar gratis</a></p>
 
 <h2>1. Crea la regla</h2>
 <p>Abre Answerfinch desde el menú de complementos del formulario. Si ves Conecta este formulario, elige Empezar en este formulario. Para la regla de ventas de esta guía, elige Enviar solo para ciertas respuestas o Nueva regla. Si ves Crear regla en el plan gratuito, elige esa opción para abrir el editor. Si ya tienes una regla que quieres cambiar, abre Acciones de la regla (⋮) en esa regla y elige Editar regla.</p>
@@ -66,8 +68,7 @@
   <li><span class="k">Regla activa</span><span class="v">marcada</span></li>
 </ul>
 <p>En una pregunta de varias opciones, eliges el valor entre las opciones de la propia pregunta. En una pregunta de texto, escribes el valor, y tiene que coincidir exactamente, incluidas las mayúsculas y los espacios. No necesitas una segunda regla para ignorar las respuestas de Soporte.</p>
-<p><img alt="El editor de reglas de Answerfinch con una condición, un destinatario fijo y la vista previa de un correo" src="/assets/v10/editor-es.png" width="760" height="740"></p>
-<p><em>El editor de reglas. Este ejemplo usa una regla de reembolsos; los pasos son los mismos para ventas.</em></p>
+<figure><picture><source media="(max-width:600px)" srcset="/help/assets/screenshots/refund-rule-es-phone-918.webp" width="918" height="1356"><img alt="El editor de reglas de Answerfinch con una condición, un destinatario fijo y la vista previa de un correo" src="/assets/v10/editor-es.png" width="760" height="740"></picture><figcaption>El editor de reglas. Este ejemplo usa una regla de reembolsos; los pasos son los mismos para ventas.</figcaption></figure>
 
 <h2>2. Escribe el correo</h2>
 <p>Ponle un asunto breve, como «Nueva consulta de ventas». En Mensaje, escribe lo que necesita saber la persona de tu equipo. Para agregar una respuesta, coloca el cursor donde quieras que aparezca, abre Insertar respuesta y elige la pregunta, por ejemplo Nombre. Haz lo mismo con Mensaje. Cada respuesta aparece como una pequeña etiqueta con el nombre de la pregunta.</p>
@@ -85,16 +86,14 @@
 <p>Si esta regla no está en funcionamiento y ves Vista previa y prueba en la regla, revisa el correo de prueba y elige Activar avisos y enviar prueba.</p>
 <p>En todos los demás casos, activa la regla solo si todavía no está en funcionamiento. En el plan gratuito, si Answerfinch te pregunta si quieres ejecutar esta regla en su lugar, elige <b>Cambiar regla</b>. A partir de ahí solo funciona esta regla. La que estaba activa se desactiva, sea de este formulario o de otro.</p>
 <p>Después elige Enviarme una prueba en la regla. Answerfinch muestra el correo que enviará, creado a partir de la última respuesta que cumple la regla. Si te pide Selecciona una respuesta, elige una primero. La prueba solo te llega a ti. Elige Enviarme el correo de prueba, o Cancelar para cerrar sin enviar nada.</p>
-<p><img class="sidebar-example" alt="La vista previa de la prueba, con el selector de respuestas y tu propia dirección como destinatario" src="/help/assets/screenshots/test-preview@2x.png" width="270"></p>
-<p><em>La vista previa de la prueba. La prueba siempre se envía a tu propia dirección.</em></p>
+<figure class="side"><img alt="La vista previa de la prueba, con el selector de respuestas y tu propia dirección como destinatario" src="/help/assets/screenshots/test-preview@2x.png" width="270"><figcaption>La vista previa de la prueba. La prueba siempre se envía a tu propia dirección.</figcaption></figure>
 <p>En el registro de envíos, Enviado significa que Google aceptó el correo para enviarlo. No indica si llegó a la bandeja de entrada, así que revisa también tu bandeja. Las pruebas cuentan para el límite diario de envíos de Google.</p>
 
 <h2>4. Compruébalo con una respuesta real</h2>
 <p>Por ahora, deja tu propia dirección en la regla. Envía una respuesta nueva con Ventas en Tipo de consulta, abre Registro de envíos y busca una entrada nueva para esa respuesta. Las pruebas aparecen marcadas como Envío de prueba, o como Prueba · respuestas de ejemplo si el formulario aún no tenía respuestas.</p>
 <p>Una respuesta de Soporte no cumple esta regla, así que Answerfinch no envía nada y es posible que no agregue ninguna entrada al registro. Es lo esperado.</p>
 <p>Cuando estés conforme, abre Acciones de la regla (⋮) en la regla, elige Editar regla, cambia la dirección por la de la persona de ventas de tu equipo y vuelve a guardar.</p>
-<p><img class="sidebar-example" alt="El registro de envíos de Answerfinch con entradas Enviado, Fallido y Desconocido" src="/help/assets/screenshots/send-log-v32@2x.png" width="300" height="700"></p>
-<p><em>El registro de envíos, con entradas de ejemplo.</em></p>
+<figure class="side"><img alt="El registro de envíos de Answerfinch con entradas Enviado, Fallido y Desconocido" src="/help/assets/screenshots/send-log-v32@2x.png" width="300" height="700"><figcaption>El registro de envíos, con entradas de ejemplo.</figcaption></figure>
 
 <h2>Agrega otra ruta</h2>
 <p>Una regla puede tener hasta tres condiciones. Elige Añadir condición y luego Cumplir todas las condiciones o Cumplir al menos una condición. Por ejemplo, una regla puede enviar un correo a tu compañero de ventas solo cuando Tipo de consulta es Ventas y Mensaje contiene «cotización». Con Cumplir al menos una condición, basta con que se cumpla una de ellas. Funciona en Free y Pro. Cada regla puede enviar un correo automático por cada respuesta que coincide, aunque se cumplan varias condiciones.</p>
@@ -119,7 +118,12 @@
     </ul>
   </section>
 
-  </main>
+<aside class="next" aria-labelledby="next">
+<h2 id="next">Pruébalo en tu propio formulario</h2>
+<div><p><a class="btn" href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=conditional-email-notifications-es">Instalar gratis</a></p>
+<p class="free">Con el plan gratuito puedes ejecutar una regla a la vez en toda tu cuenta de Google, con hasta 5 direcciones en Para.</p></div>
+</aside>
+</main>
 <footer>
   <h2 class="visually-hidden">Enlaces del sitio</h2>
   <div class="cols">

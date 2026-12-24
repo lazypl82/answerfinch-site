@@ -28,7 +28,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#FFFFFF">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Envía notificaciones por correo de Formularios de Google a varias personas", "inLanguage": "es", "url": "https://answerfinch.com/help/es/email-notifications-multiple-people.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-12-06T09:00:00+09:00", "dateModified": "2026-12-21T09:00:00+09:00"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Envía notificaciones por correo de Formularios de Google a varias personas", "inLanguage": "es", "url": "https://answerfinch.com/help/es/email-notifications-multiple-people.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-12-06T09:00:00+09:00", "dateModified": "2026-12-24T09:00:00+09:00"}</script>
 <!-- meta:end -->
 <link rel="preload" href="/assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
@@ -43,47 +43,31 @@
 </header>
 <main class="gd">
   <h1>Envía notificaciones por correo de Formularios de Google a varias personas</h1>
-  <p class="dek">En Formularios de Google™, recibes en tu propia dirección los avisos de respuestas integrados cuando los activas. Cada editor del formulario puede activar sus propios avisos. Para avisar a personas que no editan el formulario, añade hasta 5 direcciones en Para en el plan gratuito, o hasta 10 destinatarios entre Para, CC y CCO en Pro. Para una lista interna de equipo más grande, puedes usar la dirección de un grupo de Google.</p>
-  <p class="soft date">Por Lazy Labs. <time datetime="2026-11-30">30 de noviembre de 2026</time>. Pasos comprobados con Answerfinch v10.</p>
-  <p>En el plan gratuito, un correo puede ir a hasta 5 direcciones en Para, incluida la de quien responde si la usas, y puedes ejecutar una regla a la vez en toda tu cuenta de Google. En Pro, el límite de 10 destinatarios cuenta Para, CC y CCO en conjunto. El envío según la respuesta reemplaza la lista de Para y mantiene CC y CCO. Si ninguna ruta coincide y aun así quieres que se envíe el correo, define una dirección predeterminada en Para.</p>
+  <p class="dek">Formularios de Google™ solo envía avisos de respuestas nuevas a las personas que editan el formulario, y cada una tiene que <a href="https://support.google.com/docs/answer/139706?hl=es">activarlos</a>. Para avisar a cualquier otra persona, añade sus direcciones a una regla de Answerfinch: hasta 5 direcciones en Para en el plan gratuito, o hasta 10 destinatarios entre Para, CC y CCO en Pro.</p>
+  <p class="soft date">Por Lazy Labs. <time datetime="2026-12-24">24 de diciembre de 2026</time>. Pasos comprobados con Answerfinch v10.</p>
 
   <section class="section">
-    <h2>Si todos ya editan el formulario</h2>
-    <p>Pide a cada persona que abra el formulario con su propia cuenta de Google. En <b>Respuestas</b>, abre <b>Más</b> y selecciona <b>Recibir notificaciones por correo electrónico de respuestas nuevas</b>. Sigue <a href="https://support.google.com/docs/answer/139706?hl=es">los pasos de Google para las notificaciones de respuestas</a>.</p>
-  </section>
-
-  <section class="section">
-    <h2>Configura la notificación</h2>
+    <h2>Envía un correo a varias direcciones</h2>
     <ol>
-      <li>Abre Answerfinch desde el menú de complementos del formulario. Si te lo pide, elige <b>Empezar en este formulario</b>. Elige <b>Avisarme a mí o a mi equipo</b>, o <b>Nueva regla</b> si ya tienes reglas en este formulario. Si ves <b>Crear regla en el plan gratuito</b>, elige esa opción para abrir el editor.</li>
-      <li>Escribe un <b>Nombre de la regla</b>. Para configurar el envío automático de correos cuando se envíen nuevas respuestas, elige <b>Cada respuesta</b> en <b>Condición</b>. Si usas <b>Avisarme a mí o a mi equipo</b>, <b>Cada respuesta</b> ya viene seleccionada. Para enviar el correo solo con respuestas concretas, elige <b>Con condiciones</b>, elige una pregunta y después <b>Es igual a</b>.</li>
-      <li>En <b>Destinatario</b>, elige <b>Esta dirección</b> y escribe cada dirección en el campo <b>Dirección del destinatario</b>. En el plan gratuito puedes añadir hasta 5 direcciones en Para. <b>Avisarme a mí o a mi equipo</b> empieza con tu propia dirección, que cuenta dentro de las 5. Para incluir a quien respondió, elige <b>Quien respondió</b> y selecciona el origen de la dirección: un correo recopilado por Formularios de Google o la respuesta a una pregunta de correo. En el plan gratuito, añade hasta 4 direcciones más en <b>Direcciones adicionales en Para</b>.</li>
-      <li>Escribe el asunto y el mensaje. Usa <b>Vista previa</b> para revisar el mensaje. Antes de guardar, revisa el asunto y los destinatarios.</li>
-      <li>Elige <b>Guardar</b> y revisa el resumen. Si ves <b>Guardar y activar</b>, elige esa opción para activar los avisos de las nuevas respuestas que cumplan la regla, o elige <b>Solo guardar</b> para guardarla sin activar los avisos. Si no, elige <b>Guardar regla</b>. Ninguna de estas opciones envía un correo de prueba.</li>
+      <li>Abre Answerfinch desde el menú de complementos del formulario. Si ves <b>Empezar en este formulario</b>, elige esa opción. Elige <b>Avisarme a mí o a mi equipo</b>, o <b>Nueva regla</b> si ya tienes reglas en este formulario. Si ves <b>Crear regla en el plan gratuito</b>, elige esa opción.</li>
+      <li>En <b>Condición</b>, elige <b>Cada respuesta</b>. Para enviar el correo solo con ciertas respuestas, elige <b>Con condiciones</b>.</li>
+      <li>En <b>Destinatario</b>, elige <b>Esta dirección</b> y escribe cada dirección en el campo <b>Dirección del destinatario</b>. Si empezaste con <b>Avisarme a mí o a mi equipo</b>, tu propia dirección ya está ahí y cuenta dentro del límite.</li>
+      <li>Escribe el asunto y el mensaje, revísalos en <b>Vista previa</b> y elige <b>Guardar</b>. Después, <a href="conditional-email-notifications.html#turn-on">activa la regla y envíate una prueba</a>.</li>
     </ol>
-    <p>Todas las personas de la lista Para pueden ver las demás direcciones en Para del mismo correo. Para una confirmación privada, deja a quien respondió como único destinatario y no añadas CC ni CCO.</p>
-    <p>En Pro, un correo puede ir a hasta 10 destinatarios en total entre Para, CC y CCO. En <b>Opciones de envío Pro</b>, añade direcciones en CC o CCO. Todas las direcciones en Para cuentan dentro de las 10.</p>
+    <p>Todas las personas de la lista Para pueden ver las demás direcciones en Para. Si necesitas ocultarlas, usa CCO en <b>Opciones de envío Pro</b>. Para incluir a quien respondió, elige <b>Quien respondió</b> y selecciona <b>Correo de Formularios de Google</b> o tu pregunta de correo. Después, añade las demás direcciones en <b>Direcciones adicionales en Para</b>. Quien respondió también cuenta dentro del límite.</p>
   </section>
 
   <section class="section">
-    <h2>Usa un grupo de Google para una lista de equipo más grande</h2>
-    <p>Para una lista interna de equipo más grande, escribe la dirección de un grupo de Google en <b>Esta dirección</b>. Grupos de Google distribuye el mensaje según la configuración del grupo y las suscripciones de sus miembros. La dirección del grupo cuenta como una sola dirección en Para.</p>
-    <p>Pide al propietario del grupo que permita publicar por correo electrónico, y comprueba <b>Quién puede publicar</b> para la cuenta de Google que usas para enviar los avisos. Si esa cuenta no pertenece al grupo o a su organización, asegúrate de que el grupo le permita publicar desde fuera. Consulta <a href="https://support.google.com/groups/answer/2464926?hl=es">la configuración de grupos de Google</a>.</p>
-    <p>Pide a los miembros que elijan <b>Cada correo</b> si quieren recibir todos los mensajes en su propia bandeja de entrada. Consulta <a href="https://support.google.com/groups/answer/9792489?hl=es">la configuración de suscripción de Google</a>.</p>
-  </section>
-
-  <section class="section">
-    <h2>Nombre del remitente y Responder a en Pro</h2>
-    <p>Los correos se envían desde la cuenta de Google que ejecuta la regla. Cambiar el nombre del remitente o la dirección de Responder a no cambia la dirección de envío, que los destinatarios siguen pudiendo ver. En Pro, abre <b>Opciones de envío Pro</b> para configurarlos:</p>
+    <h2>Usa un grupo de Google para un equipo más grande</h2>
+    <p>Escribe la dirección del grupo en <b>Esta dirección</b>. Cuenta como una sola dirección en Para, tenga los miembros que tenga. Dos opciones del grupo deciden quién recibe realmente el correo:</p>
     <ul>
-      <li><b>Nombre del remitente:</b> escribe un nombre visible o usa una respuesta, como el nombre de quien respondió. Si no escribes ningún nombre o la respuesta elegida está vacía, Answerfinch usa el título del formulario. Si no hay un título que se pueda usar, usa «Answerfinch».</li>
-      <li><b>Responder a:</b> deja <b>Cuenta de envío (predet.)</b>, escribe una dirección fija o elige <b>Correo de Formularios de Google</b> o <b>Pregunta de correo</b>. Si eliges una dirección que sale de la respuesta y falta o no es válida, Answerfinch no envía ese correo.</li>
+      <li><b>Quién puede publicar</b> tiene que permitir publicar a la cuenta de Google que envía tus avisos. Si esa cuenta no pertenece al grupo o a su organización, el grupo también tiene que permitir publicar desde fuera. Consulta <a href="https://support.google.com/groups/answer/2464926?hl=es">la configuración de grupos de Google</a>.</li>
+      <li>Los miembros que quieran recibir todos los mensajes en su propia bandeja de entrada tienen que elegir <b>Cada correo</b>. Consulta <a href="https://support.google.com/groups/answer/9792489?hl=es">la configuración de suscripción de Google</a>.</li>
     </ul>
   </section>
   <section class="section">
-    <h2>Comprueba quién recibe el correo</h2>
-    <p>Asegúrate de que las reglas que quieres comprobar estén activadas y en funcionamiento. En el plan gratuito funciona una regla a la vez: para probar esta regla, actívala y elige <b>Cambiar regla</b> si Answerfinch te lo pide.</p>
-    <p>El correo de <b>Enviarme una prueba</b> te llega a ti. Para comprobar el grupo o las direcciones individuales, envía una respuesta de ejemplo nueva en un formulario de prueba después de activar los avisos. Pide a los destinatarios que revisen su bandeja de entrada. En <b>Registro de envíos</b>, <b>Enviado</b> significa que Google aceptó el correo para enviarlo.</p>
+    <h2>Comprueba que les llega a todos</h2>
+    <p>Una prueba solo te llega a ti. Para comprobar las demás direcciones, activa la regla y envía una respuesta en un formulario de prueba. Después, pide a cada persona que revise su bandeja de entrada.</p>
   </section>
 
   <section class="section">

@@ -25,6 +25,10 @@ REWRITTEN = {
     'help/free-conditional-email-options.html': (None, 'e9f72a16327fa47446aab48fb7c8904068c0c83a4805249bd113d6818659e24d'),
     'help/choose-google-forms-email-add-on.html': (None, 'c776117cb1adf5e1798852ee1c0e995dc03846bf0f7a074be0da96d4c2048fbb'),
     'help/apps-script-email-by-form-answer.html': (None, 'b56ba680a9204f97e7a6c25677f61314c0e737808f19f06453d5563ebd361681'),
+    'help/es/email-notifications-with-responses.html': ('2026-12-24', '8456cffe7b34c60e2ecf4f55ed9cdf455fc4321984547ed54dc5663fde2a844c'),
+    'help/pt/email-notifications-with-responses.html': ('2026-12-24', 'f7f3661bc6d25775ef91f5bab4cec47803e52c47c5183a27e8f100daa381aa34'),
+    'help/ja/email-notifications-with-responses.html': ('2026-12-24', '6afcbf5655da57158ba17c93a12aad1e127702148da143cd9e59307b4febe132'),
+    'help/ko/email-notifications-with-responses.html': ('2026-12-24', 'a1f2696772a9498de0f11f82232c0452c7e79c5a92585e54e985055ad845c200'),
     'help/index.html': (None, 'bf73d5e79f3faf7ced6cd7db3b23b85225d537fdfe9ddae7c811fb705422ab35'),
 }
 MOVED = json.loads(Path('_meta/pages.json').read_text())['moved']

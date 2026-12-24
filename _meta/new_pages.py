@@ -13,14 +13,14 @@ NEW_PAGES = {
     'help/pt/conditional-email-notifications.html': '2026-12-24',  # #54 nav
     'help/ja/conditional-email-notifications.html': '2026-12-24',  # #54 nav
     'help/ko/conditional-email-notifications.html': '2026-12-24',  # #54 nav
-    'help/es/email-notifications-multiple-people.html': '2026-12-21',  # #54 nav
-    'help/pt/email-notifications-multiple-people.html': '2026-12-21',  # #54 nav
-    'help/ja/email-notifications-multiple-people.html': '2026-12-21',  # #54 nav
-    'help/ko/email-notifications-multiple-people.html': '2026-12-23',  # #54 nav
-    'help/es/personalized-confirmation-email.html': '2026-12-18',  # #54 nav
-    'help/pt/personalized-confirmation-email.html': '2026-12-18',  # #54 nav
-    'help/ja/personalized-confirmation-email.html': '2026-12-18',  # #54 nav
-    'help/ko/personalized-confirmation-email.html': '2026-12-18',  # #54 nav
+    'help/es/email-notifications-multiple-people.html': '2026-12-24',  # #54 nav
+    'help/pt/email-notifications-multiple-people.html': '2026-12-24',  # #54 nav
+    'help/ja/email-notifications-multiple-people.html': '2026-12-24',  # #54 nav
+    'help/ko/email-notifications-multiple-people.html': '2026-12-24',  # #54 nav
+    'help/es/personalized-confirmation-email.html': '2026-12-24',  # #54 nav
+    'help/pt/personalized-confirmation-email.html': '2026-12-24',  # #54 nav
+    'help/ja/personalized-confirmation-email.html': '2026-12-24',  # #54 nav
+    'help/ko/personalized-confirmation-email.html': '2026-12-24',  # #54 nav
     'help/fix/namedvalues-undefined.html': '2026-12-15',  # #54 nav
     'help/fix/works-on-run-not-on-submit.html': '2026-12-15',  # #54 nav
     'help/fix/unverified-app-warning-trigger.html': '2026-12-15',  # #54 nav

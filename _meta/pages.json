@@ -174,7 +174,7 @@
       "priority": "0.8",
       "title": "Envía un correo de confirmación personalizado desde Formularios de Google | Answerfinch",
       "description": "Descubre cuándo basta con la copia de respuestas de Formularios de Google y cómo preparar una confirmación personalizada con Answerfinch.",
-      "lastmod": "2026-12-18",
+      "lastmod": "2026-12-24",
       "jsonld": "article"
     },
     {
@@ -186,7 +186,7 @@
       "priority": "0.8",
       "title": "Como enviar um e-mail de confirmação personalizado pelos Formulários Google | Answerfinch",
       "description": "Saiba quando a cópia das respostas enviada pelos Formulários Google é suficiente e como preparar uma confirmação personalizada com o Answerfinch.",
-      "lastmod": "2026-12-18",
+      "lastmod": "2026-12-24",
       "jsonld": "article"
     },
     {
@@ -198,7 +198,7 @@
       "priority": "0.8",
       "title": "Google フォームから回答者に合わせた確認メールを送る方法 | Answerfinch",
       "description": "Google フォームの回答のコピー送信で十分な場合と、Answerfinch で回答者に合わせた確認メールを用意する方法を説明します。",
-      "lastmod": "2026-12-18",
+      "lastmod": "2026-12-24",
       "jsonld": "article"
     },
     {
@@ -210,7 +210,7 @@
       "priority": "0.8",
       "title": "Google Forms에서 맞춤 확인 메일 보내기 | Answerfinch",
       "description": "Google Forms의 응답 사본만으로 충분한 경우를 확인하고, Answerfinch로 맞춤 확인 메일을 준비하는 방법을 알아보세요.",
-      "lastmod": "2026-12-18",
+      "lastmod": "2026-12-24",
       "jsonld": "article"
     },
     {
@@ -354,7 +354,7 @@
       "priority": "0.8",
       "title": "Envía notificaciones por correo de Formularios de Google a varias personas | Answerfinch",
       "description": "Envía la misma notificación de respuestas de Formularios de Google a varias personas. Añade hasta 5 direcciones en Para en el plan gratuito o envía un correo a hasta 10 personas con Para, CC y CCO en Pro.",
-      "lastmod": "2026-12-21",
+      "lastmod": "2026-12-24",
       "jsonld": "article"
     },
     {
@@ -366,7 +366,7 @@
       "priority": "0.8",
       "title": "Como enviar notificações por e-mail dos Formulários Google para várias pessoas | Answerfinch",
       "description": "Envie a mesma notificação de resposta dos Formulários Google para várias pessoas. Adicione até 5 endereços em Para no plano gratuito ou envie um e-mail para até 10 pessoas com Para, Cc e Cco no Pro.",
-      "lastmod": "2026-12-21",
+      "lastmod": "2026-12-24",
       "jsonld": "article"
     },
     {
@@ -378,7 +378,7 @@
       "priority": "0.8",
       "title": "Google フォームのメール通知を複数の人に送る方法 | Answerfinch",
       "description": "Google フォームの同じ回答通知を複数の人に送る方法。無料プランでは宛先（To）を最大 5 件、Pro では To・CC・BCC で 1 通のメールを最大 10 人に送れます。",
-      "lastmod": "2026-12-21",
+      "lastmod": "2026-12-24",
       "jsonld": "article"
     },
     {
@@ -390,7 +390,7 @@
       "priority": "0.8",
       "title": "Google Forms 이메일 알림을 여러 사람에게 보내기 | Answerfinch",
       "description": "같은 Google Forms 응답 알림을 여러 사람에게 보내세요. 무료 플랜에서는 받는 사람(To)을 최대 5명까지, Pro에서는 받는 사람·참조·숨은 참조를 합쳐 최대 10명에게 메일 한 통을 보낼 수 있습니다.",
-      "lastmod": "2026-12-23",
+      "lastmod": "2026-12-24",
       "jsonld": "article"
     },
     {
@@ -414,7 +414,7 @@
       "priority": "0.8",
       "title": "Cómo recibir por correo las respuestas de Formularios de Google | Answerfinch",
       "description": "Recibe las respuestas de Formularios de Google en tu propio correo. Crea tu primera regla en Answerfinch y envíate un correo de prueba.",
-      "lastmod": "2026-12-21",
+      "lastmod": "2026-12-24",
       "jsonld": "article"
     },
     {
@@ -426,7 +426,7 @@
       "priority": "0.8",
       "title": "Como receber respostas dos Formulários Google por e-mail | Answerfinch",
       "description": "Receba as respostas dos Formulários Google no seu e-mail. Crie a primeira regra no Answerfinch e envie um e-mail de teste para você.",
-      "lastmod": "2026-12-21",
+      "lastmod": "2026-12-24",
       "jsonld": "article"
     },
     {
@@ -438,7 +438,7 @@
       "priority": "0.8",
       "title": "Google フォームの回答内容をメールで受け取る方法 | Answerfinch",
       "description": "Google フォームの回答内容を自分宛てにメールで受け取る設定方法。Answerfinch で最初のルールを作り、自分にテストメールを送信する手順を紹介します。",
-      "lastmod": "2026-12-21",
+      "lastmod": "2026-12-24",
       "jsonld": "article"
     },
     {
@@ -450,7 +450,7 @@
       "priority": "0.8",
       "title": "Google Forms 응답 내용을 내 이메일로 받기 | Answerfinch",
       "description": "Google Forms 응답 내용을 내 이메일로 받는 방법입니다. Answerfinch에서 첫 규칙을 만들고 내 주소로 테스트 메일을 보내 보세요.",
-      "lastmod": "2026-12-21",
+      "lastmod": "2026-12-24",
       "jsonld": "article"
     },
     {

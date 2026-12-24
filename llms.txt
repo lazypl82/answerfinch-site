@@ -26,8 +26,6 @@ Answerfinch is made by Lazy Labs. It is not related to other products named Finc
 - [Notifications not working](https://answerfinch.com/help/email-notifications-not-working.html): checks for Google Forms notifications and Answerfinch emails that don't arrive
 - [FAQ](https://answerfinch.com/help/faq.html): free plan, limits, privacy, why an email may not arrive
 - [Personalized confirmation emails](https://answerfinch.com/help/personalized-confirmation-email.html)
-- [Three answer-based recipes](https://answerfinch.com/help/conditional-email-recipes.html)
-- [Conference sign-up confirmations](https://answerfinch.com/help/conference-signup-confirmation.html)
 - [How to choose an email add-on for Google Forms](https://answerfinch.com/help/choose-google-forms-email-add-on.html)
 - [Email different people based on checkbox answers](https://answerfinch.com/help/email-recipients-by-checkbox-answer.html): On Pro, combine matching To addresses in one rule, within the 10-recipient limit across To, CC and BCC.
 - [Send a different confirmation by answer](https://answerfinch.com/help/different-confirmation-emails-by-answer.html): Send different instructions to respondents based on one choice.

@@ -3,6 +3,7 @@ founder-approved search answer paragraphs (portfolio/research/2026-12-05-search-
 Source: business/answerfinch/marketing/2026-12-05-delivery-copy-corrections.md. The pinned-baseline guards
 allow exactly these replacements and nothing else."""
 from legal_jsonld import PAGES as LEGAL_PAGES, SITEMAP_DAY
+from rewritten import MOVED, REWRITTEN
 DATE = "2026-12-05"
 CORRECTIONS = [
     ('help/faq.html', 'To route answers to different people, make one rule for each route.',
@@ -766,6 +767,11 @@ def corrected_pages():
     pages = {p: DATE for p, _, _ in CORRECTIONS}
     for day, p, _, _ in DATED:
         pages[p] = max(pages.get(p, day), day)
+    for p, (day, _) in REWRITTEN.items():
+        if day:
+            pages[p] = max(pages.get(p, day), day)
+    for old in MOVED:
+        pages.pop(old.lstrip('/'), None)
     for p in LEGAL_PAGES:  # structured data only, no text change (_meta/legal_jsonld.py)
         pages[p] = max(pages.get(p, SITEMAP_DAY), SITEMAP_DAY)
     return pages

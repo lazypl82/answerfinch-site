@@ -38,7 +38,7 @@
 </header>
 <main class="gd">
   <h1>Send email based on a Google Forms answer with Apps Script</h1>
-  <p class="dek">You can use a form submit trigger to read an answer and send an email only when it matches. Use the example below to email yourself when someone selects Refund. Use an add-on if you want to set that kind of rule inside the form without maintaining the script.</p>
+  <p class="dek">You can use a form submit trigger to read an answer and send an email only when it matches. Use the example below to email yourself when someone selects Refund.</p>
   <p class="soft date">By Lazy Labs. <time datetime="2026-11-19">November 19, 2026</time>. Example checked against the linked Apps Script documentation.</p>
 
   <section class="section">
@@ -84,10 +84,8 @@
   </section>
 
   <section class="section">
-    <h2>When to use an add-on, and when to keep the script</h2>
-    <p>With Answerfinch, choose the question, <b>Is equal to</b>, Refund and <b>This address</b>. You can preview the message with a sample response, send yourself a test and check recorded attempts in <b>Send log</b>. On Free you can run one rule at a time across your Google account.</p>
-    <p>Keep your script if you need more than three conditions in one rule or look up a recipient in another system. An Answerfinch rule can have up to three conditions, on Free and Pro. On Free, use fixed addresses, or use the respondent's address plus up to 4 fixed addresses. On Pro, you can also add CC and BCC recipients or use answer-based routing to different To lists.</p>
-    <p>If you already send these emails from a script, test the new rule on a form copy first. When you switch the live form, disable only the old trigger you have confirmed sends the same email. If someone else owns that trigger, ask them to check it with you. Submit a fresh test after switching and check that you get one email.</p>
+    <h2>If you'd rather not maintain the script</h2>
+    <p>An add-on such as Answerfinch, which we make, lets you <a href="conditional-email-notifications.html">set the same rule inside the form</a>. Keep the script if you need more than three conditions in one rule or look up the recipient in another system. If you switch, test the rule on a copy of the form first. Then disable the old trigger on the live form, so people don't get two emails.</p>
   </section>
 
   <section class="section">

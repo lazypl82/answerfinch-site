@@ -130,6 +130,18 @@ for p in cfg['pages']:
     open(f, 'w', encoding='utf-8').write(update_legal_footer(s, p.get('lang', 'en')))
     urls.append((url, p.get('lastmod'), p.get('priority', '0.5')))
 
+# Guides merged into another guide: GitHub Pages has no server redirects, so the old address keeps an instant refresh
+# (search engines treat it as a permanent move) with the surviving guide as canonical. Not in the sitemap.
+def moved_page(target):
+    url = SITE + target
+    return ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>This guide has moved | Answerfinch</title>\n'
+            f'<meta http-equiv="refresh" content="0; url={url}">\n<link rel="canonical" href="{url.split("#")[0]}">\n</head>\n'
+            f'<body>\n<p>This guide has moved. <a href="{url}">Go to the current guide</a>.</p>\n</body>\n</html>\n')
+for old, target in cfg.get('moved', {}).items():
+    with open(old.lstrip('/'), 'w', encoding='utf-8') as page:
+        page.write(moved_page(target))
+
 # Apply the same static disclosure to the standalone noindex error page.
 with open('404.html', encoding='utf-8') as page:
     error_page = update_legal_footer(page.read(), 'en')

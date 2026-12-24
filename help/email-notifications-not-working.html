@@ -39,30 +39,25 @@
 <main class="gd">
 <p class="kicker">Guide</p>
 <h1>Google Forms email notifications not working? What to check</h1>
-<p class="dek">Someone filled in your form, but no email arrived. Go through these checks in order. Start with the notifications built into Google Forms™. If you use Answerfinch, continue with the second part.</p>
+<p class="dek">Someone filled in your form, but no email arrived. Start with the notifications built into Google Forms™. If you use Answerfinch, continue with the second part.</p>
 <p class="soft date">Last updated: December 24, 2026</p>
 
 <h2>Google Forms' own notifications</h2>
-<p>You can receive an email for each new Google Forms response. Check these first.</p>
 <ol>
 <li>Is the setting on for your account? In the form, open Responses, then More (three dots), and check Get email notifications for new responses. Only the person who turns it on gets these emails. If a teammate also wants them, they need to turn it on in their own Google account.</li>
 <li>Are you looking in the right inbox? You get the email in the Google account you used to turn on the setting. If you use more than one Google account, check the other one.</li>
 <li>Is it in spam or filtered? Search your mail for the form's name, including spam and any folders your filters move mail to.</li>
 <li>Did the respondent expect a copy? A copy for the person who filled in the form is a different setting. Open Settings, then Responses, and look at Collect email addresses and Send responders a copy of their response. See Google's <a href="https://support.google.com/docs/answer/139706?hl=en">help page</a> for both.</li>
 </ol>
-<p>With Google's setting, you get an email for every response. If you want an email only for certain answers, or want it to go to someone else, you can use an add-on such as Answerfinch.</p>
 
 <h2>Answer-based emails with Answerfinch</h2>
 <p>Start with the send log. Open your form, open Answerfinch from the add-on menu (puzzle piece icon), and go to Send log. If it was already open, choose Refresh.</p>
   <p>If you see “Couldn't refresh the Send log.”, check your internet connection and Answerfinch's Google permissions. Then choose Try again. If your earlier emails are still listed, choose the refresh icon above them. This message is only about loading the list. It doesn't mean an email failed to send.</p>
-<p>You can get a summary of recorded failed or unconfirmed sends at your own address, at most once in 24 hours. To send it, you need a later form submission or sidebar visit, the required Google permissions and enough sending quota. Delivery isn't guaranteed. In the summary, you see counts and reasons, without form answers or recipient addresses. The summary can also count rules that stopped after a form change. To turn these emails off, open Answerfinch, go to Settings on the Rules tab and switch off Failure emails.</p>
-
 <h3>If there is no entry for the response</h3>
 <ol>
 <li>Right Google account. You see your rules only in the Google account you used to create them. Open the form while signed in to that account.</li>
-<li>Alerts are on. In Rules, the switch beside the rule should be on. On Free, the line above your rules should read Free · 1 of 1 rule running.</li>
-<li>The rule is active. On Free, you can run one rule at a time across your account. Check that you've selected the rule you want.</li>
-<li>The rule's questions, choices and form settings still work. Answerfinch stops a rule and shows a warning on it if you rename or delete a choice it uses, delete a question it uses, change that question to a type Answerfinch doesn't support, or turn off email collection for a rule that uses the collected address as a recipient or Reply-To. Answerfinch checks for these changes when a new response arrives or when you open Answerfinch in that form. Choose Edit rule, fix the marked question, choice or setting, then choose Save and start or turn the rule back on. After that, it applies to new submissions. Missed emails aren't sent automatically. If the question allows Other, the rule may stay on after you rename or delete a choice, because someone can still type the old answer. Answerfinch still checks responses against your saved conditions, so review those conditions when you change the choices. This doesn't apply to Choose recipients by answer.</li>
+<li>The rule is on. In Rules, check the switch beside it. On Free, only one rule runs at a time across your account, so check that it's this one.</li>
+<li>A form change hasn't stopped the rule. Answerfinch stops a rule and shows a warning if you delete a question it uses, change that question to an unsupported type, rename or delete a choice it uses, or turn off email collection when the rule needs that address. Choose Edit rule, fix what's marked, then choose Save and start or turn the rule back on. Responses you missed aren't emailed later. If the question allows Other, the rule may stay on after a choice changes, so check its conditions yourself.</li>
 <li>The answer matches the rule. For a text question with Is equal to, check capital letters and spaces: the whole answer must match. For Contains, check that the answer includes the text you entered, with the same capital letters. If an answer doesn't match the rule, no email is sent, and the Send log may not show that response.</li>
 <li>Alerts need reconnecting. If prompted, choose Reconnect alerts. You won't automatically send emails for earlier responses after reconnecting.</li>
 <li>The response is old. Answerfinch doesn't send an automatic email for a response it processes more than 48 hours after it was submitted.</li>
@@ -79,7 +74,10 @@
 <p>Each form keeps its latest 200 log entries. You can view or resend entries from the last 30 days, whichever limit comes first.</p>
 
 <h3>Google's daily sending limit</h3>
-<p>You send from your own Google account, so Google's limits for that account apply. Google limits how many recipients you can email each day. Personal Gmail accounts have a lower limit than Google Workspace accounts. Google lists the current numbers on its <a href="https://developers.google.com/apps-script/guides/services/quotas">quotas page</a>. In Answerfinch, open Plan, then Details and data. Under Sending limits, look for Recipients left under Google’s daily limit. If available, As of shows when the limit was checked. Test emails count too. In our tests on a personal Google account, the count fell by 2 between the start of a one-recipient send and the next check. Google says the number can vary, so leave some room. See <a href="/help/fix/daily-email-limit-reached.html">what we measured</a>.</p>
+<p>Answerfinch sends from your own Google account, so Google's daily recipient limit for that account applies, and test emails count too. Personal Gmail accounts have a lower limit than Google Workspace accounts. See <a href="https://developers.google.com/apps-script/guides/services/quotas">Google's current numbers</a> and <a href="/help/fix/daily-email-limit-reached.html">how the count went down in our tests</a>. To check yours, open Plan, then Details and data, and look for Recipients left under Google’s daily limit.</p>
+
+<h3>Get a summary of failed sends</h3>
+<p>With Failure emails on, Answerfinch can email you a summary of failed or unconfirmed sends, at most once in 24 hours. It goes out after a later response or when you open Answerfinch, and only if your account can still send. Turn it on or off in Settings on the Rules tab.</p>
 
 <h3>Emails to the person who filled in the form</h3>
 <p>For a confirmation email, choose where the recipient's address comes from: Google Forms' collected email or an email question. If email collection is off, select the question that contains their email address.</p>

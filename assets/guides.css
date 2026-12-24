@@ -94,6 +94,8 @@ body:has(.gd) .top{max-width:calc(1296px + 2*var(--m));padding-inline:var(--m)}
 body:has(.gd) footer{padding-inline:calc(max(0px,(100% - 1296px - 2*var(--m)) / 2) + var(--m))}
 main.gd{max-width:calc(1296px + 2*var(--m));padding:clamp(40px,8vh,80px) var(--m) clamp(72px,8vw,120px)}
 .gd>.section{display:contents}
+.gd>.section>:is(h2,.num){margin-top:var(--s7)}
+.gd>.section>.num+h2{margin-top:0}
 .gd h1{max-width:18em;margin:0 0 var(--s6);font-size:clamp(36px,4.6vw,66px);line-height:1.04;letter-spacing:-.04em}
 .gd h2{font-size:clamp(26px,2.3vw,33px);line-height:1.15;letter-spacing:-.03em;text-wrap:balance}
 .gd .kicker{margin-bottom:var(--s2)}

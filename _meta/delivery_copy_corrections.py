@@ -676,6 +676,20 @@ DATED = [
     ('2026-12-24', 'help/email-notifications-not-working.html', 'When you resend, you use the current rule and response, not a saved copy of the original email.</p>', 'When you resend, you use the current rule and response, not a saved copy of the original email.</p>\n<p>Each form keeps its latest 200 log entries. You can view or resend entries from the last 30 days, whichever limit comes first.</p>'),
     ('2026-12-24', 'help/email-notifications-not-working.html', 'Last updated: December 23, 2026', 'Last updated: December 24, 2026'),
     ('2026-12-24', 'help/email-notifications-not-working.html', '"dateModified": "2026-12-23T', '"dateModified": "2026-12-24T'),
+    # 2026-12-24 v32 screenshots and the Every response / When answers match switch (lazylabs-ops#110)
+    ('2026-12-24', 'help/email-alert-for-urgent-responses.html', 'urgent-rule@2x.png" width="760" height="620"', 'urgent-rule-v32@2x.png" width="760" height="740"'),
+    ('2026-12-24', 'help/email-alert-for-urgent-responses.html', 'Under <b>Condition</b>, pick “How urgent is this?”,', 'Under <b>Condition</b>, make sure <b>When answers match</b> is selected. Then pick “How urgent is this?”,'),
+    ('2026-12-24', 'help/email-alert-for-urgent-responses.html', 'By Lazy Labs. <time datetime="2026-11-30">November 30, 2026</time>.', 'By Lazy Labs. Updated <time datetime="2026-12-24">December 24, 2026</time>.'),
+    ('2026-12-24', 'help/email-alert-for-urgent-responses.html', '"dateModified": "2026-12-18T', '"dateModified": "2026-12-24T'),
+    ('2026-12-24', 'help/follow-up-email-when-requested.html', 'optin-rule@2x.png" width="760" height="620"', 'optin-rule-v32@2x.png" width="760" height="840"'),
+    ('2026-12-24', 'help/follow-up-email-when-requested.html', 'Under <b>Condition</b>, pick “Would you like the slides by email?”,', 'Under <b>Condition</b>, make sure <b>When answers match</b> is selected. Then pick “Would you like the slides by email?”,'),
+    ('2026-12-24', 'help/follow-up-email-when-requested.html', 'By Lazy Labs. <time datetime="2026-11-30">November 30, 2026</time>.', 'By Lazy Labs. Updated <time datetime="2026-12-24">December 24, 2026</time>.'),
+    ('2026-12-24', 'help/follow-up-email-when-requested.html', '"dateModified": "2026-12-18T', '"dateModified": "2026-12-24T'),
+    ('2026-12-24', 'help/email-when-optional-question-answered.html', 'followup-rule@2x.png" width="760" height="620"', 'followup-rule-v32@2x.png" width="760" height="740"'),
+    ('2026-12-24', 'help/email-when-optional-question-answered.html', 'Under <b>Condition</b>, pick the optional question and', 'Under <b>Condition</b>, make sure <b>When answers match</b> is selected. Then pick the optional question and'),
+    ('2026-12-24', 'help/email-when-optional-question-answered.html', 'By Lazy Labs. <time datetime="2026-11-30">November 30, 2026</time>.', 'By Lazy Labs. Updated <time datetime="2026-12-24">December 24, 2026</time>.'),
+    ('2026-12-24', 'help/email-when-optional-question-answered.html', '"dateModified": "2026-12-18T', '"dateModified": "2026-12-24T'),
+    ('2026-12-24', 'help/conditional-email-notifications.html', 'screenshots/891daf2-send-log.png" width="270" height="800"', 'screenshots/send-log-v32@2x.png" width="300" height="700"'),
 ]
 
 

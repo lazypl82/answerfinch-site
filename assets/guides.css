@@ -89,10 +89,10 @@ footer .legal{margin:0}
 main p > img.sidebar-example[width="300"]{width:min(100%,300px)}
 
 /* ---------- guides on the home page's edges (lazylabs-ops#112). Only pages with <main class="gd">. ---------- */
-body:has(.gd){--m:clamp(20px,5vw,96px)}
+body:has(.gd){--m:clamp(20px,5vw,96px);background:var(--ground)}
 body:has(.gd) .top{max-width:calc(1296px + 2*var(--m));padding-inline:var(--m)}
 body:has(.gd) footer{padding-inline:calc(max(0px,(100% - 1296px - 2*var(--m)) / 2) + var(--m))}
-main.gd{max-width:calc(1296px + 2*var(--m));padding:clamp(40px,8vh,80px) var(--m) clamp(72px,8vw,120px)}
+main.gd{max-width:calc(1296px + 2*var(--m));background:none;padding:clamp(40px,8vh,80px) var(--m) clamp(72px,8vw,120px)}
 .gd>.section{display:contents}
 .gd>.section>:is(h2,.num){margin-top:var(--s7)}
 .gd>.section>.num+h2{margin-top:0}

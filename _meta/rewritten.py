@@ -29,7 +29,7 @@ REWRITTEN = {
     'help/pt/email-notifications-with-responses.html': ('2026-12-24', 'f7f3661bc6d25775ef91f5bab4cec47803e52c47c5183a27e8f100daa381aa34'),
     'help/ja/email-notifications-with-responses.html': ('2026-12-24', '6afcbf5655da57158ba17c93a12aad1e127702148da143cd9e59307b4febe132'),
     'help/ko/email-notifications-with-responses.html': ('2026-12-24', 'a1f2696772a9498de0f11f82232c0452c7e79c5a92585e54e985055ad845c200'),
-    'help/index.html': (None, 'bf73d5e79f3faf7ced6cd7db3b23b85225d537fdfe9ddae7c811fb705422ab35'),
+    'help/index.html': (None, '6e95083381d7b1d04832b03f63c8584ff3e396b39ca21cc2137710c789c75c18'),
 }
 MOVED = json.loads(Path('_meta/pages.json').read_text())['moved']
 

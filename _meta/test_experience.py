@@ -76,11 +76,15 @@ class Experience(unittest.TestCase):
             detail = lambda text: re.search(rf'<section[^>]+id="{target}".*?(<ul>.*?</ul>)', text, re.S)[1]
             self.assertEqual(detail(current), detail(old))
 
-    def test_guides_use_native_summary_and_open_first_group(self):
-        current = Path('help/index.html').read_text()
-        self.assertEqual(re.findall(r'<details class="section experience-fold"( open)?>\s*<summary><h2>([^<]+)</h2></summary>', current),
-                         [(' open', 'Get started'), ('', 'Use cases'), ('', 'Compare'), ('', 'Fix your own script')])
-        self.assertEqual(current.count('</details>'), 4)
+    def test_guide_list_shows_every_guide_once_and_folds_nothing(self):
+        main = re.search(r'<main class="gd gl">.*?</main>', Path('help/index.html').read_text(), re.S)[0]
+        self.assertNotIn('<details', main)
+        self.assertEqual(re.findall(r'<h2 id="g\d">([^<]+)</h2>', main),
+                         ['Get started', 'Email yourself or your team', 'Email people who fill in your form', 'Compare', 'Fix your own script'])
+        listed = re.findall(r'<li><a href="([^"]+)">', main)
+        guides = [p.relative_to('help').as_posix() for folder in ('help', 'help/fix') for p in Path(folder).glob('*.html')]
+        guides = [g for g in guides if g != 'index.html' and '/help/' + g not in MOVED]
+        self.assertEqual(sorted(listed), sorted(guides))
 
 
 if __name__ == '__main__':

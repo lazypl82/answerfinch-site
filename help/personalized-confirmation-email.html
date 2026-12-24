@@ -42,11 +42,11 @@
   <a class="mark" href="../"><img src="../assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a>
   <nav><a class="hide-sm" href="/#how">How it works</a><a href="./" aria-current="page">Guides</a><a href="../index.html#pricing">Pricing</a><a href="/install">Install</a></nav>
 </header>
-<main>
+<main class="gd">
 <p class="kicker">Guide</p>
 <h1>Send a personalized confirmation email from Google Forms</h1>
 <p class="dek">If people only need a copy of their answers, Google Forms™ can send that for you. Use Answerfinch when you want your own message, with their answers in it, or only for certain answers.</p>
-<p class="soft">Last updated: December 18, 2026</p>
+<p class="soft date">Last updated: December 18, 2026</p>
 <p><b>Short answer:</b> Google Forms can email respondents a copy of their answers: in Settings, then Responses, collect email addresses and turn on Send responders a copy of their response. For your own message with their answers in it, or only for certain answers, use an add-on such as Answerfinch and set the recipient to the respondent.</p>
 
 <h2>First, see if Google's receipts are enough</h2>
@@ -55,8 +55,7 @@
 <li>Under Collect email addresses, choose how you collect them. Verified uses the respondent's Google account. Responder input lets them type an address.</li>
 <li>Under Send responders a copy of their response, choose When requested or Always.</li>
 </ol>
-<p><img alt="Google Forms response settings with the email collection and response copy options" src="assets/screenshots/forms-settings-email-receipts.png"></p>
-<p><em>Where these settings are in Google Forms. The form in the picture has both options turned off.</em></p>
+<figure><img alt="Google Forms response settings with the email collection and response copy options" src="assets/screenshots/forms-settings-email-receipts.png"><figcaption>Where these settings are in Google Forms. The form in the picture has both options turned off.</figcaption></figure>
 <p>If a copy of the answers is all you need, you can stop here. Google's <a href="https://support.google.com/docs/answer/139706?hl=en">help page</a> explains the setting. If you turn on Google's receipts and an Answerfinch confirmation, people may get two emails, so decide which one you want.</p>
 
 <h2>Example: a registration confirmation</h2>
@@ -87,16 +86,14 @@
 <p>Please keep this email for your records. We'll contact you separately if we need anything else.</p>
 </blockquote>
 <p>Only say what the form can back up. Don't promise approval, a payment or a seat unless something outside the form has confirmed it.</p>
-<p><img alt="A confirmation rule set to Every response with Respondent as the recipient, and a preview of the email to Sam" src="assets/screenshots/confirmation-every-response@2x.png" width="760" height="740"></p>
-<p><em>The finished rule. The picture has a shorter message than the example above.</em></p>
+<figure><img alt="A confirmation rule set to Every response with Respondent as the recipient, and a preview of the email to Sam" src="assets/screenshots/confirmation-every-response@2x.png" width="760" height="740"><figcaption>The finished rule. The picture has a shorter message than the example above.</figcaption></figure>
 <p>With Every response, the preview on the right shows the email built from the latest response. With When answers match, it uses a recent response that matches. If none do, the picker says Latest (no match) and shows one that doesn't. If the form has no responses yet, it says Examples and uses example answers. If it asks you to Select a response, pick one from the list. Choose Refresh after you change anything. The preview never sends anything. When it looks right, choose Save and check the summary. If you see Save and start, choose it to turn on alerts, or choose Save only to save the rule without starting alerts. Otherwise, choose Save rule.</p>
 
 <h2>4. Turn on alerts and send yourself a test</h2>
 <p>If this rule isn’t running and you see Preview and test on the rule, review the test email and choose Turn on alerts and send test.</p>
 <p>For all other cases, turn the rule on only if it isn’t already running. On Free, if Answerfinch asks to run this rule instead, choose <b>Switch rule</b>. This becomes the one rule that runs, and the rule that was running turns off, on this form or another one.</p>
 <p>Then choose Send me a test on the rule. Answerfinch shows the email built from the latest matching response, and you can pick another response from the list. If it asks you to Select a response, pick one first. The test goes only to you, even though the real rule emails the respondent. Choose Send test to myself, or Cancel.</p>
-<p><img class="sidebar-example" width="270" alt="The test preview with another response selected" src="assets/screenshots/test-response-selected@2x.png"></p>
-<p><em>The test preview with a different response picked.</em></p>
+<figure class="side"><img width="270" alt="The test preview with another response selected" src="assets/screenshots/test-response-selected@2x.png"><figcaption>The test preview with a different response picked.</figcaption></figure>
 <p>In the send log, Sent means Google accepted the email for sending. It doesn't tell you whether it reached the inbox. For a full check, submit a new response with your own email and see that the confirmation arrives the way you expect.</p>
 
 <h2>Free and Pro</h2>
@@ -124,7 +121,12 @@
     </ul>
   </section>
 
-  </main>
+<aside class="next" aria-labelledby="next">
+<h2 id="next">Try it on your own form</h2>
+<div><p><a class="btn" href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=personalized-confirmation-email">Install free</a></p>
+<p class="free">Free runs one rule at a time across your Google account, with up to 5 To addresses.</p></div>
+</aside>
+</main>
 <footer>
   <h2 class="visually-hidden">Site links</h2>
   <div class="cols">

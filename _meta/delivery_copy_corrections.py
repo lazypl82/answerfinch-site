@@ -696,6 +696,8 @@ DATED = [
     ('2026-12-24', 'help/conditional-email-notifications.html', '<span class="v">Inquiry type, Is equal to, Sales</span>', '<span class="v">When answers match, then Inquiry type, Is equal to, Sales</span>'),
     ('2026-12-24', 'help/conditional-email-notifications.html', '<h2>1. Create the rule</h2>', '<p class="go"><a class="btn" href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=conditional-email-notifications">Install free</a></p>\n\n<h2>1. Create the rule</h2>'),
     ('2026-12-24', 'help/conditional-email-notifications.html', '  </main>', '<aside class="next" aria-labelledby="next">\n<h2 id="next">Try it on your own form</h2>\n<div><p><a class="btn" href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=conditional-email-notifications">Install free</a></p>\n<p class="free">Free runs one rule at a time across your Google account, with up to 5 To addresses.</p></div>\n</aside>\n</main>'),
+    # 26 December: the cancel path uses the add-on's own label (v10.22 es.json).
+    ('2026-12-26', 'es/index.html', 'Plan → Abrir el portal de clientes', 'Plan → Abrir el portal del cliente'),
 ]
 
 
@@ -753,6 +755,8 @@ UNDATED = [
     ('pt/index.html', '<em>Ler o guia (em inglês)</em>', '<em>Ler o guia</em>'),  # card now opens the guide in this language (lazylabs-ops#112)
     ('ja/index.html', '<em>英語のガイドを読む</em>', '<em>ガイドを読む</em>'),  # card now opens the guide in this language (lazylabs-ops#112)
     ('ko/index.html', '<em>영어 가이드 읽기</em>', '<em>가이드 읽기</em>'),  # card now opens the guide in this language (lazylabs-ops#112)
+    # 26 December: the menu name now matches the add-on's own label (v10.22 ko.json). Same steps, same policy.
+    ('ko/privacy.html', '요금제 → 세부정보 및 데이터에서', '요금제 → 세부 정보와 데이터에서'),
 ]
 
 

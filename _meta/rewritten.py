@@ -11,12 +11,12 @@ import re
 from pathlib import Path
 
 REWRITTEN = {
-    'help/conditional-email-notifications.html': ('2026-12-24', '8724ff0f26f1a9dd8d04083c108ec446709a256e08382ad198783164ef6821ea'),
+    'help/conditional-email-notifications.html': ('2026-12-24', '78c64f12ec5d5878082fdaa8cb85a349a7ee085c5bb5378edfffc459a39f2a15'),
     'help/email-notifications-with-responses.html': ('2026-12-24', '48f3d3bda3d1c50ad1ab99f76e3daa01fc7861cb8a8ffa1d86ed1d9490264ff1'),
     'help/email-notifications-multiple-people.html': ('2026-12-24', '4a167fdb6a9dfc583a76dba739c9f58e6e0d78866f914b7aae82a7cd12b1ddda'),
     'help/email-recipients-by-checkbox-answer.html': ('2026-12-24', '112e51a2ba5907f8636bd24b269775bf0577687a56d591d87c01dade683f5022'),
     'help/different-confirmation-emails-by-answer.html': ('2026-12-24', '1db5ce032264761c02497d15dbb50d96cb84d03a7a53b3586ce48f73b610f732'),
-    'help/personalized-confirmation-email.html': ('2026-12-24', 'aceaaa16189ebf2e39b990ffc1ddfd1e6d528855b96b595f4dc8e3b4c7f175bd'),
+    'help/personalized-confirmation-email.html': ('2026-12-24', '6563c189703dd6064cb58ee26d1832e40ac4365866bdfd5296113c3300bb6f60'),
     'help/email-alert-for-urgent-responses.html': ('2026-12-24', '282e8ced61fc1c397ff89ca2c85656c94a47dbc18ade1cc96eb67cabcea6a499'),
     'help/email-when-optional-question-answered.html': ('2026-12-24', '47e91401b9cd354142007dffb994b58a374248d45954fbed463b23ae899e3734'),
     'help/follow-up-email-when-requested.html': ('2026-12-24', '1643f29b47c5980f0cf00ba3768ad257a285194b5e11940b7fb46154e322a790'),

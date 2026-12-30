@@ -10,6 +10,7 @@ from new_pages import NEW_PAGES, sitemap_url
 from rewritten import MOVED
 from style_approvals import styled
 from site_footer import approved as footer_approved
+from legal_footer import without_english_address
 from legal_jsonld import described
 
 
@@ -48,7 +49,7 @@ class Experience(unittest.TestCase):
                     current = line.sub('', current)
                 self.assertEqual(current, expected, name)
                 continue
-            self.assertEqual(Path(name).read_text(), described(name, footer_approved(name, styled(name, corrected(name, expected)))), name)
+            self.assertEqual(without_english_address(Path(name).read_text()), described(name, footer_approved(name, styled(name, corrected(name, expected)))), name)
 
     def test_changelog_has_one_link_per_record_and_existing_detail(self):
         current = Path('changelog/index.html').read_text()

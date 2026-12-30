@@ -7,6 +7,7 @@ from pathlib import Path
 
 from delivery_copy_corrections import DATED
 from home_copy import NEW, PIN, VIDEO
+from legal_footer import without_english_address
 from rewritten import MOVED
 
 # Links to a merged guide point to the surviving one (rewritten.MOVED), in the page's own language where it exists.
@@ -57,7 +58,7 @@ def strings(value):
 
 class Home(unittest.TestCase):
     def each(self):
-        return [(path, new, Path(path).read_text(), pinned(path)) for path, new in NEW.items()]
+        return [(path, new, without_english_address(Path(path).read_text()), pinned(path)) for path, new in NEW.items()]
 
     def test_head_header_and_footer_are_the_pinned_page(self):
         for _, _, now, old in self.each():

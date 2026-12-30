@@ -72,6 +72,7 @@
 <li>Set <b>Collect email addresses</b> to <b>Verified</b> or <b>Responder input</b>.</li>
 <li>Do it before you share the form. Responses you already have stay without an address.</li>
 </ol>
+<figure><img alt="Google Forms response settings with the Collect email addresses menu open: Do not collect, Verified and Responder input" src="../assets/screenshots/forms-collect-email-addresses-1440.webp" width="1440" height="810" loading="lazy"><figcaption>The note about signing in is there because this form is open only to certain people. Yours may not show it.</figcaption></figure>
 <p>You'll find each address under <b>Responses</b>, then <b>Individual</b>, and in the linked spreadsheet if you have one. In Apps Script, a submit trigger set up on the form can read it with <code>e.response.getRespondentEmail()</code>. If your script emails you instead, see <a href="script-emails-you-not-respondent.html">why it can read the wrong address</a>.</p>
 
 <h2>Does a form show your email when you fill it in?</h2>

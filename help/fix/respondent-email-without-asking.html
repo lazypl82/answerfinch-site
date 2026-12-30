@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How to see who filled out a Google Form without an email question | Answerfinch</title>
+<title>See who filled out a Google Form: Verified vs Responder input | Answerfinch</title>
 <!-- meta:start -->
-<meta name="description" content="Google Forms can record the email address of the signed-in Google account when someone submits a response. Choose Verified to collect it without an email question.">
+<meta name="description" content="Google Forms shows who answered only if the form collects email addresses. What Do not collect, Responder input and Verified each record, and what people see when they fill in your form.">
 <link rel="canonical" href="https://answerfinch.com/help/fix/respondent-email-without-asking.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Answerfinch by Lazy Labs">
-<meta property="og:title" content="How to see who filled out a Google Form without an email question | Answerfinch">
-<meta property="og:description" content="Google Forms can record the email address of the signed-in Google account when someone submits a response. Choose Verified to collect it without an email question.">
+<meta property="og:title" content="See who filled out a Google Form: Verified vs Responder input | Answerfinch">
+<meta property="og:description" content="Google Forms shows who answered only if the form collects email addresses. What Do not collect, Responder input and Verified each record, and what people see when they fill in your form.">
 <meta property="og:url" content="https://answerfinch.com/help/fix/respondent-email-without-asking.html">
 <meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -23,7 +23,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#FFFFFF">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to see who filled out a Google Form without an email question", "inLanguage": "en", "url": "https://answerfinch.com/help/fix/respondent-email-without-asking.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-12-22T09:00:00+09:00", "dateModified": "2026-12-22T09:00:00+09:00"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "See who filled out a Google Form: Verified vs Responder input", "inLanguage": "en", "url": "https://answerfinch.com/help/fix/respondent-email-without-asking.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-12-22T09:00:00+09:00", "dateModified": "2026-12-30T09:00:00+09:00"}</script>
 <!-- meta:end -->
 <link rel="preload" href="../../assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
@@ -38,44 +38,71 @@
 </header>
 <main class="gd">
 <p class="kicker">Guide</p>
-<h1>How to see who filled out a Google Form without an email question</h1>
-<p class="dek">Google Forms can record the email address of the signed-in Google account when someone submits a response. Choose Verified to collect it without an email question.</p>
-<blockquote class="original-question"><p>Original question: <a href="https://stackoverflow.com/questions/26425627">Stack Overflow #26425627</a>. The accepted answer from 2014 says it only works for people in your own company or school domain. Verified also works for people outside that domain if they have a Google account and the form allows them to respond.</p></blockquote>
-<p class="soft date">Last updated: December 22, 2026</p>
+<h1>See who filled out a Google Form: Verified vs Responder input</h1>
+<p class="dek">A Google Form doesn't tell you who answered unless you set it to collect email addresses or ask for a name. Verified records the address of the Google account a person is signed in to. Responder input records an address they type.</p>
+<p class="soft date">Last updated: December 30, 2026</p>
 
+<h2>What each setting records</h2>
+<table>
+<thead><tr><th>Setting</th><th>Address you get</th><th>Google sign-in</th></tr></thead>
+<tbody>
+<tr><th>Do not collect</th><td>None</td><td>Not needed</td></tr>
+<tr><th>Responder input</th><td>Whatever the person types</td><td>Not needed</td></tr>
+<tr><th>Verified</th><td>The one on their Google account</td><td>Required</td></tr>
+</tbody>
+</table>
+<p>With <b>Do not collect</b>, you only learn who answered if they say so in an answer. That's true even if you emailed the form to a list of people you know. Some other settings, such as <b>Limit to 1 response</b>, also make people sign in, but they don't give you an address.</p>
 
-<h2>1. Turn on Verified</h2>
-<p>In the form, open <b>Settings</b>, then <b>Responses</b>, and set <b>Collect email addresses</b> to <b>Verified</b>. Do it before you share the form.</p>
-<p>Each response then carries the address of the Google account that sent it. You'll find it under <b>Responses</b>, then <b>Individual</b>, and in the linked spreadsheet if you have one.</p>
+<h2>What "Responder input" means</h2>
+<p>It adds an email box to the form, and people have to fill it in before they submit. They don't need a Google account if the form is open to anyone.</p>
+<p>Google doesn't check who owns the address. A typo gets through if it still looks like an address, and so does an address that belongs to someone else. Keep that in mind if you plan to email people a confirmation.</p>
 
-<h2>2. Respondents have to sign in</h2>
-<p>Verified isn't silent. People sign in to Google and confirm that their address will be recorded with their response, and that notice is on every page of the form. Some may close the form instead.</p>
+<h2>Which one to choose</h2>
+<ul>
+<li><b>Verified</b> suits a class or a team where everyone has a Google account and you need to know who answered. People have to confirm that their address will be recorded, and that notice is on every page of the form. Some may close it.</li>
+<li><b>Responder input</b> suits a public form. Say in the description why you need the address.</li>
+<li><b>Do not collect</b> suits a survey where names don't matter.</li>
+</ul>
+<p>Older advice, like <a href="https://stackoverflow.com/questions/26425627">this answer from 2014</a>, says Google can record addresses only inside your own school or company. <b>Verified</b> also works for people outside it if they have a Google account and the form lets them respond.</p>
 
-<h2>3. "Responder input" only looks similar</h2>
-<p><b>Responder input</b> adds a box where people type an address. This setting doesn't require Google sign-in on its own. Forms doesn't verify who owns the address, so someone can enter an address that isn't theirs. If you email each person a confirmation, a typo could send it to someone else.</p>
+<h2>Turn it on</h2>
+<ol>
+<li>In your form, open <b>Settings</b>, then <b>Responses</b>.</li>
+<li>Set <b>Collect email addresses</b> to <b>Verified</b> or <b>Responder input</b>.</li>
+<li>Do it before you share the form. Responses you already have stay without an address.</li>
+</ol>
+<p>You'll find each address under <b>Responses</b>, then <b>Individual</b>, and in the linked spreadsheet if you have one. In Apps Script, a submit trigger set up on the form can read it with <code>e.response.getRespondentEmail()</code>. If your script emails you instead, see <a href="script-emails-you-not-respondent.html">why it can read the wrong address</a>.</p>
 
-<h2>4. If the form doesn't collect addresses</h2>
-<p>With <b>Do not collect</b>, Forms doesn't tell you who answered. Not even if you emailed the form to a list of people you know.</p>
-<p>If they can't sign in, choose <b>Responder input</b> or ask for an email address in a question. Either way, you're relying on what they type. Say why you need the address in the form description.</p>
+<h2>Does a form show your email when you fill it in?</h2>
+<p>If you're signed in to Google, your address appears near the top of the form. That alone doesn't mean the owner gets it.</p>
+<ul>
+<li><b>Not shared</b> under your address means Google isn't sending that address with your answers.</li>
+<li>If the form collects verified addresses, it asks you to confirm that yours will be recorded.</li>
+<li>Any name or address you type into the form does reach the owner.</li>
+<li>If the form asks for a file, Google records the name, email and photo on your account when you upload it and submit. The form says so at the top.</li>
+</ul>
 
-<h2>5. In Apps Script</h2>
-<p>In a form submit trigger, <code>e.response.getRespondentEmail()</code> returns the collected address. If your emails end up in your own inbox instead, see <a href="script-emails-you-not-respondent.html">why a script can read the wrong address</a>.</p>
+<h2>Email the people who answered</h2>
+<p>Once a form collects addresses, Google can send each person a copy of their answers. To send your own message, such as what to bring or when you'll reply, you can use <a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=fix-respondent-email-without-asking">Answerfinch</a>, our Google Forms™ add-on. The <a href="../personalized-confirmation-email.html">confirmation email guide</a> has the steps.</p>
 
-<h2>Sources</h2>
-<p>Google Docs Editors Help: <a href="https://support.google.com/docs/answer/139706">View and manage form responses</a>. Google Apps Script reference: <a href="https://developers.google.com/apps-script/reference/forms/form-response#getRespondentEmail()">getRespondentEmail()</a>.</p>
-
-<blockquote><p><a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=fix-respondent-email-without-asking">Answerfinch</a>, our Google Forms™ add-on on the Google Workspace Marketplace, can email each respondent at the address the form collected. The free plan runs one email rule at a time per Google account.</p></blockquote>
+<p class="soft">Sources: Google Docs Editors Help, <a href="https://support.google.com/docs/answer/139706?hl=en">View and manage form responses</a> and <a href="https://support.google.com/docs/answer/2839588?hl=en">Publish and share your form with responders</a>. Google Apps Script reference, <a href="https://developers.google.com/apps-script/reference/forms/form-response#getRespondentEmail()">getRespondentEmail()</a>. We checked the labels people see on public forms on December 30, 2026.</p>
 
   <section class="section" id="related">
     <h2>Related guides</h2>
     <ul>
       <li><a href="../personalized-confirmation-email.html">Send a personalized confirmation email from Google Forms</a></li>
+      <li><a href="../does-google-forms-send-a-confirmation-email.html">Does Google Forms send a confirmation email?</a></li>
       <li><a href="script-emails-you-not-respondent.html">Your Google Forms script emails you instead of the person who filled in the form</a></li>
       <li><a href="../">All guides</a></li>
     </ul>
   </section>
 
-  </main>
+  <aside class="next" aria-labelledby="next">
+    <h2 id="next">Try it on your own form</h2>
+    <div><p><a class="btn" href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=fix-respondent-email-without-asking">Install free</a></p>
+    <p class="free">Free runs one rule at a time across your Google account, with up to 5 To addresses.</p></div>
+  </aside>
+</main>
 <footer>
   <h2 class="visually-hidden">Site links</h2>
   <div class="cols">

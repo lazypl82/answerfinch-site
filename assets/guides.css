@@ -159,3 +159,6 @@ main.gd{max-width:calc(1296px + 2*var(--m));background:none;padding:clamp(40px,8
   .gl .group h2{position:sticky;top:var(--s4);margin:0;padding-top:var(--s1);max-width:12em}
   .gl li:first-child{padding-top:14px}
 }
+/* Table cells: keep words whole on phones (lazylabs-ops#150) */
+.gd :is(th,td){overflow-wrap:break-word}
+.gd table:not([class]){font-size:var(--t-small);line-height:var(--lh-small)}

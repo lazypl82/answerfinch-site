@@ -349,10 +349,10 @@
       "path": "/help/fix/respondent-email-without-asking.html",
       "type": "article",
       "priority": "0.7",
-      "title": "How to see who filled out a Google Form without an email question | Answerfinch",
-      "description": "Google Forms can record the email address of the signed-in Google account when someone submits a response. Choose Verified to collect it without an email question.",
+      "title": "See who filled out a Google Form: Verified vs Responder input | Answerfinch",
+      "description": "Google Forms shows who answered only if the form collects email addresses. What Do not collect, Responder input and Verified each record, and what people see when they fill in your form.",
       "published": "2026-12-22",
-      "lastmod": "2026-12-22",
+      "lastmod": "2026-12-30",
       "jsonld": "article"
     },
     {

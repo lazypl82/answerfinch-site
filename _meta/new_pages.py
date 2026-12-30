@@ -21,7 +21,7 @@ NEW_PAGES = {
     'help/pt/personalized-confirmation-email.html': '2026-12-24',  # #54 nav
     'help/ja/personalized-confirmation-email.html': '2026-12-24',  # #54 nav
     'help/ko/personalized-confirmation-email.html': '2026-12-24',  # #54 nav
-    'help/fix/namedvalues-undefined.html': '2026-12-15',  # #54 nav
+    'help/fix/namedvalues-undefined.html': '2026-12-30',  # rewritten around the error text (lazylabs-ops#150)
     'help/fix/works-on-run-not-on-submit.html': '2026-12-15',  # #54 nav
     'help/fix/unverified-app-warning-trigger.html': '2026-12-15',  # #54 nav
     'help/fix/daily-email-limit-reached.html': '2026-12-21',  # measured count (lazylabs-ops#80)

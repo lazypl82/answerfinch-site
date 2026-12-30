@@ -267,9 +267,10 @@
       "path": "/help/fix/namedvalues-undefined.html",
       "type": "article",
       "priority": "0.7",
-      "title": "Why e or e.namedValues is missing in a Google Forms email script | Answerfinch",
-      "description": "You wrote a script to email each Google Forms response, and it stops when it reads `e.namedValues`. Two different things can cause this, and the error message tells you which one to check first.",
-      "lastmod": "2026-12-15",
+      "title": "Cannot read properties of undefined (reading 'namedValues') in Google Forms | Answerfinch",
+      "description": "If you press Run in the Apps Script editor, there is no form response, so e is undefined. What each version of this error means, with code for form and sheet triggers.",
+      "published": "2026-12-07",
+      "lastmod": "2026-12-30",
       "jsonld": "article"
     },
     {

@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>See who filled out a Google Form: Verified vs Responder input | Answerfinch</title>
 <!-- meta:start -->
-<meta name="description" content="Google Forms shows who answered only if the form collects email addresses. What Do not collect, Responder input and Verified each record, and what people see when they fill in your form.">
+<meta name="description" content="How to see who answered your Google Form, what Verified and Responder input each record, and how to check if a form takes your email address when you fill one in.">
 <link rel="canonical" href="https://answerfinch.com/help/fix/respondent-email-without-asking.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Answerfinch by Lazy Labs">
 <meta property="og:title" content="See who filled out a Google Form: Verified vs Responder input | Answerfinch">
-<meta property="og:description" content="Google Forms shows who answered only if the form collects email addresses. What Do not collect, Responder input and Verified each record, and what people see when they fill in your form.">
+<meta property="og:description" content="How to see who answered your Google Form, what Verified and Responder input each record, and how to check if a form takes your email address when you fill one in.">
 <meta property="og:url" content="https://answerfinch.com/help/fix/respondent-email-without-asking.html">
 <meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -39,22 +39,23 @@
 <main class="gd">
 <p class="kicker">Guide</p>
 <h1>See who filled out a Google Form: Verified vs Responder input</h1>
-<p class="dek">A Google Form doesn't tell you who answered unless you set it to collect email addresses or ask for a name. Verified records the address of the Google account a person is signed in to. Responder input records an address they type.</p>
+<p class="dek">To see an email address with each response, turn on email collection before you share the form. Verified records the address of the Google account a person is signed in to. Responder input records an address they type.</p>
 <p class="soft date">Last updated: December 30, 2026</p>
 
 <h2>What each setting records</h2>
 <table>
-<thead><tr><th>Setting</th><th>Address you get</th><th>Google sign-in</th></tr></thead>
+<thead><tr><th>Setting</th><th>Address you get</th><th>Needs sign-in?</th></tr></thead>
 <tbody>
-<tr><th>Do not collect</th><td>None</td><td>Not needed</td></tr>
-<tr><th>Responder input</th><td>Whatever the person types</td><td>Not needed</td></tr>
-<tr><th>Verified</th><td>The one on their Google account</td><td>Required</td></tr>
+<tr><th>Do not collect</th><td>None</td><td>Not by itself</td></tr>
+<tr><th>Responder input</th><td>Whatever the person types</td><td>Not by itself</td></tr>
+<tr><th>Verified</th><td>The one on their Google account</td><td>Yes</td></tr>
 </tbody>
 </table>
-<p>With <b>Do not collect</b>, you only learn who answered if they say so in an answer. That's true even if you emailed the form to a list of people you know. Some other settings, such as <b>Limit to 1 response</b>, also make people sign in, but they don't give you an address.</p>
+<p><b>Do not collect</b> turns off automatic email collection, even if you emailed the form to a list of people you know. People can still say who they are in an answer or through a file they upload.</p>
+<p>Signing in isn't the same as sharing an address. <b>Limit to 1 response</b> makes people sign in, but on its own it doesn't record who they are.</p>
 
 <h2>What "Responder input" means</h2>
-<p>It adds an email box to the form, and people have to fill it in before they submit. They don't need a Google account if the form is open to anyone.</p>
+<p>It adds an email box to the form, and people have to fill it in before they submit. The setting itself doesn't call for a Google account, though other settings or questions in the form can.</p>
 <p>Google doesn't check who owns the address. A typo gets through if it still looks like an address, and so does an address that belongs to someone else. Keep that in mind if you plan to email people a confirmation.</p>
 
 <h2>Which one to choose</h2>
@@ -76,16 +77,16 @@
 <h2>Does a form show your email when you fill it in?</h2>
 <p>If you're signed in to Google, your address appears near the top of the form. That alone doesn't mean the owner gets it.</p>
 <ul>
-<li><b>Not shared</b> under your address means Google isn't sending that address with your answers.</li>
+<li>If it says <b>Not shared</b> under your address, check two more things before you submit: does the form ask you to type an email address, and does it ask for a file? Either one can still tell the owner who you are.</li>
 <li>If the form collects verified addresses, it asks you to confirm that yours will be recorded.</li>
 <li>Any name or address you type into the form does reach the owner.</li>
-<li>If the form asks for a file, Google records the name, email and photo on your account when you upload it and submit. The form says so at the top.</li>
+<li>To upload a file, you have to sign in to Google. Read the notice at the top of the form to see which account details it records. On a form we opened, they were the name, email and photo.</li>
 </ul>
 
 <h2>Email the people who answered</h2>
 <p>Once a form collects addresses, Google can send each person a copy of their answers. To send your own message, such as what to bring or when you'll reply, you can use <a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=fix-respondent-email-without-asking">Answerfinch</a>, our Google Forms™ add-on. The <a href="../personalized-confirmation-email.html">confirmation email guide</a> has the steps.</p>
 
-<p class="soft">Sources: Google Docs Editors Help, <a href="https://support.google.com/docs/answer/139706?hl=en">View and manage form responses</a> and <a href="https://support.google.com/docs/answer/2839588?hl=en">Publish and share your form with responders</a>. Google Apps Script reference, <a href="https://developers.google.com/apps-script/reference/forms/form-response#getRespondentEmail()">getRespondentEmail()</a>. We checked the labels people see on public forms on December 30, 2026.</p>
+<p class="soft">Sources: Google Docs Editors Help, <a href="https://support.google.com/docs/answer/139706?hl=en">View and manage form responses</a>, <a href="https://support.google.com/docs/answer/2839588?hl=en">Publish and share your form with responders</a>, and <a href="https://support.google.com/docs/answer/7322334?hl=en">Choose a type of question for your form</a>. Google Apps Script reference, <a href="https://developers.google.com/apps-script/reference/forms/form-response#getRespondentEmail()">getRespondentEmail()</a>. We looked at two public forms on December 30, 2026 to see the labels people get.</p>
 
   <section class="section" id="related">
     <h2>Related guides</h2>

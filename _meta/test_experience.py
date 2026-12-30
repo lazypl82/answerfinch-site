@@ -7,6 +7,7 @@ from pathlib import Path
 from test_visual_rhythm import HOMES
 from delivery_copy_corrections import corrected, corrected_pages
 from new_pages import NEW_PAGES, sitemap_url
+from rewritten import MOVED
 from style_approvals import styled
 from site_footer import approved as footer_approved
 from legal_footer import without_english_address
@@ -35,6 +36,9 @@ class Experience(unittest.TestCase):
                         continue
                     url = 'https://answerfinch.com/' + page.removesuffix('index.html')
                     expected = re.sub(r'(<loc>' + re.escape(url) + r'</loc><lastmod>)[^<]+', r'\g<1>' + day, expected)
+                for old in MOVED:  # Merged guides leave the sitemap.
+                    expected, gone = re.subn(r'[ \t]*<url><loc>https://answerfinch\.com' + re.escape(old) + r'</loc>.*?</url>\n', '', expected)
+                    self.assertEqual(gone, 1, old)
                 current = Path(name).read_text()
                 # Pages added after the baseline (_meta/new_pages.py) appear once with their lastmod; drop them,
                 # then everything else must still equal the pinned sitemap.
@@ -73,11 +77,15 @@ class Experience(unittest.TestCase):
             detail = lambda text: re.search(rf'<section[^>]+id="{target}".*?(<ul>.*?</ul>)', text, re.S)[1]
             self.assertEqual(detail(current), detail(old))
 
-    def test_guides_use_native_summary_and_open_first_group(self):
-        current = Path('help/index.html').read_text()
-        self.assertEqual(re.findall(r'<details class="section experience-fold"( open)?>\s*<summary><h2>([^<]+)</h2></summary>', current),
-                         [(' open', 'Get started'), ('', 'Use cases'), ('', 'Compare'), ('', 'Fix your own script')])
-        self.assertEqual(current.count('</details>'), 4)
+    def test_guide_list_shows_every_guide_once_and_folds_nothing(self):
+        main = re.search(r'<main class="gd gl">.*?</main>', Path('help/index.html').read_text(), re.S)[0]
+        self.assertNotIn('<details', main)
+        self.assertEqual(re.findall(r'<h2 id="g\d">([^<]+)</h2>', main),
+                         ['Get started', 'Email yourself or your team', 'Email people who fill in your form', 'Compare', 'Fix your own script'])
+        listed = re.findall(r'<li><a href="([^"]+)">', main)
+        guides = [p.relative_to('help').as_posix() for folder in ('help', 'help/fix') for p in Path(folder).glob('*.html')]
+        guides = [g for g in guides if g != 'index.html' and '/help/' + g not in MOVED]
+        self.assertEqual(sorted(listed), sorted(guides))
 
 
 if __name__ == '__main__':

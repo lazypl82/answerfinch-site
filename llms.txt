@@ -4,7 +4,7 @@
 
 Answerfinch is made by Lazy Labs. It is not related to other products named Finch. It runs in Google Forms and is installed from the Google Workspace Marketplace.
 
-## Key facts (as of 15 December 2026)
+## Key facts (as of 24 December 2026)
 
 - When it sends: Choose Every response to set up automatic emails for new form submissions. Turning on Every response doesn't send emails for past submissions; editing and resubmitting an older response may send an email. For specific answers, choose When answers match: a rule can have up to three conditions, with Match all conditions or Match any condition. This works on Free and Pro.
 - Free: one running rule at a time across your Google account. On Free, each rule sends to up to 5 To addresses, including the respondent's address if used. Every condition type is included.
@@ -26,8 +26,6 @@ Answerfinch is made by Lazy Labs. It is not related to other products named Finc
 - [Notifications not working](https://answerfinch.com/help/email-notifications-not-working.html): checks for Google Forms notifications and Answerfinch emails that don't arrive
 - [FAQ](https://answerfinch.com/help/faq.html): free plan, limits, privacy, why an email may not arrive
 - [Personalized confirmation emails](https://answerfinch.com/help/personalized-confirmation-email.html)
-- [Three answer-based recipes](https://answerfinch.com/help/conditional-email-recipes.html)
-- [Conference sign-up confirmations](https://answerfinch.com/help/conference-signup-confirmation.html)
 - [How to choose an email add-on for Google Forms](https://answerfinch.com/help/choose-google-forms-email-add-on.html)
 - [Email different people based on checkbox answers](https://answerfinch.com/help/email-recipients-by-checkbox-answer.html): On Pro, combine matching To addresses in one rule, within the 10-recipient limit across To, CC and BCC.
 - [Send a different confirmation by answer](https://answerfinch.com/help/different-confirmation-emails-by-answer.html): Send different instructions to respondents based on one choice.
@@ -61,6 +59,7 @@ Answerfinch is made by Lazy Labs. It is not related to other products named Finc
 - [Your script works on Run but not on submit](https://answerfinch.com/help/fix/works-on-run-not-on-submit.html): What to check, in order, when real submissions send nothing.
 - [e or e.namedValues is missing](https://answerfinch.com/help/fix/namedvalues-undefined.html): Two different causes, and how the error message tells you which to check first.
 - [“Service invoked too many times for one day: email”](https://answerfinch.com/help/fix/daily-email-limit-reached.html): What counts toward Google's daily email limit and how to send less.
+- [Google Forms add-on permissions](https://answerfinch.com/help/google-forms-add-on-permissions.html): what each line on Google's permission screen lets Answerfinch do, why it's needed, and what to do if a box was left empty.
 - [“Google hasn't verified this app”](https://answerfinch.com/help/fix/unverified-app-warning-trigger.html): Why the warning can appear when you save a trigger and what to check before you continue.
 - [See who filled out a Google Form](https://answerfinch.com/help/fix/respondent-email-without-asking.html): The setting that records each person's email address, what they see, and what to do if they can't sign in.
 - [Add an “edit your response” link to the email](https://answerfinch.com/help/fix/edit-response-link-in-email.html): Where the link comes from and what has to be on for it to work.

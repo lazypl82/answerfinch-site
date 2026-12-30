@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Why e or e.namedValues is missing in a Google Forms email script | Answerfinch</title>
+<title>Cannot read properties of undefined (reading &#x27;namedValues&#x27;) in Google Forms | Answerfinch</title>
 <!-- meta:start -->
-<meta name="description" content="You wrote a script to email each Google Forms response, and it stops when it reads `e.namedValues`. Two different things can cause this, and the error message tells you which one to check first.">
+<meta name="description" content="If you press Run in the Apps Script editor, there is no form response, so e is undefined. What each version of this error means, with code for form and sheet triggers.">
 <link rel="canonical" href="https://answerfinch.com/help/fix/namedvalues-undefined.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Answerfinch by Lazy Labs">
-<meta property="og:title" content="Why e or e.namedValues is missing in a Google Forms email script | Answerfinch">
-<meta property="og:description" content="You wrote a script to email each Google Forms response, and it stops when it reads `e.namedValues`. Two different things can cause this, and the error message tells you which one to check first.">
+<meta property="og:title" content="Cannot read properties of undefined (reading &#x27;namedValues&#x27;) in Google Forms | Answerfinch">
+<meta property="og:description" content="If you press Run in the Apps Script editor, there is no form response, so e is undefined. What each version of this error means, with code for form and sheet triggers.">
 <meta property="og:url" content="https://answerfinch.com/help/fix/namedvalues-undefined.html">
 <meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -23,7 +23,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#FFFFFF">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Why e or e.namedValues is missing in a Google Forms email script", "inLanguage": "en", "url": "https://answerfinch.com/help/fix/namedvalues-undefined.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-12-07T09:00:00+09:00", "dateModified": "2026-12-15T09:00:00+09:00"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "“Cannot read properties of undefined (reading 'namedValues')” in a Google Forms script", "inLanguage": "en", "url": "https://answerfinch.com/help/fix/namedvalues-undefined.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-12-07T09:00:00+09:00", "dateModified": "2026-12-30T09:00:00+09:00"}</script>
 <!-- meta:end -->
 <link rel="preload" href="../../assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
@@ -38,23 +38,39 @@
 </header>
 <main class="gd">
 <p class="kicker">Guide</p>
-<h1>Why <code>e</code> or <code>e.namedValues</code> is missing in a Google Forms email script</h1>
-<p class="dek">You wrote a script to email each Google Forms response, and it stops when it reads <code>e.namedValues</code>. Two different things can cause this, and the error message tells you which one to check first.</p>
+<h1>“Cannot read properties of undefined (reading 'namedValues')” in a Google Forms script</h1>
+<p class="dek">Your function ran, but nothing was passed to it, so <code>e</code> is undefined. Pressing <b>Run</b> in the Apps Script editor does that. If your error ends in a different word, the cause is different too.</p>
 <blockquote class="original-question"><p>Original question: <a href="https://stackoverflow.com/questions/28997714">Stack Overflow #28997714</a>.</p></blockquote>
-<p class="soft date">Last updated: December 7, 2026</p>
+<p class="soft date">Last updated: December 30, 2026</p>
 
-<h2>First check: is <code>e</code> there at all?</h2>
-<p>If the error says it can't read <code>namedValues</code> of <code>undefined</code>, the function got no event object. That happens when you press <b>Run</b> in the Apps Script editor: nothing was submitted, so there's no event to pass in.</p>
-<p><b>What to do:</b> don't judge a form-submit function by pressing Run. Submit a test response through the form itself, then open <b>Executions</b> in the editor and look at that run.</p>
-<h2>Second check: is the trigger on the form or on the sheet?</h2>
-<p>A form-submit trigger can sit on the <b>form</b> or on the <b>spreadsheet linked to it</b>, and they pass different event objects.</p>
+<h2>What the end of your error tells you</h2>
+<p>The table assumes your code has a line like <code>e.namedValues['Email'][0]</code>.</p>
+<table>
+<thead><tr><th scope="col">Your error ends with</th><th scope="col">Why it stopped</th></tr></thead>
+<tbody>
+<tr><td><code>(reading 'namedValues')</code></td><td>There is no <code>e</code>. Pressing Run does this.</td></tr>
+<tr><td><code>(reading 'Email')</code>, or another question title</td><td><code>e</code> has no <code>namedValues</code>. A trigger on the form doesn't pass it. A form-submit trigger on the linked sheet does.</td></tr>
+<tr><td><code>(reading '0')</code></td><td>Nothing was found under the question title in your code.</td></tr>
+</tbody>
+</table>
+<h2>You pressed Run</h2>
+<p>Nothing was submitted, so the function had no response to read. Submit a test response through the form itself, then open <b>Executions</b> in the editor and look at that run.</p>
+<p>You get the same error when another function calls this one without passing <code>e</code>.</p>
+<h2>The trigger is on the form</h2>
+<p>A form-submit trigger can sit on the <b>form</b> or on the <b>spreadsheet linked to it</b>, and they pass different things to your function.</p>
 <ul>
 <li>Spreadsheet trigger: <code>e.values</code>, <code>e.namedValues</code>, <code>e.range</code></li>
-<li>Form trigger: <code>e.response</code> (the submitted response) and <code>e.source</code> (the form). <code>e</code> exists, but there is no <code>e.namedValues</code>.</li>
+<li>Form trigger: <code>e.response</code> (the submitted response) and <code>e.source</code> (the form). There is no <code>e.namedValues</code>.</li>
 </ul>
-<p><b>How to tell which one you have:</b> open <b>Triggers</b> (the clock icon) and look at <b>Event source</b>.</p>
-<p><b>What to do:</b> set up one installable <b>On form submit</b> trigger, on either the form or the linked sheet, and use the matching code below. Don't turn both on at once.</p>
-<p>Replace you@example.com with your own address before saving.</p>
+<p>To see which one you have, open <b>Triggers</b> (the clock icon) and look at <b>Event source</b>. Then use the matching code below.</p>
+<p>Code that uses <code>Object.keys(e.namedValues)</code> stops here with a different message: <code>Cannot convert undefined or null to object</code>.</p>
+<h2>The question title doesn't match</h2>
+<p><code>e.namedValues['Email']</code> looks for the exact title “Email”. If your form says “Email address”, nothing is found. To see the titles your script receives, add this as the first line of the function, submit a test response, and open that run in <b>Executions</b>:</p>
+<pre class="script-example"><code>console.log(Object.keys(e.namedValues));</code></pre>
+<p>Copy the title from the log into your code. Capital letters and spaces count.</p>
+<h2>Code that works with each trigger</h2>
+<p>Both examples send every answer, so there's no question title to match. Replace you@example.com with your own address.</p>
+<p>Then open <b>Triggers</b> and choose <b>Add Trigger</b>. Select <code>onSubmitSendEmail</code>, set the event source to <b>From form</b> or <b>From spreadsheet</b> to match the code, and set the event type to <b>On form submit</b>. Choose <b>Save</b>. Use one trigger only, not both.</p>
 <p>If the trigger is on the form:</p>
 <pre class="script-example"><code>function onSubmitSendEmail(e) {
   const answers = e.response.getItemResponses()

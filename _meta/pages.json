@@ -294,6 +294,17 @@
       "published": "2026-12-30"
     },
     {
+      "file": "help/does-google-forms-send-a-confirmation-email.html",
+      "path": "/help/does-google-forms-send-a-confirmation-email.html",
+      "type": "article",
+      "priority": "0.8",
+      "title": "Does Google Forms send a confirmation email? | Answerfinch",
+      "description": "Only if the form's owner turned it on. What to do if you filled in a form and no email came, and how to send people a copy or your own message.",
+      "lastmod": "2026-12-30",
+      "jsonld": "article",
+      "published": "2026-12-30"
+    },
+    {
       "file": "help/fix/unverified-app-warning-trigger.html",
       "path": "/help/fix/unverified-app-warning-trigger.html",
       "type": "article",

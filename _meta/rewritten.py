@@ -16,7 +16,7 @@ REWRITTEN = {
     'help/email-notifications-multiple-people.html': ('2026-12-24', '4a167fdb6a9dfc583a76dba739c9f58e6e0d78866f914b7aae82a7cd12b1ddda'),
     'help/email-recipients-by-checkbox-answer.html': ('2026-12-24', '112e51a2ba5907f8636bd24b269775bf0577687a56d591d87c01dade683f5022'),
     'help/different-confirmation-emails-by-answer.html': ('2026-12-24', '1db5ce032264761c02497d15dbb50d96cb84d03a7a53b3586ce48f73b610f732'),
-    'help/personalized-confirmation-email.html': ('2026-12-24', '6563c189703dd6064cb58ee26d1832e40ac4365866bdfd5296113c3300bb6f60'),
+    'help/personalized-confirmation-email.html': ('2026-12-24', '1ef2535aca6191854331bac9301396a3b53c32f905fc33de1d6f1aaad90400db'),
     'help/email-alert-for-urgent-responses.html': ('2026-12-24', '282e8ced61fc1c397ff89ca2c85656c94a47dbc18ade1cc96eb67cabcea6a499'),
     'help/email-when-optional-question-answered.html': ('2026-12-24', '47e91401b9cd354142007dffb994b58a374248d45954fbed463b23ae899e3734'),
     'help/follow-up-email-when-requested.html': ('2026-12-24', '1643f29b47c5980f0cf00ba3768ad257a285194b5e11940b7fb46154e322a790'),

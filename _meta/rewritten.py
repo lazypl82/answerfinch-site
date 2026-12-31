@@ -11,7 +11,7 @@ import re
 from pathlib import Path
 
 REWRITTEN = {
-    'help/conditional-email-notifications.html': ('2026-12-24', '78c64f12ec5d5878082fdaa8cb85a349a7ee085c5bb5378edfffc459a39f2a15'),
+    'help/conditional-email-notifications.html': ('2026-12-24', 'f2c05a3cdc1f42915e18ea5ca8a95fc431340bf4068251898bf7e3c6aed28f10'),
     'help/email-notifications-with-responses.html': ('2026-12-24', '48f3d3bda3d1c50ad1ab99f76e3daa01fc7861cb8a8ffa1d86ed1d9490264ff1'),
     'help/email-notifications-multiple-people.html': ('2026-12-24', '4a167fdb6a9dfc583a76dba739c9f58e6e0d78866f914b7aae82a7cd12b1ddda'),
     'help/email-recipients-by-checkbox-answer.html': ('2026-12-24', '112e51a2ba5907f8636bd24b269775bf0577687a56d591d87c01dade683f5022'),
@@ -29,7 +29,7 @@ REWRITTEN = {
     'help/pt/email-notifications-with-responses.html': ('2026-12-24', 'f7f3661bc6d25775ef91f5bab4cec47803e52c47c5183a27e8f100daa381aa34'),
     'help/ja/email-notifications-with-responses.html': ('2026-12-24', '6afcbf5655da57158ba17c93a12aad1e127702148da143cd9e59307b4febe132'),
     'help/ko/email-notifications-with-responses.html': ('2026-12-24', 'a1f2696772a9498de0f11f82232c0452c7e79c5a92585e54e985055ad845c200'),
-    'help/index.html': (None, 'f06b578085a3f28ddb88667f96ce7567757e341fb430c99160af99d49ed4b6d7'),
+    'help/index.html': (None, '86c54b459f51c5a518ef7cd58079738f9adf8a90c0b2ba849253436147e2ac3e'),
 }
 MOVED = json.loads(Path('_meta/pages.json').read_text())['moved']
 

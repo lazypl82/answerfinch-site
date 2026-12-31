@@ -28,7 +28,8 @@ NEW_PAGES = {
     'help/fix/edit-response-link-in-email.html': '2026-12-15',
     'help/fix/script-emails-you-not-respondent.html': '2026-12-18',
     'help/fix/respondent-email-without-asking.html': '2026-12-30',  # rewritten (lazylabs-ops#150)
-    'help/google-forms-add-on-permissions.html': '2026-12-30',
+    'help/google-forms-add-on-permissions.html': '2026-12-31',
+    'help/for-administrators.html': '2026-12-31',
     'help/does-google-forms-send-a-confirmation-email.html': '2026-12-30',
 }
 

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Answerfinch for Google Workspace administrators | Answerfinch</title>
+<!-- meta:start -->
+<meta name="description" content="What Answerfinch can access in Google Forms, what leaves your Google account, and what to settle before you allow it for a work or school account.">
+<link rel="canonical" href="https://answerfinch.com/help/for-administrators.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Answerfinch by Lazy Labs">
+<meta property="og:title" content="Answerfinch for Google Workspace administrators | Answerfinch">
+<meta property="og:description" content="What Answerfinch can access in Google Forms, what leaves your Google account, and what to settle before you allow it for a work or school account.">
+<meta property="og:url" content="https://answerfinch.com/help/for-administrators.html">
+<meta property="og:image" content="https://answerfinch.com/assets/og-answerfinch-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="icon" type="image/svg+xml" href="/assets/answerfinch-mark.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#FFFFFF">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c19460813e6543029489f478b595bb10"}'></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Answerfinch for Google Workspace administrators", "inLanguage": "en", "url": "https://answerfinch.com/help/for-administrators.html", "publisher": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "about": {"@id": "https://answerfinch.com/#app"}, "author": {"@type": "Organization", "@id": "https://lazylabshq.com/#org", "name": "Lazy Labs", "url": "https://lazylabshq.com/"}, "image": "https://answerfinch.com/assets/og-answerfinch-1200x630.png", "datePublished": "2026-12-31T09:00:00+09:00", "dateModified": "2026-12-31T09:00:00+09:00"}</script>
+<!-- meta:end -->
+<link rel="preload" href="../assets/fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/Figtree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="/assets/figtree.css">
+<link rel="stylesheet" href="/assets/guides.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="../"><img src="../assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a>
+  <nav><a class="hide-sm" href="/#how">How it works</a><a href="./" aria-current="page">Guides</a><a href="../index.html#pricing">Pricing</a><a href="/install?utm_source=answerfinch.com&amp;utm_medium=help&amp;utm_campaign=administrators">Install</a></nav>
+</header>
+<main class="gd">
+<p class="kicker">Guide</p>
+<h1>Answerfinch for Google Workspace administrators</h1>
+<p class="dek">Someone in your organization wants to use Answerfinch, a Google Forms add-on that emails the people they choose when a form response comes in. Here's what it can access, what leaves Google, and what to settle before you say yes.</p>
+<p class="soft date">Last updated: December 31, 2026</p>
+<p>Did Google tell you an administrator blocked the app? Send this page to the person who manages your work or school accounts.</p>
+
+<h2>The short version</h2>
+<ul>
+<li><b>Form answers don't come to us.</b> They're processed in Google Apps Script under the account of the person who set up the alert. Lazy Labs, which makes Answerfinch, doesn't run a server that receives them.</li>
+<li><b>It works in the form it's used in.</b> It doesn't ask for access to Google Drive or permission to read Gmail.</li>
+<li><b>It can send answers outside your organization.</b> Emails go to whatever addresses the person setting up the alert enters or to an address given in a form answer.</li>
+<li><b>License checks go to Dodo Payments,</b> the company that sells Pro. They carry the license key and an activation ID or label, with no form answers, recipient addresses or email text.</li>
+</ul>
+
+<h2>What it asks for</h2>
+<p>These are the six permissions the add-on requests, by the names you'll see in an admin or OAuth review.</p>
+<ul>
+<li><code>forms.currentonly</code> reads the questions and responses in the form it's used with.</li>
+<li><code>script.send_mail</code> sends alerts, test emails and failure notices. It can't read the inbox.</li>
+<li><code>script.scriptapp</code> runs it when someone submits the form, under the account that set up the alert.</li>
+<li><code>script.external_request</code> activates, checks or disconnects a Pro license with Dodo Payments.</li>
+<li><code>script.container.ui</code> shows the Answerfinch sidebar in Google Forms.</li>
+<li><code>userinfo.email</code> gives it the user's own address for test emails and notices.</li>
+</ul>
+<p>The Marketplace also lists <code>userinfo.profile</code> for installing. Answerfinch doesn't read or store the profile.</p>
+
+<h2>What is stored</h2>
+<ul>
+<li>Rules, email templates and the send log are kept in Apps Script properties inside Google.</li>
+<li>The send log shows up to 200 entries per form. Each entry is available for up to 30 days, and expired ones are deleted the next time Answerfinch runs.</li>
+<li>Answerfinch writes operational logs that Lazy Labs may be able to see, such as the app version, error codes, counts and timings. It leaves form answers, recipient addresses and email text out of them.</li>
+</ul>
+<p>The <a href="../privacy.html">privacy policy</a> has the full list, including what Dodo Payments handles when someone buys Pro.</p>
+
+<h2>What to settle first</h2>
+<h3>Who may receive the emails</h3>
+<p>This is the main thing to decide. If your forms collect information about students, customers or staff, agree on which addresses may get those answers. Answerfinch doesn't limit recipients to your domain.</p>
+<h3>Whether you need a signed agreement</h3>
+<p>We don't have a standard data processing agreement available. If your organization requires a signed agreement, email <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> before installation to ask whether we can meet your requirements.</p>
+
+<h2>Letting people install it</h2>
+<p>In Google Workspace, you can let people install any Marketplace app, only the apps you approve, or none. Google explains the settings in <a href="https://knowledge.workspace.google.com/admin/apps/get-started-as-a-marketplace-app-admin">its guide for Marketplace app administrators</a>.</p>
+<p>You can start small. Allow it for a test group, have someone try it on a form with made-up answers, then decide about everyone else.</p>
+
+<h2>Using Pro on several accounts</h2>
+<p>Free runs one rule at a time on each Google account. Pro costs $4 a month or $29 a year for each account, taxes included.</p>
+<p>Pro is sold per Google account. We don't offer an organization plan. If you're considering Pro for several accounts, email <a href="mailto:support@answerfinch.com">support@answerfinch.com</a> with the number of accounts and a brief description of how you'd use Answerfinch. Please leave out form links, responses and personal details about students, customers or staff.</p>
+
+<h2>Stopping it later</h2>
+<p>Alerts depend on the account that set them up. Before that person leaves, plan who will set them up again.</p>
+<p>People who set up alerts can turn off a rule in the add-on, or remove its access from <a href="https://myaccount.google.com/connections">their Google Account's connections page</a>. Automatic emails then stop. Removing access doesn't delete stored rules or logs, so <a href="google-forms-add-on-permissions.html">delete the data first</a> if you want it gone.</p>
+
+  <section class="section" id="related">
+    <h2>Related guides</h2>
+    <ul>
+      <li><a href="google-forms-add-on-permissions.html">What each Google permission means</a></li>
+      <li><a href="email-notifications-multiple-people.html">Send responses to more than one person</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="./">All guides</a></li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <h2 class="visually-hidden">Site links</h2>
+  <div class="cols">
+    <div><a class="mark" href="/"><img src="/assets/answerfinch-mark.svg" alt="Answerfinch logo" aria-hidden="true">Answerfinch</a><p class="tagline">Email routing for Google Forms™, by Lazy Labs.</p></div>
+    <div><h3>Guides</h3><ul>
+      <li><a href="/help/email-notifications-with-responses.html">Responses in your email</a></li>
+      <li><a href="/help/conditional-email-notifications.html">Email based on answers</a></li>
+      <li><a href="/help/personalized-confirmation-email.html">Confirmation emails</a></li>
+      <li><a href="/help/">All guides</a></li></ul></div>
+    <div><h3>Company</h3><ul>
+      <li><a href="https://lazylabshq.com/">Lazy Labs</a></li>
+      <li><a href="/support.html">Support</a></li>
+      <li><a href="/changelog/">Changelog</a></li>
+      <li><a href="/privacy.html#data-permissions">Data &amp; permissions</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+      <li><a href="/terms.html">Terms</a></li>
+      <li><a href="mailto:support@answerfinch.com">support@answerfinch.com</a></li></ul></div>
+  </div>
+  <nav class="langs" aria-label="Language"><a href="/" hreflang="en" lang="en">English</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/pt/" hreflang="pt" lang="pt">Português</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/ko/" hreflang="ko" lang="ko">한국어</a></nav>
+  <p class="legal">Lazy Labs, Republic of Korea. Google Forms is a trademark of Google LLC. Answerfinch is an independent add-on. Other product names belong to their owners.</p>
+  <!-- business-info:start -->
+  <section class="business-info" id="business-info" aria-labelledby="business-info-title">
+    <h2 id="business-info-title">Business information</h2>
+    <dl>
+      <div><dt>Business name</dt><dd><span lang="ko">레이지 랩스(Lazy Labs)</span></dd></div>
+      <div><dt>Representative</dt><dd><span lang="ko">임승혁</span></dd></div>
+      <div><dt>Business and complaints address</dt><dd><span lang="en">6, Sosam-ro 10beon-gil, Sosa-gu, Bucheon-si, Gyeonggi-do, Republic of Korea</span><br><span lang="ko">경기도 부천시 소사구 소삼로10번길 6</span></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+8250219452027">0502-1945-2027</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:support@answerfinch.com">support@answerfinch.com</a></dd></div>
+      <div><dt>Business registration no.</dt><dd>289-24-02816</dd></div>
+      <div><dt>Web hosting</dt><dd>GitHub, Inc. (GitHub Pages)</dd></div>
+      <div><dt>Korean mail-order business registration</dt><dd>Currently exempt</dd></div>
+    </dl>
+    <p><a href="/terms.html" hreflang="en">Terms of Service</a></p>
+  </section>
+  <!-- business-info:end -->
+</footer>
+</body>
+</html>

@@ -284,13 +284,24 @@
       "jsonld": "article"
     },
     {
+      "file": "help/for-administrators.html",
+      "path": "/help/for-administrators.html",
+      "type": "article",
+      "priority": "0.7",
+      "title": "Answerfinch for Google Workspace administrators | Answerfinch",
+      "description": "What Answerfinch can access in Google Forms, what leaves your Google account, and what to settle before you allow it for a work or school account.",
+      "lastmod": "2026-12-31",
+      "jsonld": "article",
+      "published": "2026-12-31"
+    },
+    {
       "file": "help/google-forms-add-on-permissions.html",
       "path": "/help/google-forms-add-on-permissions.html",
       "type": "article",
       "priority": "0.7",
       "title": "Google Forms add-on permissions: what each line lets the add-on do | Answerfinch",
       "description": "What the lines on Google's permission screen mean when you install Answerfinch, why it needs each one, and what to do if you closed the screen or left a box empty.",
-      "lastmod": "2026-12-30",
+      "lastmod": "2026-12-31",
       "jsonld": "article",
       "published": "2026-12-30"
     },

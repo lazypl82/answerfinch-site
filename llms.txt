@@ -61,6 +61,7 @@ Answerfinch is made by Lazy Labs. It is not related to other products named Finc
 - ["Cannot read properties of undefined (reading 'namedValues')" in a Google Forms script](https://answerfinch.com/help/fix/namedvalues-undefined.html): What the end of the error tells you, and code for form and sheet triggers.
 - [“Service invoked too many times for one day: email”](https://answerfinch.com/help/fix/daily-email-limit-reached.html): What counts toward Google's daily email limit and how to send less.
 - [Google Forms add-on permissions](https://answerfinch.com/help/google-forms-add-on-permissions.html): what each line on Google's permission screen lets Answerfinch do, why it's needed, and what to do if a box was left empty.
+- [For Google Workspace administrators](https://answerfinch.com/help/for-administrators.html): what Answerfinch can access, what leaves Google, what is stored, and what to settle before allowing it for a work or school account.
 - [“Google hasn't verified this app”](https://answerfinch.com/help/fix/unverified-app-warning-trigger.html): Why the warning can appear when you save a trigger and what to check before you continue.
 - [See who filled out a Google Form](https://answerfinch.com/help/fix/respondent-email-without-asking.html): The setting that records each person's email address, what they see, and what to do if they can't sign in.
 - [Add an “edit your response” link to the email](https://answerfinch.com/help/fix/edit-response-link-in-email.html): Where the link comes from and what has to be on for it to work.

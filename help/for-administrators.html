@@ -66,7 +66,7 @@
 <h2>What is stored</h2>
 <ul>
 <li>Rules, email templates and the send log are kept in Apps Script properties inside Google.</li>
-<li>The send log shows up to 200 entries per form. Each entry is available for up to 30 days, and expired ones are deleted the next time Answerfinch runs.</li>
+<li>The send log shows up to 200 entries per form. Each entry is available for up to 30 days. Answerfinch deletes expired entries the next time it runs a cleanup for that form.</li>
 <li>Answerfinch writes operational logs that Lazy Labs may be able to see, such as the app version, error codes, counts and timings. It leaves form answers, recipient addresses and email text out of them.</li>
 </ul>
 <p>The <a href="../privacy.html">privacy policy</a> has the full list, including what Dodo Payments handles when someone buys Pro.</p>
@@ -87,7 +87,7 @@
 
 <h2>Stopping it later</h2>
 <p>Alerts depend on the account that set them up. Before that person leaves, plan who will set them up again.</p>
-<p>People who set up alerts can turn off a rule in the add-on, or remove its access from <a href="https://myaccount.google.com/connections">their Google Account's connections page</a>. Automatic emails then stop. Removing access doesn't delete stored rules or logs, so <a href="google-forms-add-on-permissions.html">delete the data first</a> if you want it gone.</p>
+<p>Turning off a rule stops that rule's emails. To stop every alert they set up, a person can remove Answerfinch's access on <a href="https://myaccount.google.com/connections">their Google Account's connections page</a>. Removing access doesn't delete stored rules or logs, so <a href="google-forms-add-on-permissions.html">delete the data first</a> if you want it gone.</p>
 
   <section class="section" id="related">
     <h2>Related guides</h2>
